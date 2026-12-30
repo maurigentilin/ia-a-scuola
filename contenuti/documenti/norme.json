@@ -1,0 +1,144 @@
+{
+ "guida": "Che cosa controllare prima di usare l'intelligenza artificiale con gli alunni.",
+ "avviso": "**Non è un parere legale.** È un promemoria per il docente, controllato il 29 dicembre 2026. Le norme cambiano spesso: la decisione spetta alla scuola, sentito il responsabile della protezione dei dati.",
+ "sezioni": [
+  {
+   "titolo": "Sei punti fermi",
+   "punti": [
+    {
+     "titolo": "Sotto i 14 anni serve il consenso dei genitori",
+     "testo": "Vale per l'accesso all'intelligenza artificiale e per i dati che ne derivano. Tra 14 e 18 anni può consentire il ragazzo, se le informazioni sono chiare.\nResta un dubbio: la legge non precisa se valga anche per un programma senza account, che non raccoglie dati. Lo decide la scuola. Chiedere il consenso è la scelta più prudente.",
+     "fonti": [
+      {
+       "testo": "Legge 132/2025, art. 4",
+       "indirizzo": "https://www.normattiva.it/eli/id/2025/09/25/25G00143"
+      }
+     ]
+    },
+    {
+     "titolo": "Gli accessi degli alunni li crea la scuola",
+     "testo": "Si usano codici casuali, non ricavati dal nome o dalla classe. Chi corrisponde a ogni codice lo sanno solo il dirigente e i docenti interessati. A fine anno gli accessi si cancellano.\nIl docente non può quindi inventare da solo gli account: li concorda con la segreteria e con il dirigente.",
+     "fonti": [
+      {
+       "testo": "DM 215 del 6 novembre 2026, art. 6, in vigore dal 2 dicembre 2026",
+       "indirizzo": "https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf"
+      }
+     ]
+    },
+    {
+     "titolo": "Mai dati personali nelle richieste",
+     "testo": "Niente nomi, foto, voci, temi con notizie private, diagnosi o piani personalizzati. Vale anche quando lo strumento lo usa il docente.",
+     "fonti": [
+      {
+       "testo": "DM 215/2026, art. 6",
+       "indirizzo": "https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf"
+      },
+      {
+       "testo": "Linee guida del Ministero, DM 166/2025",
+       "indirizzo": "https://cdn10.webmaster360.it/2025/09/extra_documents/c7WbzNzVR3irMLPDblQp5foYxbfj8RaQpfxqEvBr.pdf"
+      }
+     ]
+    },
+    {
+     "titolo": "Vietato riconoscere le emozioni",
+     "testo": "A scuola non si possono usare sistemi che deducono le emozioni di alunni e docenti dal volto, dalla voce o dai movimenti. Fanno eccezione solo i motivi medici o di sicurezza.",
+     "fonti": [
+      {
+       "testo": "Regolamento europeo sull'IA, art. 5",
+       "indirizzo": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-5"
+      }
+     ]
+    },
+    {
+     "titolo": "Voti, ammissioni e sorveglianza delle prove sono ad alto rischio",
+     "testo": "I sistemi che valutano gli apprendimenti, decidono le ammissioni o controllano gli alunni durante le prove dovranno rispettare obblighi severi dal 2 dicembre 2027. La valutazione resta comunque un compito del docente.",
+     "fonti": [
+      {
+       "testo": "Regolamento europeo sull'IA, allegato III",
+       "indirizzo": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/annex-3"
+      },
+      {
+       "testo": "Regolamento (UE) 2026/1744 per la data",
+       "indirizzo": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX%3A32026R1744"
+      }
+     ]
+    },
+    {
+     "titolo": "Diffondere un deepfake che fa danno è un reato",
+     "testo": "Da 1 a 5 anni, per chi diffonde senza consenso immagini, video o voci falsificati con l'intelligenza artificiale. Sotto i 14 anni non si viene puniti dalla legge, ma la scuola può dare sanzioni e i genitori possono dover risarcire.\nIl docente che viene a sapere di un possibile reato avvisa subito il dirigente, per iscritto. Che cosa fare, passo per passo: [lezione 4](#docenti-4-che-fare).",
+     "fonti": [
+      {
+       "testo": "Codice penale, articolo 612-quater",
+       "indirizzo": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-iii/art612quater.html"
+      },
+      {
+       "testo": "Diritto.it, 2026: età e genitori",
+       "indirizzo": "https://www.diritto.it/deepfake-sessuali-cyberbullismo-cosa-prevede-legge/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Chi usa lo strumento?",
+   "testo": "La differenza la fa chi mette le mani sul programma.",
+   "tabella": {
+    "colonne": [
+     "Situazione",
+     "Che cosa serve",
+     "Attività nel sito"
+    ],
+    "righe": [
+     [
+      "Via libera: attività senza computer",
+      "Niente di particolare.",
+      "**Lezione 1.** IA o non IA?; Il robot ubbidiente; Persona o macchina?; Otto modi di essere intelligenti; La tombola dell'IA; Regole o esempi?; Quattro livelli di rischio.\n**Lezione 2.** Sì o no?; Il neurone umano; Disegni con 0 e 1; La rete umana; Il neurone di carta.\n**Lezione 3.** Parole a pezzetti; La parola che manca; Detta il disegno; Vero o verosimile?; Un modello di carta; Caccia all'allucinazione.\n**Lezione 4.** Dal rumore al disegno; Cinque parole per un'immagine; L'etichetta delle immagini; Una foto, tre storie; Che cosa faccio se…; La filigrana segreta."
+     ],
+     [
+      "Via libera: il docente alla lavagna, con il proprio accesso",
+      "Nessun dato degli alunni. È una scelta didattica, da condividere con i colleghi della classe.\nÈ l'opinione di alcuni esperti, non una norma scritta: [uno](https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-quando-serve-il-consenso-dei-genitori-attenzione-agli-studenti-con-meno-di-14-anni-il-punto-di-de-martino/), [due](https://www.maestroalberto.it/2026/12/08/ai-privacy-alunni-scuola-primaria/).",
+      "Tutte le simulazioni del sito.\n**Lezione 1.** Parla con ELIZA; Presto, disegna!; Stress test.\n**Lezione 2.** Teachable Machine mostrato dal docente.\n**Lezione 3.** Il cantiere del prompt; Confronta gli LLM.\n**Lezione 4.** Detective delle immagini; Chi manca nelle immagini?"
+     ],
+     [
+      "Con prudenza: gli alunni, su un programma senza account e senza dati",
+      "La legge non è chiara. Il consenso è la scelta più prudente.",
+      "**Lezione 2.** Riconosci il numero; Insegna al computer i tuoi disegni."
+     ],
+     [
+      "Con prudenza: gli alunni, su un servizio esterno",
+      "Consenso, età minima, informativa e, se servono, accessi creati dalla scuola. Il responsabile della protezione dei dati va sentito prima.",
+      "**Lezione 2.** Cani, gatti e l'intruso; Sasso, carta, forbici; Il camaleonte."
+     ],
+     [
+      "Da evitare: gli alunni, con account personali",
+      "Da evitare.",
+      "Nessuna attività."
+     ]
+    ]
+   }
+  },
+  {
+   "titolo": "Prima di portare un'attività in classe",
+   "segno": "spunta",
+   "elenco": [
+    "Per gli alunni sotto i 14 anni la scuola ha raccolto il consenso.",
+    "Lo strumento ammette l'età degli alunni.",
+    "Lo strumento non chiede account, oppure gli accessi li ha creati la scuola.",
+    "Nessuno dovrà inserire nomi, voci o foto di persone.",
+    "Dirigente e responsabile della protezione dei dati sono informati.",
+    "C'è un'attività di riserva per chi non ha il consenso.",
+    "L'attività è stata provata dalla rete della scuola."
+   ]
+  },
+  {
+   "titolo": "I documenti",
+   "elenco": [
+    "[Legge 23 settembre 2025, n. 132](https://www.normattiva.it/eli/id/2025/09/25/25G00143): disposizioni sull'intelligenza artificiale.",
+    "[DM 215 del 6 novembre 2026](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf): uso dell'intelligenza artificiale a scuola. Testo pubblicato da Orizzonte Scuola.",
+    "[Parere del Garante sul decreto](https://www.orizzontescuola.it/intelligenza-artificiale-nelle-scuole-via-libera-del-garante-privacy-al-decreto-mim-accessi-pseudonimizzati-per-gli-studenti-e-nuove-regole-per-i-docenti/): notizia e sintesi.",
+    "[Linee guida del Ministero](https://cdn10.webmaster360.it/2025/09/extra_documents/c7WbzNzVR3irMLPDblQp5foYxbfj8RaQpfxqEvBr.pdf): allegate al DM 166 del 9 agosto 2025.",
+    "[Regolamento europeo sull'intelligenza artificiale](https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-5): consultabile articolo per articolo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2399 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Aprire in tre schede del browser ChatGPT, Claude e Gemini, ognuno con il proprio accesso: servono per le prove."
+  },
+  {
+   "testo": "Tenere pronti due file della cartella della lezione: «Tre_porcellini.pdf» e «Dati_Docenti_Ruolo_2223.xlsx»."
+  },
+  {
+   "testo": "Ricontrollare le due tabelle dei modelli («I principali LLM oggi» e «Quanti anni servono?»): cambiano spesso."
+  },
+  {
+   "testo": "Provare prima le richieste pronte: le risposte sono diverse ogni volta."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "Il piccolo scrittore in 2 minuti. Nella parte «Proviamo» fare solo due attività: «Cercare informazioni» e «Un prompt efficace»."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "IA generativa e generazione di testo",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina"
+      }
+     ]
+    },
+    {
+     "id": "per-cominciare",
+     "titolo": "Tre domande per cominciare",
+     "blocchi": [
+      {
+       "tipo": "passi",
+       "grande": true,
+       "copri": true,
+       "voci": [
+        {
+         "testo": "Chi ha già usato ChatGPT, o un programma simile?"
+        },
+        {
+         "testo": "Per fare che cosa?"
+        },
+        {
+         "testo": "Vi ha mai dato una risposta sbagliata? Come ve ne siete accorti?"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Oggi si apre la macchina: *come fa a scrivere, e perché a volte inventa.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Dall'IA tradizionale all'IA generativa",
+   "minuti": 6,
+   "pagine": [
+    {
+     "id": "tradizionale",
+     "titolo": "IA tradizionale",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Uno dei punti di forza di un'IA addestrata a dovere, come abbiamo già visto, è la capacità di *riconoscere* forme e immagini."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l3-cavallo.jpg",
+          "descrizione": "Un cavallo marrone che cammina, su sfondo bianco",
+          "adatta": "intera",
+          "crediti": "Pixabay",
+          "libera": true
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "**Entra** un'immagine, oppure un suono, che la rete non ha mai visto durante l'addestramento."
+          },
+          {
+           "testo": "**La rete** la trasforma in numeri e rifà i suoi conti."
+          },
+          {
+           "testo": "**Esce** un testo: la categoria, con una percentuale. Per esempio «cavallo», 96%."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quante risposte diverse può dare?",
+       "risposta": "Solo quelle previste: le categorie dell'addestramento."
+      }
+     ]
+    },
+    {
+     "id": "generativa",
+     "titolo": "IA generativa",
+     "slide": "3 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Si addestra con gli stessi meccanismi delle lezioni precedenti, ma *il flusso è invertito*. Parte da un input, di solito una descrizione detta «[[prompt]]», e produce un output nuovo."
+      },
+      {
+       "tipo": "confronto",
+       "titoli": {
+        "entra": "Entra",
+        "macchina": "L'IA",
+        "esce": "Esce"
+       },
+       "voci": [
+        {
+         "titolo": "IA tradizionale",
+         "sotto": "riconosce",
+         "entra": [
+          {
+           "testo": "L'immagine di un cavallo"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Testo: la categoria, «cavallo»",
+           "forte": true
+          }
+         ]
+        },
+        {
+         "titolo": "IA generativa",
+         "sotto": "crea",
+         "entra": [
+          {
+           "testo": "Testo: «un cavallo al galoppo»"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Contenuto nuovo: immagine, audio, video o testo",
+           "forte": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Il risultato non è una scelta fra opzioni già pronte: *è un contenuto nuovo, coerente con la richiesta.*"
+      }
+     ]
+    },
+    {
+     "id": "che-cosa-crea",
+     "titolo": "IA generativa: che cosa crea",
+     "slide": "4",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "proporzione": 1,
+         "immagine": {
+          "file": "libera-cosa-crea.svg",
+          "descrizione": "Al centro un cerchio con scritto IA, collegato a cinque simboli: audio, video, codice, testo, dati",
+          "adatta": "intera",
+          "libera": true
+         },
+         "punti": [
+          {
+           "titolo": "Testo",
+           "x": 67,
+           "y": 74
+          },
+          {
+           "titolo": "Codice",
+           "x": 90,
+           "y": 54
+          },
+          {
+           "titolo": "Dati",
+           "x": 11,
+           "y": 60
+          },
+          {
+           "titolo": "Audio",
+           "x": 86,
+           "y": 11
+          },
+          {
+           "titolo": "Video",
+           "x": 11,
+           "y": 12
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Testo",
+           "testo": "Riassunti, lettere, traduzioni, storie. *È il tema di oggi.*"
+          },
+          {
+           "termine": "Codice",
+           "testo": "Programmi per il computer, scritti a partire da una descrizione."
+          },
+          {
+           "termine": "Dati",
+           "testo": "Tabelle e grafici, a partire da un elenco di numeri."
+          },
+          {
+           "termine": "Audio",
+           "testo": "Voci, suoni e musica."
+          },
+          {
+           "termine": "Video",
+           "testo": "Brevi filmati. Audio, video e immagini: nella lezione 4."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La generazione di testo: gli LLM",
+   "minuti": 26,
+   "pagine": [
+    {
+     "id": "llm",
+     "titolo": "La generazione di testo: Large Language Models (LLM)",
+     "slide": "5",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "I modelli linguistici di grandi dimensioni ([[LLM]]) sono programmi di IA che hanno lo scopo di *generare* testo il più simile possibile a quello umano."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "**Entra** il testo di chi scrive."
+          },
+          {
+           "testo": "**Lo analizza** una rete neurale con *miliardi* di pesi."
+          },
+          {
+           "testo": "**Esce** un testo nuovo: la risposta."
+          },
+          {
+           "testo": "**Prima ha letto** milioni di libri, articoli, pagine web, forum e social media."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "conversazione",
+         "senzaCopia": true,
+         "voci": [
+          {
+           "chi": "persona",
+           "testo": "Ciao come stai?"
+          },
+          {
+           "chi": "macchina",
+           "testo": "Ciao! Sto bene, grazie! 😊 E tu? Come va la tua giornata?"
+          }
+         ]
+        },
+        {
+         "tipo": "idea",
+         "testo": "Sta davvero bene?",
+         "risposta": "No: ha scritto la risposta più probabile."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "come-funzionano",
+     "titolo": "Large Language Models (LLM): come funzionano?",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "prossimaParola",
+       "rete": true,
+       "frase": "La Terra è",
+       "unita": "",
+       "parole": [
+        {
+         "testo": "gialla",
+         "valore": 0,
+         "spiega": "Nei testi letti non succede quasi mai."
+        },
+        {
+         "testo": "blu",
+         "valore": 20,
+         "spiega": "L'hanno scritto astronauti e poeti: capita, ma di rado."
+        },
+        {
+         "testo": "piatta",
+         "valore": 35,
+         "spiega": "È falso, ma c'è chi lo scrive. La rete ripete ciò che ha letto: non controlla."
+        },
+        {
+         "testo": "tonda",
+         "valore": 65,
+         "spiega": "Va bene, ma nei testi si trova meno spesso di «sferica»."
+        },
+        {
+         "testo": "sferica",
+         "valore": 90,
+         "spiega": "Ha il voto più alto. La rete però non sa che è vero."
+        },
+        {
+         "testo": "un",
+         "valore": 65,
+         "spiega": "La frase può continuare anche così: «La Terra è un pianeta»."
+        }
+       ],
+       "nota": "I voti vanno da 0 a 100. Sono quelli del disegno delle slide: un esempio.",
+       "voci": [
+        {
+         "titolo": "Entrano le parole",
+         "testo": "La rete riceve la frase scritta finora. Ogni pezzo diventa una fila di numeri."
+        },
+        {
+         "titolo": "La rete calcola",
+         "testo": "I numeri passano da uno strato al successivo, moltiplicati per i pesi. È la rete della [lezione 2](#docenti-2-rete), molto più grande."
+        },
+        {
+         "titolo": "Esce un voto per ogni parola",
+         "testo": "Un voto alto vuol dire: nei testi letti, dopo una frase così, viene spesso questa parola."
+        },
+        {
+         "titolo": "Si sceglie una parola",
+         "testo": "Di solito tra quelle con il voto più alto. Non sempre la stessa: per questo due risposte alla stessa domanda possono essere diverse.\nToccare «piatta»: che cosa succede?"
+        },
+        {
+         "titolo": "Si ricomincia",
+         "testo": "La parola scelta si aggiunge alla frase. La rete rifà *tutti* i conti per trovare la parola dopo. Così fino alla fine della risposta."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "token",
+     "titolo": "Come funziona un LLM (1/4): i token",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Gli LLM non lavorano con parole intere, ma con [[token]]: piccoli frammenti di testo. Parole, parti di parole, simboli."
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "«L'intelligenza artificiale è affascinante»",
+       "misura": "grande",
+       "testo": "**L** | **'** | **intel** | **ligen** | **za** | **art** | **ifici** | **ale** | **è** | **af** | **fasc** | **inante**\n*12 token, non 4 parole.*"
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Limiti di contesto",
+         "testo": "La [[finestra di contesto]] ha un massimo di token, per esempio 200.000. Oltre, le parti più vecchie si dimenticano."
+        },
+        {
+         "titolo": "Costi e tempi",
+         "testo": "Chi usa un LLM dentro un programma paga «a token». Le risposte lunghe consumano più risorse."
+        },
+        {
+         "titolo": "Errori curiosi",
+         "testo": "«Quante R ci sono in *strawberry*?» Molti modelli hanno sbagliato: vedono token, non lettere."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "In inglese 1 token vale circa 4 caratteri. In italiano i token sono di più. Ogni famiglia di modelli divide a modo suo."
+      }
+     ]
+    },
+    {
+     "id": "token-prova",
+     "titolo": "Proviamo: una frase in token",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "token",
+       "frasi": [
+        {
+         "nome": "In italiano",
+         "testo": "L'intelligenza artificiale è affascinante",
+         "nota": "Prima erano 12, qui sono 11: ogni famiglia di modelli ha il suo vocabolario."
+        },
+        {
+         "nome": "In inglese",
+         "testo": "Artificial intelligence is fascinating",
+         "nota": "La stessa frase in inglese: le parole più comuni hanno un token tutto loro."
+        },
+        {
+         "nome": "La domanda delle R",
+         "testo": "Quante R ci sono in strawberry?",
+         "nota": "«strawberry» qui è un token solo, cioè un numero solo: le tre R non si vedono."
+        },
+        {
+         "nome": "Una parola rara",
+         "testo": "precipitevolissimevolmente",
+         "nota": "Una parola rara si spezza in tanti pezzi."
+        }
+       ],
+       "voci": [
+        {
+         "titolo": "Entra la frase",
+         "testo": "{parole} parole, {caratteri} caratteri. La rete però non legge né parole né lettere."
+        },
+        {
+         "titolo": "Si spezza in token",
+         "testo": "Diventa {n} token. Il puntino arancione è lo spazio: fa parte del pezzo che segue."
+        },
+        {
+         "titolo": "Ogni token diventa un numero",
+         "testo": "È il suo posto in un vocabolario di {vocabolario} pezzi: quello vero di GPT-4o e GPT-5. Alla rete arrivano solo questi numeri."
+        },
+        {
+         "titolo": "Confrontiamo",
+         "testo": "L'italiano e l'inglese, una parola comune e una rara, una frase della sala. Quale usa più token?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "predizione",
+     "titolo": "Come funziona un LLM (2/4): la predizione",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "prossimaParola",
+       "frase": "Il sole sorge a",
+       "altre": "tutte le altre",
+       "parole": [
+        {
+         "testo": "est",
+         "valore": 78,
+         "spiega": "La più probabile. È anche vera, ma il modello non lo sa."
+        },
+        {
+         "testo": "oriente",
+         "valore": 12,
+         "spiega": "La stessa cosa, detta in un altro modo."
+        },
+        {
+         "testo": "mezzogiorno",
+         "valore": 5,
+         "spiega": "Suona bene ed è falsa. Con 5 probabilità su 100, ogni tanto esce."
+        },
+        {
+         "testo": "Roma",
+         "valore": 0.3,
+         "spiega": "Dopo «a» i nomi di città sono frequenti: per questo non è zero."
+        },
+        {
+         "testo": "Marte",
+         "valore": 0.01,
+         "spiega": "Quasi impossibile. Quasi."
+        }
+       ],
+       "nota": "Percentuali di esempio. Tutte insieme fanno 100.",
+       "voci": [
+        {
+         "titolo": "La frase da completare",
+         "testo": "Un LLM non «pensa» e non «sa». Riceve tutte le parole scritte finora."
+        },
+        {
+         "titolo": "Una probabilità per ogni token",
+         "testo": "Calcola quanto è probabile *ogni* token possibile, date tutte le parole precedenti."
+        },
+        {
+         "titolo": "Se ne sceglie uno",
+         "testo": "Quasi sempre il più probabile. A volte un altro, per rendere i testi meno ripetitivi."
+        },
+        {
+         "titolo": "Si ricomincia",
+         "testo": "Una risposta di una pagina è fatta di centinaia di scelte come questa, una dopo l'altra."
+        },
+        {
+         "titolo": "La conseguenza",
+         "testo": "Sceglie ciò che è *plausibile*, non ciò che è *vero*. Le [[allucinazioni|Allucinazione]] non sono guasti occasionali: nascono dal modo in cui funziona."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pinocchio",
+     "titolo": "Una parola alla volta: il piccolo scrittore",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "scrittore",
+       "libro": "pinocchio.js",
+       "inizi": [
+        {
+         "testo": "C'era una volta un pezzo di"
+        },
+        {
+         "testo": "Allora disse la"
+        },
+        {
+         "testo": "Devi andare a"
+        }
+       ],
+       "voci": [
+        {
+         "titolo": "Guarda le ultime parole",
+         "testo": "Questo modello è piccolissimo, ma vero. Guarda solo le ultime parole: {ultime}. Quante, lo decidiamo noi."
+        },
+        {
+         "titolo": "Cerca nel libro",
+         "testo": "Trova {ultime} {volte} volte. A sinistra alcuni di quei punti, con la parola che viene dopo."
+        },
+        {
+         "titolo": "Conta",
+         "testo": "La parola più frequente è {prima}: {primaVolte} volte su {volte}, cioè il {primaPerc}. È una probabilità."
+        },
+        {
+         "titolo": "Sceglie e ricomincia",
+         "testo": "«Estrai» pesca una parola: le più probabili escono più spesso. Oppure la scegliamo noi.\nProviamo con 1 parola e poi con 4: con 1 il testo non ha senso, con 4 il modello *copia il libro*."
+        },
+        {
+         "titolo": "E un LLM vero?",
+         "testo": "Fa lo stesso gioco, ma non cerca in un libro: ha trasformato miliardi di pagine in pesi. Per questo completa anche frasi mai viste."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "addestramento",
+     "titolo": "Come funziona un LLM (3/4): l'addestramento",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Costruire un LLM moderno richiede tre fasi, sempre più specifiche."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "etichetta": "Fase 1",
+         "titolo": "Pre-training",
+         "testo": "**Autosupervisionato.** Legge enormi quantità di testo (libri, web, codice) e impara a prevedere il token dopo. La soluzione è già scritta nel testo.",
+         "nota": "Mesi. Migliaia di processori (GPU). Milioni di dollari."
+        },
+        {
+         "etichetta": "Fase 2",
+         "titolo": "Fine-tuning",
+         "testo": "**Supervisionato.** Studia esempi di alta qualità, scritti da persone esperte: domanda e risposta ideale. Impara a seguire le istruzioni.",
+         "nota": "Giorni. Migliaia di esempi scelti con cura."
+        },
+        {
+         "etichetta": "Fase 3",
+         "titolo": "RLHF",
+         "testo": "**Per rinforzo, con giudizi umani.** Le persone confrontano due risposte e indicano la migliore. Il modello impara a essere utile, onesto e innocuo.",
+         "nota": "Settimane. È la fase che rende diversi ChatGPT, Claude e Gemini."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Sono i modi di imparare della [lezione 2](#docenti-2-paradigmi). RLHF è una sigla inglese: apprendimento per rinforzo da giudizi umani."
+      }
+     ]
+    },
+    {
+     "id": "annotatori",
+     "titolo": "Proviamo: quale risposta premiamo?",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "È la fase 3, dal vivo. Un alunno chiede: *«Perché il cielo è blu?»* Votiamo per alzata di mano."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Risposta A",
+         "testo": "«L'aria sparge la luce blu del Sole più degli altri colori. Così il blu ci arriva da tutte le parti del cielo.»"
+        },
+        {
+         "titolo": "Risposta B",
+         "testo": "«Che bella domanda, sei un vero scienziato! È la diffusione di Rayleigh: le molecole dell'aria deviano di più le lunghezze d'onda corte.»"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "E se a chiedere è un bambino di 7 anni? O uno di 13?",
+       "risposta": "La risposta «migliore» dipende da chi vota."
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Se si premiano i complimenti, il modello impara a fare complimenti. Ad aprile 2025 OpenAI ha ritirato un aggiornamento di ChatGPT diventato troppo compiacente: tra le cause, i «mi piace» degli utenti. [OpenAI, 2025](https://openai.com/index/expanding-on-sycophancy/)"
+      }
+     ]
+    },
+    {
+     "id": "limiti",
+     "titolo": "Come funziona un LLM (4/4): limiti strutturali",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "Data limite",
+         "testo": "Conosce solo i fatti precedenti alla fine dell'addestramento. In inglese: *knowledge cutoff*.",
+         "domanda": "Per le notizie: ricerca web."
+        },
+        {
+         "titolo": "Finestra di contesto",
+         "testo": "Un numero massimo di token per conversazione. Oltre, le parti più vecchie escono dalla memoria.",
+         "domanda": "Tema nuovo, conversazione nuova."
+        },
+        {
+         "titolo": "Allucinazioni",
+         "testo": "Risposte plausibili ma false: date, fonti, citazioni inventate. Di più sugli argomenti di nicchia.",
+         "domanda": "Controllare, sempre."
+        },
+        {
+         "titolo": "Pregiudizi",
+         "testo": "Eredita gli stereotipi dei testi che ha letto: genere, etnia, cultura. In inglese: *bias*.",
+         "domanda": "Chiedersi: chi manca in questa risposta?"
+        },
+        {
+         "titolo": "Ragionamento fragile",
+         "testo": "Calcoli complessi, logica in più passaggi, problemi originali.",
+         "domanda": "Chiedere i passaggi. Per i conti, far scrivere un programma."
+        },
+        {
+         "titolo": "Nessuna esperienza reale",
+         "testo": "Non ha vissuto, visto o sentito nulla: conosce il mondo attraverso i testi.",
+         "domanda": "Il buon senso lo mettiamo noi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "possono",
+     "titolo": "LLM: che cosa possono fare e che cosa no",
+     "slide": "7",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "Pensiamoci ancora.",
+       "gruppi": [
+        {
+         "id": "si",
+         "titolo": "Possono"
+        },
+        {
+         "id": "no",
+         "titolo": "Non possono"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Generare testi originali",
+         "breve": "Generare testi originali",
+         "gruppo": "si",
+         "perche": "Combinano in modo nuovo ciò che hanno letto."
+        },
+        {
+         "testo": "Rispondere senza commettere mai errori",
+         "breve": "Non sbagliare mai",
+         "gruppo": "no",
+         "perche": "Scelgono ciò che è plausibile: qualche errore resta sempre."
+        },
+        {
+         "testo": "Catturare il contesto della discussione",
+         "breve": "Seguire il contesto",
+         "gruppo": "si",
+         "perche": "Rileggono tutta la conversazione, finché sta nella finestra di contesto."
+        },
+        {
+         "testo": "Agire senza l'intervento umano",
+         "breve": "Agire da soli",
+         "gruppo": "no",
+         "perche": "Qualcuno dà il compito e i permessi. Oggi però i programmi detti «agenti» fanno molti passaggi da soli."
+        },
+        {
+         "testo": "Tradurre testi in diverse lingue",
+         "breve": "Tradurre",
+         "gruppo": "si",
+         "perche": "Meglio tra le lingue più diffuse, peggio dove i testi da leggere erano pochi."
+        },
+        {
+         "testo": "Comprendere o pensare come gli umani, per esempio l'umorismo",
+         "breve": "Pensare come noi",
+         "gruppo": "no",
+         "perche": "Possono scrivere una barzelletta, non trovarla divertente."
+        },
+        {
+         "testo": "Scrivere codice di programmazione",
+         "breve": "Scrivere codice",
+         "gruppo": "si",
+         "perche": "È uno degli usi più riusciti. Il codice va sempre provato."
+        },
+        {
+         "testo": "Provare emozioni",
+         "breve": "Provare emozioni",
+         "gruppo": "no",
+         "perche": "«Sto bene, grazie!» è una frase probabile, non uno stato d'animo."
+        },
+        {
+         "testo": "Rispondere a domande sui documenti usati per l'addestramento",
+         "breve": "Rispondere su ciò che hanno letto",
+         "gruppo": "si",
+         "perche": "Ma non hanno i documenti sotto mano: li ricordano a grandi linee."
+        },
+        {
+         "testo": "Rispondere su argomenti mai trattati nell'addestramento",
+         "breve": "Rispondere su ciò che non hanno letto",
+         "gruppo": "no",
+         "perche": "Da soli inventano. Con un documento allegato o con la ricerca web, invece, possono."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "I più famosi",
+   "minuti": 12,
+   "pagine": [
+    {
+     "id": "principali",
+     "titolo": "I principali LLM oggi (dicembre 2026)",
+     "slide": "8 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tutti hanno ricerca web, memoria delle conversazioni, analisi di immagini e documenti. *Le differenze sono sfumate* e cambiano ogni mese."
+      },
+      {
+       "tipo": "tabella",
+       "uguali": true,
+       "intestazioni": {
+        "voce": "Modello",
+        "a": "Punti di forza",
+        "b": "Da considerare"
+       },
+       "righe": [
+        {
+         "voce": "Claude, di Anthropic",
+         "a": "Scrittura, analisi di documenti lunghi, codice, ragionamento",
+         "b": "Meno collegamenti già pronti rispetto a Google e Microsoft"
+        },
+        {
+         "voce": "ChatGPT, di OpenAI",
+         "a": "Fa un po' di tutto, crea immagini, ha molti strumenti collegati",
+         "b": "Può inventare sulle domande di nicchia. Pubblicità nei piani gratuito e Go"
+        },
+        {
+         "voce": "Gemini, di Google",
+         "a": "Lavora dentro Gmail, Documenti e Drive. Testi, immagini, audio e video insieme",
+         "b": "Risultati variabili tra una versione e l'altra"
+        },
+        {
+         "voce": "Perplexity",
+         "a": "Cerca sempre sul web, cita le fonti, fa buone sintesi",
+         "b": "Meno adatto alla scrittura creativa e ai compiti aperti"
+        },
+        {
+         "voce": "Copilot, di Microsoft",
+         "a": "Lavora dentro Word, Excel, PowerPoint, Windows e GitHub",
+         "b": "Funzioni avanzate solo nelle versioni a pagamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eta",
+     "titolo": "Quanti anni servono?",
+     "blocchi": [
+      {
+       "tipo": "tabella",
+       "uguali": true,
+       "intestazioni": {
+        "voce": "Modello",
+        "a": "Età minima per un account",
+        "b": "Che cosa dà gratis"
+       },
+       "righe": [
+        {
+         "voce": "Claude",
+         "a": "18 anni",
+         "b": "Chat, ricerca web, file. Con un limite"
+        },
+        {
+         "voce": "ChatGPT",
+         "a": "13 anni (fino a 18 con un genitore)",
+         "b": "Chat e immagini. Limiti e pubblicità"
+        },
+        {
+         "voce": "Gemini",
+         "a": "14 anni in Italia (account Google)",
+         "b": "Chat, immagini, ricerca web"
+        },
+        {
+         "voce": "Perplexity",
+         "a": "18 anni",
+         "b": "Ricerche con le fonti"
+        },
+        {
+         "voce": "Copilot",
+         "a": "13 anni",
+         "b": "Chat e ricerca web"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Allora in classe chi scrive al chatbot?",
+       "risposta": "Il docente, alla lavagna. Gli alunni propongono le domande."
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Condizioni d'uso lette a dicembre 2026: cambiano spesso. [Fonti e crediti](#documento-fonti) · [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "chatgpt",
+     "titolo": "Il più famoso: ChatGPT di OpenAI",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "barre",
+       "titolo": "Quanto tempo per arrivare a 100 milioni di utenti",
+       "unita": " mesi",
+       "massimo": 66,
+       "voci": [
+        {
+         "nome": "Threads",
+         "valore": 0.17,
+         "scritta": "5 giorni"
+        },
+        {
+         "nome": "ChatGPT",
+         "valore": 2,
+         "scritta": "2 mesi",
+         "forte": true
+        },
+        {
+         "nome": "TikTok",
+         "valore": 9,
+         "scritta": "9 mesi"
+        },
+        {
+         "nome": "Instagram",
+         "valore": 30,
+         "scritta": "30 mesi"
+        },
+        {
+         "nome": "YouTube",
+         "valore": 49,
+         "scritta": "49 mesi"
+        },
+        {
+         "nome": "Facebook",
+         "valore": 54,
+         "scritta": "54 mesi"
+        },
+        {
+         "nome": "Spotify",
+         "valore": 55,
+         "scritta": "55 mesi"
+        },
+        {
+         "nome": "Twitter (X)",
+         "valore": 65,
+         "scritta": "65 mesi"
+        }
+       ],
+       "nota": "Threads è partito dagli utenti di Instagram. ChatGPT, uscito il 30 novembre 2022, partiva da zero. [Visual Capitalist, 2023](https://www.visualcapitalist.com/threads-100-million-users)"
+      },
+      {
+       "tipo": "idea",
+       "testo": "Perché così in fretta?",
+       "risposta": "Una nostra ipotesi: basta scrivere, nella propria lingua. Non c'è un programma da imparare."
+      }
+     ]
+    },
+    {
+     "id": "iniziare",
+     "titolo": "ChatGPT: suggerimenti per iniziare",
+     "slide": "11 e 13",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Sono i tre consigli mostrati da ChatGPT al primo accesso. *Valgono per tutti gli LLM.*"
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Fai una domanda",
+         "testo": "ChatGPT può rispondere, aiutare a imparare, scrivere codice, far nascere idee e molto altro.",
+         "esempio": "Per cominciare: una domanda di cui sappiamo già la risposta.",
+         "segno": "chat"
+        },
+        {
+         "titolo": "Non condividere dati sensibili",
+         "testo": "La cronologia delle chat può essere esaminata o usata per migliorare i servizi.",
+         "esempio": "Niente nomi di alunni, voti, diagnosi, password. Nelle impostazioni si può chiedere di non usare le chat per l'addestramento.",
+         "segno": "lucchetto"
+        },
+        {
+         "titolo": "Controlla i fatti",
+         "testo": "Potrebbe fornire informazioni imprecise. Non ha lo scopo di fornire consigli.",
+         "esempio": "Ogni dato importante va cercato in un'altra fonte.",
+         "segno": "cerca"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "schermata",
+     "titolo": "ChatGPT: la schermata",
+     "slide": "12 e 14",
+     "blocchi": [
+      {
+       "tipo": "immagine",
+       "proporzione": 2.62,
+       "immagine": {
+        "file": "libera-schermata-chat.svg",
+        "descrizione": "Schema di una chat: a sinistra applicazioni e chat passate, in alto il modello, al centro la casella per scrivere",
+        "adatta": "intera",
+        "libera": true
+       },
+       "punti": [
+        {
+         "titolo": "Versione corrente",
+         "x": 41.7,
+         "y": 7.6
+        },
+        {
+         "titolo": "Applicazioni",
+         "x": 18.3,
+         "y": 23.6
+        },
+        {
+         "titolo": "Cronologia",
+         "x": 20,
+         "y": 66
+        },
+        {
+         "titolo": "Allega un file",
+         "x": 38.9,
+         "y": 67.6
+        },
+        {
+         "titolo": "Ricerca web",
+         "x": 50.2,
+         "y": 67.6
+        }
+       ]
+      },
+      {
+       "tipo": "definizioni",
+       "disposizione": "fila",
+       "voci": [
+        {
+         "termine": "Versione corrente",
+         "testo": "Il modello che sta rispondendo."
+        },
+        {
+         "termine": "Applicazioni",
+         "testo": "Assistenti già pronti per un compito."
+        },
+        {
+         "termine": "Cronologia",
+         "testo": "Le chat passate. Qui è sfocata: dati personali."
+        },
+        {
+         "termine": "Allega un file",
+         "testo": "Un documento, una foto, una tabella."
+        },
+        {
+         "termine": "Ricerca web",
+         "testo": "Cerca notizie recenti e indica le fonti."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Schermata di una versione precedente: oggi i pulsanti possono stare in un altro posto. Le funzioni sono le stesse anche negli altri LLM."
+      }
+     ]
+    },
+    {
+     "id": "storia-openai",
+     "titolo": "Brunori Sas e la storia di OpenAI",
+     "slide": "15",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "video",
+       "testo": "La storia di OpenAI, l'azienda di ChatGPT, in un video.",
+       "domanda": "Con quale scopo è nata? E oggi?",
+       "osservare": "Chi l'ha fondata, chi ci ha messo i soldi, che cosa è cambiato con il successo di ChatGPT.",
+       "voci": [
+        {
+         "titolo": "Brunori Sas e la storia di OpenAI",
+         "fonte": "YouTube, in italiano",
+         "indirizzo": "https://www.youtube.com/watch?v=qztKUXNBB_c",
+         "immagine": {
+          "file": "",
+          "didascalia": "La copertina del video: il volto di un uomo con la barba e gli occhiali, accanto al titolo"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evoluzione",
+     "titolo": "ChatGPT: da dove viene",
+     "slide": "16",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Prima, dagli anni Ottanta e Novanta, c'erano le reti RNN e LSTM: leggevano una parola dopo l'altra e dimenticavano presto l'inizio della frase."
+      },
+      {
+       "tipo": "lineaTempo",
+       "voci": [
+        {
+         "anno": "2017",
+         "titolo": "Transformer",
+         "testo": "Google inventa una rete che guarda tutta la frase insieme. È la «T» di GPT."
+        },
+        {
+         "anno": "2018-19",
+         "quando": 2018.6,
+         "titolo": "GPT e GPT-2",
+         "testo": "OpenAI addestra un Transformer su testi senza etichette."
+        },
+        {
+         "anno": "2020",
+         "titolo": "GPT-3",
+         "testo": "175 miliardi di pesi: scrive testi che sembrano umani."
+        },
+        {
+         "anno": "Gennaio 2022",
+         "quando": 2022,
+         "titolo": "InstructGPT",
+         "testo": "Arrivano i giudizi umani (RLHF): impara a seguire le istruzioni."
+        },
+        {
+         "anno": "Novembre 2022",
+         "quando": 2022.9,
+         "titolo": "ChatGPT",
+         "testo": "Una chat aperta a tutti. Il resto è storia recente."
+        },
+        {
+         "anno": "Marzo 2023",
+         "quando": 2023.6,
+         "titolo": "GPT-4",
+         "testo": "Più preciso. Capisce anche le immagini."
+        },
+        {
+         "anno": "Settembre 2024",
+         "quando": 2024.7,
+         "titolo": "o1",
+         "testo": "Prima di rispondere scrive un ragionamento a passi."
+        },
+        {
+         "anno": "Ottobre 2026",
+         "quando": 2026.7,
+         "titolo": "GPT-6",
+         "testo": "Arriva anche nella versione gratuita. Comincia a rispondere mentre ancora ragiona."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Per approfondire: [un anno con ChatGPT](https://www.ie.edu/insights/articles/from-debut-to-disruption-a-year-with-chatgpt/), articolo in inglese del 2023."
+      }
+     ]
+    },
+    {
+     "id": "ragiona",
+     "titolo": "ChatGPT o1: rispondere a passi",
+     "slide": "17 e 18",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "testo",
+         "testo": "Nel 2024 OpenAI presenta o1: prima di rispondere scrive una specie di *brutta copia*."
+        },
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Divide il problema in passaggi."
+          },
+          {
+           "testo": "Prova una strada, si controlla, corregge."
+          },
+          {
+           "testo": "Solo alla fine scrive la risposta."
+          }
+         ]
+        },
+        {
+         "tipo": "idea",
+         "testo": "Allora ragiona davvero?",
+         "risposta": "Se ne discute. Sono sempre token, uno dopo l'altro: sbaglia meno, consuma di più."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "barre",
+         "titolo": "Gara di matematica (AIME 2024): risposte giuste",
+         "unita": "%",
+         "voci": [
+          {
+           "nome": "GPT-4o",
+           "valore": 13.4
+          },
+          {
+           "nome": "o1-preview",
+           "valore": 56.7
+          },
+          {
+           "nome": "o1",
+           "valore": 83.3,
+           "forte": true
+          }
+         ]
+        },
+        {
+         "tipo": "barre",
+         "titolo": "Domande di scienze da dottorato (GPQA)",
+         "unita": "%",
+         "voci": [
+          {
+           "nome": "GPT-4o",
+           "valore": 56.1
+          },
+          {
+           "nome": "Persone esperte",
+           "valore": 69.7
+          },
+          {
+           "nome": "o1",
+           "valore": 78,
+           "forte": true
+          }
+         ],
+         "nota": "Misure fatte da OpenAI sui propri modelli. [OpenAI, 2024](https://openai.com/it-IT/index/learning-to-reason-with-llms/)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "I prompt",
+   "minuti": 11,
+   "pagine": [
+    {
+     "id": "prompt",
+     "titolo": "PROMPT: cosa sono e a cosa servono",
+     "slide": "19 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "misura": "grande",
+       "testo": "*Prompt = richiesta = istruzione*"
+      },
+      {
+       "tipo": "testo",
+       "testo": "A seconda di come è formulato il prompt, la risposta cambia molto. Contano lunghezza, precisione e chiarezza. Progettarlo ha un nome: [[prompt engineering]]."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Chiarezza",
+         "testo": "Frasi precise e univoche.",
+         "esempio": "«Prepara 5 esercizi sulle frazioni equivalenti.»",
+         "segno": "matita"
+        },
+        {
+         "titolo": "Contesto",
+         "testo": "Le informazioni necessarie.",
+         "esempio": "«Sono per una classe quinta, che le studia da una settimana.»",
+         "segno": "studenti"
+        },
+        {
+         "titolo": "Obiettivo",
+         "testo": "Il risultato atteso.",
+         "esempio": "«Mettili in una tabella: esercizio, soluzione, difficoltà da 1 a 3.»",
+         "segno": "istruzioni"
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Per approfondire: [Guida al prompt engineering, in italiano](https://www.promptingguide.ai/it/introduction/basics)"
+      }
+     ]
+    },
+    {
+     "id": "progettare",
+     "titolo": "PROMPT: come progettarli (1/2)",
+     "slide": "20",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Un prompt ben progettato è chiaro, conciso e diretto. *Non esiste una formula perfetta:* si prova e si migliora."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "titolo": "Contesto e struttura",
+         "testo": "Dividere istruzioni e contenuto in parti riconoscibili.",
+         "nota": "«**Istruzioni:** riassumi in 5 righe. **Contesto:** classe prima media. **Testo:** …»"
+        },
+        {
+         "titolo": "Tono e stile",
+         "testo": "Dire se serve un tono formale, tecnico, narrativo. E quanto deve essere semplice.",
+         "nota": "«Spiega come se fossi un principiante.»"
+        },
+        {
+         "titolo": "Un passaggio alla volta",
+         "testo": "Dividere un compito complesso in una catena di richieste.",
+         "nota": "«Estrai le informazioni.» Poi: «Fai un riassunto.» Poi: «Mettilo in una tabella.»"
+        },
+        {
+         "titolo": "Esempi",
+         "testo": "Se serve un formato preciso, mostrarlo con uno o due esempi.",
+         "nota": "«Scrivi altre 5 schede come questa: *Verbo: correre. Tempo: futuro. Frase: Domani correrò.*»"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "progettare-seguito",
+     "titolo": "PROMPT: come progettarli (2/2)",
+     "slide": "21",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "titolo": "Limiti",
+         "testo": "Dare un massimo di parole o di frasi, quando lo spazio conta.",
+         "nota": "«Massimo 40 parole.»"
+        },
+        {
+         "titolo": "Prove",
+         "testo": "Non fermarsi alla prima versione: cambiare l'ordine, aggiungere o togliere dettagli, confrontare.",
+         "nota": "«Dammi tre versioni diverse.»"
+        },
+        {
+         "titolo": "Errori",
+         "testo": "Se la risposta è incompleta o sbagliata, chiedere una verifica in un secondo prompt.",
+         "nota": "«Ricontrolla i calcoli uno per uno e correggi gli errori.»"
+        },
+        {
+         "titolo": "Conversazione",
+         "testo": "Non serve ricominciare da zero: si continua, con una domanda o una correzione.",
+         "nota": "«Riscrivilo in 50 parole al massimo.»"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La macchina dice «Hai ragione, correggo». *Vuol dire che adesso è giusto?*",
+       "risposta": "No: dà ragione quasi sempre. Si controlla di nuovo."
+      }
+     ]
+    },
+    {
+     "id": "solo-testo",
+     "titolo": "PROMPT: solo testo?",
+     "slide": "22",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-stile-oggetto.svg",
+          "descrizione": "Uno stile più un oggetto, uguale un'immagine nuova",
+          "adatta": "intera",
+          "libera": true
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "**Una foto.** «Che pianta è?» «Spiega questo problema scritto alla lavagna.»"
+          },
+          {
+           "testo": "**La voce.** Si detta la richiesta, oppure si parla e si ascolta la risposta."
+          },
+          {
+           "testo": "**Un documento, una tabella, un video.** Si allega e si fanno domande."
+          },
+          {
+           "testo": "**Immagini al posto delle parole.** Una per lo stile, una per l'oggetto: la macchina le unisce."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Whisk, nella figura, ha chiuso il 30 aprile 2026. Le sue funzioni sono in Flow: ne parliamo nella lezione 4. [Google, 2026](https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html)"
+      }
+     ]
+    },
+    {
+     "id": "indovina",
+     "titolo": "PROMPT: prova a indovinare il prompt",
+     "slide": "23",
+     "tempo": 3,
+     "facoltativa": true,
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-indovina.svg",
+          "descrizione": "Vedo un'immagine: con quali parole è stata chiesta?",
+          "adatta": "intera",
+          "libera": true
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Aprire «Say What You See», di Google Arts & Culture.",
+           "link": {
+            "testo": "Apri",
+            "indirizzo": "https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw"
+           }
+          },
+          {
+           "testo": "Guardare l'immagine: quale richiesta l'ha prodotta?"
+          },
+          {
+           "testo": "Scriverla insieme: soggetto, colori, luogo, stile. Ci sono tre tentativi."
+          },
+          {
+           "testo": "Confrontare le due immagini: quali parole mancavano?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "È il lavoro del prompt al contrario: *dal risultato alla richiesta.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Proviamo",
+   "minuti": 14,
+   "pagine": [
+    {
+     "id": "estrarre",
+     "titolo": "Estrarre informazioni da documenti o video",
+     "slide": "24",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "È una delle funzioni più utili: riassumere, o elencare, le informazioni di un documento *prima* di leggerlo."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Aprire un servizio: [ChatGPT](https://chatgpt.com/), [Gemini](https://gemini.google.com/app?hl=it), [Perplexity](https://www.perplexity.ai/), [Claude](https://claude.ai/new)."
+          },
+          {
+           "testo": "Allegare un documento che conosciamo già: «I tre porcellini», nella cartella della lezione."
+          },
+          {
+           "testo": "Copiare una richiesta, inviarla, confrontare la risposta con il testo."
+          }
+         ]
+        },
+        {
+         "tipo": "riquadro",
+         "tono": "attenzione",
+         "titolo": "Mai",
+         "testo": "Documenti con dati di alunni, famiglie o colleghi."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "conversazione",
+         "titolo": "Richieste pronte da copiare",
+         "passaggi": false,
+         "voci": [
+          {
+           "chi": "persona",
+           "nome": "Prima di leggere",
+           "testo": "«Elenca in 5 punti gli argomenti di questo documento. Per ogni punto indica la pagina.»"
+          },
+          {
+           "chi": "persona",
+           "nome": "Per la classe",
+           "testo": "«Riassumi il documento in 80 parole per alunni di 8 anni. Spiega le parole difficili.»"
+          },
+          {
+           "chi": "persona",
+           "nome": "Per controllare",
+           "testo": "«Per ogni punto copia, parola per parola, la frase del documento da cui l'hai preso.»"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cercare",
+     "titolo": "Cercare informazioni",
+     "slide": "25",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "idea",
+       "testo": "Scopo di un LLM: creare frasi che abbiano senso, *anche se sono false!*"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Cercare informazioni *non* è lo scopo per cui sono nati. Proviamo lo stesso, con due richieste."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "conversazione",
+         "titolo": "Richieste pronte da copiare",
+         "passaggi": false,
+         "voci": [
+          {
+           "chi": "persona",
+           "nome": "Un'informazione del passato",
+           "testo": "«Quando è crollato il campanile di San Marco, a Venezia? Indica la fonte, con il link.»",
+           "nota": "Risposta giusta: 14 luglio 1902. [Il Post](https://www.ilpost.it/2022/07/14/crollo-campanile-san-marco-venezia/)"
+          },
+          {
+           "chi": "persona",
+           "nome": "Una notizia di oggi",
+           "testo": "«Qual è la notizia più importante di oggi in Italia? Indica tre fonti diverse, con data e link.»"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "titolo": "Che cosa controllare",
+         "voci": [
+          {
+           "testo": "Ha usato la ricerca web, o ha risposto a memoria?"
+          },
+          {
+           "testo": "I link si aprono? Dicono davvero quello?"
+          },
+          {
+           "testo": "La data è giusta?"
+          },
+          {
+           "testo": "Un altro LLM risponde la stessa cosa?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "notebook",
+     "titolo": "Google NotebookLM, oggi Gemini Notebook",
+     "slide": "26",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Quando serve la sicurezza che un'informazione venga da un documento di cui ci fidiamo, si può usare un assistente di ricerca. NotebookLM da luglio 2026 si chiama Gemini Notebook."
+      },
+      {
+       "tipo": "catena",
+       "voci": [
+        {
+         "titolo": "Carichiamo le fonti",
+         "testo": "Documenti PDF, pagine web, video, appunti.",
+         "esempio": "Solo fonti affidabili",
+         "segno": "carica"
+        },
+        {
+         "titolo": "Facciamo una domanda",
+         "testo": "Cerca la risposta dentro quelle fonti, non in tutto ciò che ha letto.",
+         "esempio": "«Quali sono i tre punti principali?»",
+         "segno": "chat"
+        },
+        {
+         "titolo": "Risponde e cita",
+         "testo": "Ogni frase ha un numero: porta al punto del documento da cui viene.",
+         "esempio": "«…nel 1883. **[2]**»",
+         "segno": "libro"
+        },
+        {
+         "titolo": "Controlliamo",
+         "testo": "Si apre la citazione e si legge l'originale.",
+         "esempio": "È questo che fa la differenza",
+         "segno": "spunte"
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Gli errori diminuiscono, *non spariscono*. Vale anche qui: niente dati personali. [Apri NotebookLM](https://notebooklm.google/)"
+      }
+     ]
+    },
+    {
+     "id": "riassunto",
+     "titolo": "Un esempio: gli argomenti di un video",
+     "slide": "27",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "conversazione",
+         "voci": [
+          {
+           "chi": "persona",
+           "testo": "Quali sono gli argomenti principali di questo video corso su ChatGPT?"
+          },
+          {
+           "chi": "macchina",
+           "testo": "Ecco gli argomenti principali trattati:\n1. Introduzione a ChatGPT\n2. Generazione di contenuti\n3. Personalizzazione del linguaggio\n4. Creazione di contenuti per i social media\n5. Traduzione e adattamento linguistico\n6. Prompt engineering\n7. Supporto nella ricerca e analisi\n8. Considerazioni etiche"
+          }
+         ],
+         "chi": "Risposta di ChatGPT riportata nelle slide, abbreviata.",
+         "senzaCopia": true
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "titolo": "Che cosa controllare",
+         "voci": [
+          {
+           "testo": "C'è qualcosa che nel video non si dice?"
+          },
+          {
+           "testo": "Manca qualcosa di importante?"
+          },
+          {
+           "testo": "L'ordine è quello del video?"
+          },
+          {
+           "testo": "Per saperlo bisogna guardarne almeno un pezzo."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grafico",
+     "titolo": "Creare un grafico a partire da un documento",
+     "slide": "28",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Allegare il file Excel «Dati Docenti Ruolo 22/23», nella cartella della lezione."
+          },
+          {
+           "testo": "Copiare la richiesta qui sotto e inviarla."
+          },
+          {
+           "testo": "Confrontare il grafico con i numeri giusti. Tornano?"
+          }
+         ]
+        },
+        {
+         "tipo": "conversazione",
+         "passaggi": false,
+         "voci": [
+          {
+           "chi": "persona",
+           "testo": "«Il file contiene i docenti di ruolo in Italia. Somma maschi e femmine e disegna un grafico a barre con il totale per fascia d'età. Scrivi anche i numeri.»"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "barre",
+         "titolo": "Il risultato giusto: docenti di ruolo per età",
+         "unita": "%",
+         "voci": [
+          {
+           "nome": "Fino a 34",
+           "valore": 4.1
+          },
+          {
+           "nome": "35-44",
+           "valore": 17.9
+          },
+          {
+           "nome": "45-54",
+           "valore": 35.5
+          },
+          {
+           "nome": "Oltre 54",
+           "valore": 42.5,
+           "forte": true
+          }
+         ],
+         "nota": "In tutto 709.105 docenti: 29.202, 126.800, 251.977 e 301.126. Anno scolastico 2022/23, dati aperti del Ministero dell'Istruzione e del Merito."
+        },
+        {
+         "tipo": "idea",
+         "testo": "I conti li fa un piccolo programma scritto dall'LLM. *Chiediamogli di mostrarlo.*"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "efficace",
+     "titolo": "Suggerimenti per scrivere un prompt efficace",
+     "slide": "29 e 30",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Fornire contesto e dettagli guida la risposta. *Un pezzo alla volta, la stessa richiesta cambia.*"
+      },
+      {
+       "tipo": "costruisciPrompt",
+       "chi": "Risposte scritte da Claude, dicembre 2026. Ogni modello, e ogni prova, dà un testo diverso.",
+       "pezzi": [
+        {
+         "nome": "La richiesta",
+         "testo": "Scrivi una breve descrizione di un personaggio fantasy con poteri legati al fuoco.",
+         "risposta": "Kael è un giovane guerriero dai capelli rossi e dagli occhi color brace. Evoca fiamme dalle mani e comanda ogni incendio. Coraggioso e impulsivo, combatte le forze dell'oscurità per salvare il suo regno.",
+         "nota": "Corretta, ma già sentita: sono le parole più probabili."
+        },
+        {
+         "nome": "Contesto: il mondo in cui vive",
+         "testo": "Vive in un villaggio di pescatori dove piove sempre.",
+         "risposta": "A Porto Grigio piove da trecento anni e la legna non prende mai. Per questo tutti bussano alla porta di Neria: è l'unica che sa accendere una stufa. Le basta appoggiare una mano sul legno bagnato.",
+         "nota": "Il luogo dà un motivo al potere: qui il fuoco serve."
+        },
+        {
+         "nome": "Dettagli: com'è",
+         "testo": "È una nonna di 70 anni, timida, che parla poco.",
+         "risposta": "A Porto Grigio piove da trecento anni. Neria, settant'anni, passa di casa in casa, appoggia le mani sulla legna bagnata e la stufa si accende. Arrossisce, saluta con un cenno e scappa via prima che qualcuno la ringrazi.",
+         "nota": "Età e carattere: non è più il solito guerriero."
+        },
+        {
+         "nome": "Poteri del fuoco: come funzionano",
+         "testo": "Ogni fuoco che accende le toglie un po' di calore.",
+         "risposta": "Neria accende tutte le stufe di Porto Grigio, il villaggio dove piove sempre. Ma ogni fuoco le toglie un po' di calore. La sera torna a casa con le mani gelate, si avvolge in tre scialli e guarda la sua stufa: l'unica rimasta spenta.",
+         "nota": "Un potere con un prezzo fa nascere una storia."
+        },
+        {
+         "nome": "Risposta organizzata",
+         "testo": "Rispondi in quattro righe: nome, aspetto, potere, problema. Usa parole adatte a una classe quarta.",
+         "risposta": "**Nome:** Neria, 70 anni.\n**Aspetto:** piccola, tre scialli, mani sempre fredde.\n**Potere:** accende il fuoco anche con la legna bagnata.\n**Problema:** ogni fuoco le toglie calore. Chi scalderà lei?",
+         "nota": "Forma, lunghezza e lettori: ora si può usare in classe."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Rischi e cautele",
+   "minuti": 11,
+   "pagine": [
+    {
+     "id": "verifica",
+     "titolo": "Verifica sempre: l'LLM non è una fonte autorevole",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Un LLM genera testo *plausibile*, non testo *verificato*. Le sue affermazioni vanno controllate."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "titolo": "Uso appropriato",
+         "voci": [
+          {
+           "testo": "Far nascere idee."
+          },
+          {
+           "testo": "Riassumere documenti che forniamo noi."
+          },
+          {
+           "testo": "Riscrivere, tradurre, migliorare un testo."
+          },
+          {
+           "testo": "Spiegare concetti generali e noti."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "titolo": "Uso rischioso",
+         "voci": [
+          {
+           "testo": "Citazioni esatte, date, statistiche."
+          },
+          {
+           "testo": "Notizie recenti, senza ricerca web."
+          },
+          {
+           "testo": "Diagnosi, consigli legali o finanziari."
+          },
+          {
+           "testo": "Codice usato senza provarlo."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Alcuni citano le fonti: Gemini Notebook, Perplexity, Claude con la ricerca web. *Vanno aperte e lette.*"
+      },
+      {
+       "tipo": "idea",
+       "testo": "Regola d'oro: usa l'LLM per *esplorare*, usa le fonti originali per *verificare*."
+      }
+     ]
+    },
+    {
+     "id": "non-conviene",
+     "titolo": "Quando NON conviene usare un LLM",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "Dati personali",
+         "testo": "Mai password, dati medici, documenti riservati, nomi di alunni. Anche in modalità privata possono restare registrati.",
+         "segno": "lucchetto"
+        },
+        {
+         "titolo": "Compiti al posto tuo",
+         "testo": "Far scrivere il tema alla macchina vuol dire non imparare. Usala come *tutor*, non come sostituto.",
+         "segno": "matita"
+        },
+        {
+         "titolo": "Decisioni gravi",
+         "testo": "Salute, soldi, diritti: può sbagliare. Servono professionisti e fonti ufficiali.",
+         "segno": "bilancia"
+        },
+        {
+         "titolo": "Bisogni emotivi profondi",
+         "testo": "Non prova emozioni. In un momento di crisi si cercano persone vere: famiglia, amici, professionisti.",
+         "nota": "Telefono Azzurro, per bambini e ragazzi: 19696.",
+         "segno": "cuore"
+        },
+        {
+         "titolo": "Espressione personale",
+         "testo": "Una lettera, un diario, un ricordo hanno valore proprio perché sono tuoi.",
+         "segno": "posta"
+        },
+        {
+         "titolo": "Impatto sull'ambiente",
+         "testo": "Ogni richiesta consuma energia e acqua. Per una curiosità banale basta un dizionario, o un sito noto.",
+         "segno": "pianta"
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Ambiente: Google dichiara 0,24 Wh per una richiesta di testo. Immagini, video e ragionamenti lunghi: molto di più. [Google, 2025](https://arxiv.org/html/2508.15734v1)"
+      }
+     ]
+    },
+    {
+     "id": "successo",
+     "titolo": "È già successo",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "10 libri su 15",
+         "testo": "In una lista di letture estive, pubblicata da un giornale di Chicago, dieci titoli *non esistevano*. L'aveva scritta l'IA e nessuno l'aveva controllata.",
+         "fonti": [
+          {
+           "testo": "CBS News, 2025",
+           "indirizzo": "https://www.cbsnews.com/chicago/news/summer-reading-ai-generated-titles-chicago-sun-times"
+          }
+         ]
+        },
+        {
+         "cifra": "812 dollari",
+         "testo": "Canadesi. Li ha pagati Air Canada: il suo chatbot aveva promesso uno sconto inesistente. L'azienda sosteneva che il chatbot risponde di sé. Il tribunale le ha dato torto.",
+         "fonti": [
+          {
+           "testo": "CBS News, 2024",
+           "indirizzo": "https://www.cbsnews.com/news/aircanada-chatbot-discount-customer"
+          }
+         ]
+        },
+        {
+         "cifra": "+48% e −17%",
+         "testo": "Quasi mille studenti: con il chatbot risolvono più esercizi di matematica. All'esame, senza, vanno *peggio* di chi non l'ha mai usato. Con un tutor che dà indizi, il danno quasi sparisce.",
+         "fonti": [
+          {
+           "testo": "PNAS, 2025",
+           "indirizzo": "https://econpapers.repec.org/RePEc:nas:journl:v:122:y:2025:p:e2422633122"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa mancava, in tutti e tre i casi?",
+       "risposta": "Una persona che controlla e che guida."
+      }
+     ]
+    },
+    {
+     "id": "chi-ha-scritto",
+     "titolo": "L'ha scritto l'alunno o la macchina?",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Esistono programmi che dicono di riconoscere i testi scritti dall'IA. *Quanto ci si può fidare?*"
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "26 su 100",
+         "testo": "I testi della macchina che il programma di OpenAI riusciva a riconoscere. Gli altri passavano.",
+         "fonti": [
+          {
+           "testo": "OpenAI, 2023",
+           "indirizzo": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text"
+          }
+         ]
+        },
+        {
+         "cifra": "9 su 100",
+         "testo": "I testi di persone vere accusati per errore dallo stesso programma. OpenAI lo ha chiuso dopo sei mesi.",
+         "fonti": [
+          {
+           "testo": "OpenAI, 2023",
+           "indirizzo": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text"
+          }
+         ]
+        },
+        {
+         "cifra": "61 su 100",
+         "testo": "I temi in inglese di studenti stranieri giudicati «scritti dall'IA» da sette programmi. Usano parole semplici: per il programma è un indizio.",
+         "fonti": [
+          {
+           "testo": "Stanford, 2023",
+           "indirizzo": "https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Allora che cosa si valuta?",
+       "risposta": "Il percorso: bozze, domande a voce, lavoro in classe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "In classe e chiusura",
+   "minuti": 7,
+   "pagine": [
+    {
+     "id": "confronta",
+     "titolo": "Esercitazione: confronta gli LLM",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "consegna",
+       "fare": "*La stessa domanda a tre LLM diversi*, poi il confronto. A casa o in classe.",
+       "fine": "Una pagina: il prompt usato, le 3 risposte, una breve riflessione personale."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Scegliere un argomento: sport, musica, scienza, storia…"
+          },
+          {
+           "testo": "Scrivere *un* prompt chiaro e specifico."
+          },
+          {
+           "testo": "Fare la *stessa* domanda a 3 LLM, per esempio ChatGPT, Claude e Gemini."
+          },
+          {
+           "testo": "Confrontare lunghezza, accuratezza, tono, esempi."
+          },
+          {
+           "testo": "Verificare almeno 2 affermazioni per risposta su fonti ufficiali."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "conversazione",
+         "titolo": "Un prompt pronto",
+         "passaggi": false,
+         "voci": [
+          {
+           "chi": "persona",
+           "testo": "«Spiegami in 200 parole come funziona il VAR nel calcio.»"
+          }
+         ]
+        },
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Accuratezza",
+           "testo": "Le informazioni sono corrette?"
+          },
+          {
+           "termine": "Completezza",
+           "testo": "Coprono tutti gli aspetti?"
+          },
+          {
+           "termine": "Tono",
+           "testo": "Formale, divulgativo, tecnico?"
+          },
+          {
+           "termine": "Fonti",
+           "testo": "Citano riferimenti? Sono reali?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria",
+         "voci": [
+          {
+           "titolo": "Parole a pezzetti",
+           "testo": "I token, con forbici e cartoncini.",
+           "scheda": "l3-parole-a-pezzetti.pdf",
+           "nome": "Parole a pezzetti.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 40,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "La parola che manca",
+           "testo": "La classe prevede la parola che viene dopo.",
+           "scheda": "l3-parola-che-manca.pdf",
+           "nome": "La parola che manca.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 2ª, 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Detta il disegno",
+           "testo": "Scrivere una richiesta chiara.",
+           "scheda": "l3-detta-il-disegno.pdf",
+           "nome": "Detta il disegno.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Vero o verosimile?",
+           "testo": "Dodici frasi: sei sono false.",
+           "scheda": "l3-vero-o-verosimile.pdf",
+           "nome": "Vero o verosimile.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 4ª e 5ª",
+           "durata": 50,
+           "computer": "Senza computer"
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria",
+         "voci": [
+          {
+           "titolo": "Un modello di carta",
+           "testo": "Contare le parole, poi scrivere con un dado.",
+           "scheda": "l3-modello-di-carta.pdf",
+           "nome": "Un modello di carta.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 60,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Il cantiere del prompt",
+           "testo": "Quattro mattoni, una prova, un ritocco.",
+           "scheda": "l3-costruisci-il-prompt.pdf",
+           "nome": "Il cantiere del prompt.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 50,
+           "computer": "Il docente alla lavagna",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-3-efficace"
+           }
+          },
+          {
+           "titolo": "Caccia all'allucinazione",
+           "testo": "Sei errori in un testo che sembra perfetto.",
+           "scheda": "l3-caccia-all-allucinazione.pdf",
+           "nome": "Caccia all'allucinazione.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Confronta gli LLM",
+           "testo": "Una domanda, tre risposte senza nome.",
+           "scheda": "l3-confronta-gli-llm.pdf",
+           "nome": "Confronta gli LLM.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 55,
+           "computer": "Il docente alla lavagna",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-3-confronta"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Nessun alunno usa un chatbot da solo: bastano carta e matita, o lo mostra il docente. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "concetti",
+     "titolo": "Concetti chiave della lezione",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "IA generativa",
+         "testo": "Inverte il flusso: entra un testo, esce un contenuto nuovo. Testo, immagini, audio, video."
+        },
+        {
+         "titolo": "Token",
+         "testo": "Gli LLM lavorano su frammenti di testo, non su parole intere. Da qui derivano limiti e costi."
+        },
+        {
+         "titolo": "Predizione",
+         "testo": "L'LLM calcola il prossimo token più probabile: non sa e non pensa come noi."
+        },
+        {
+         "titolo": "Tre fasi di addestramento",
+         "testo": "Pre-training (testi enormi), fine-tuning (esempi curati), RLHF (giudizi umani)."
+        },
+        {
+         "titolo": "Limiti strutturali",
+         "testo": "Allucinazioni, data limite, finestra di contesto, pregiudizi, ragionamento fragile."
+        },
+        {
+         "titolo": "Prompt engineering",
+         "testo": "Chiarezza + contesto + obiettivo. La qualità della risposta dipende dalla richiesta."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Che cosa fa un LLM quando scrive una risposta?",
+         "risposte": [
+          {
+           "testo": "Cerca la frase in un archivio di risposte",
+           "perche": "Non c'è nessun archivio di frasi: ci sono solo i pesi della rete."
+          },
+          {
+           "testo": "Calcola un token alla volta, tra i più probabili",
+           "perche": "Poi aggiunge il token alla frase e ricomincia.",
+           "giusta": true
+          },
+          {
+           "testo": "Copia la pagina web più visitata",
+           "perche": "Può usare la ricerca web, ma il testo lo scrive sempre un token alla volta."
+          }
+         ]
+        },
+        {
+         "testo": "Un LLM cita un libro che non esiste. Perché?",
+         "risposte": [
+          {
+           "testo": "È guasto: basta riavviarlo",
+           "perche": "Non è un guasto occasionale: dipende da come funziona."
+          },
+          {
+           "testo": "È stato programmato per ingannare",
+           "perche": "Non ha intenzioni: nessuno gli ha chiesto di mentire."
+          },
+          {
+           "testo": "Ha scritto un titolo plausibile, senza controllare",
+           "perche": "Sceglie ciò che suona bene, non ciò che è vero.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Quale fase rende diversi tra loro ChatGPT, Claude e Gemini?",
+         "risposte": [
+          {
+           "testo": "Il RLHF, con i giudizi delle persone",
+           "perche": "Ogni azienda sceglie che cosa premiare: tono, prudenza, stile.",
+           "giusta": true
+          },
+          {
+           "testo": "Il pre-training, sui testi",
+           "perche": "I testi di partenza sono in gran parte simili: libri, web, codice."
+          },
+          {
+           "testo": "La ricerca web",
+           "perche": "È uno strumento aggiunto, non una fase di addestramento."
+          }
+         ]
+        },
+        {
+         "testo": "Quale prompt è scritto meglio?",
+         "risposte": [
+          {
+           "testo": "«Parlami delle frazioni.»",
+           "perche": "Manca tutto: per chi, quanto, in che forma."
+          },
+          {
+           "testo": "«Fai una bella verifica di matematica, difficile ma non troppo.»",
+           "perche": "«Bella» e «non troppo» non sono precise: ognuno le capisce a modo suo."
+          },
+          {
+           "testo": "«5 esercizi sulle frazioni equivalenti per una quinta, con soluzioni in tabella.»",
+           "perche": "Chiarezza, contesto e obiettivo in una riga sola.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Un alunno di 11 anni chiede un account su un chatbot. Che cosa si fa?",
+         "risposte": [
+          {
+           "testo": "Si usa insieme, alla lavagna, con l'accesso del docente",
+           "perche": "A 11 anni nessuno di questi servizi permette un account.",
+           "giusta": true
+          },
+          {
+           "testo": "Si crea l'account con l'età di un genitore",
+           "perche": "È una dichiarazione falsa, e viola le condizioni d'uso."
+          },
+          {
+           "testo": "Gli si presta l'account del docente, a casa",
+           "perche": "Userebbe il chatbot da solo, con le chat e i dati del docente."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video",
+     "titolo": "Video e attività online",
+     "slide": "15, 19 e 23",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Video",
+         "voci": [
+          {
+           "titolo": "Brunori Sas e la storia di OpenAI",
+           "indirizzo": "https://www.youtube.com/watch?v=qztKUXNBB_c",
+           "nota": "In italiano."
+          },
+          {
+           "titolo": "Confronto tra IA a pagamento",
+           "indirizzo": "https://www.youtube.com/watch?v=DhBmQQVGds8&t=858s",
+           "nota": "Comincia dal minuto 14."
+          },
+          {
+           "titolo": "Il versificatore",
+           "indirizzo": "https://www.youtube.com/watch?v=v6nvks2gMug",
+           "nota": "Dal racconto di Primo Levi: una macchina che scrive poesie."
+          }
+         ]
+        },
+        {
+         "titolo": "Attività online",
+         "voci": [
+          {
+           "titolo": "Say What You See",
+           "indirizzo": "https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw",
+           "nota": "Google Arts & Culture: dal disegno al prompt."
+          },
+          {
+           "titolo": "Guess the prompt",
+           "indirizzo": "https://chatgpt.com/g/g-DQaWUzQP8-guess-the-prompt",
+           "nota": "Dentro ChatGPT, con il proprio accesso."
+          },
+          {
+           "titolo": "Guida al prompt engineering",
+           "indirizzo": "https://www.promptingguide.ai/it/introduction/basics",
+           "nota": "In italiano, con molti esempi."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Domande, dubbi, riflessioni?",
+       "prossima": "IA generativa multimediale. Immagini, voci, musica e video che nascono da una frase."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

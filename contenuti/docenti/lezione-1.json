@@ -1,0 +1,2314 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Aprire un chatbot con il proprio accesso: serve per il test di Turing e per lo stress test."
+  },
+  {
+   "testo": "Preparare una domanda della propria disciplina, di cui si conosce bene la risposta, e una domanda tranello."
+  },
+  {
+   "testo": "Portare fogli e penne. Stampare la scheda «Stress test», una per coppia."
+  },
+  {
+   "testo": "Provare la connessione e Quick, Draw! sul computer della lavagna."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "Leggere una sola delle quattro notizie e ridurre lo stress test a 6 minuti."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 8,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "Introduzione all'Intelligenza Artificiale",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina"
+      }
+     ]
+    },
+    {
+     "id": "lezioni",
+     "titolo": "Le lezioni",
+     "slide": "2 e 3",
+     "blocchi": [
+      {
+       "tipo": "indiceLezioni"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Ogni lezione: prima un po' di teoria, poi si prova. In ognuna c'è uno spazio per i **rischi** e uno per le **attività con gli alunni**."
+      }
+     ]
+    },
+    {
+     "id": "notizie",
+     "titolo": "Quattro notizie per cominciare",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "alterna": true,
+       "voci": [
+        {
+         "cifra": "0,1%",
+         "testo": "Gli utenti che sceglievano ancora GPT-4o. Quando è stato spento, a febbraio 2026, in rete è nata una protesta.",
+         "domanda": "Ci si affeziona a un programma?",
+         "fonti": [
+          {
+           "testo": "OpenAI",
+           "indirizzo": "https://openai.com/index/retiring-gpt-4o-and-older-models"
+          },
+          {
+           "testo": "Futurism",
+           "indirizzo": "https://futurism.com/artificial-intelligence/chatgpt-crashing-out-openai-retiring-gpt-4o"
+          }
+         ]
+        },
+        {
+         "cifra": "1 su 2",
+         "testo": "I ragazzi tra i 14 e i 19 anni che hanno usato l'IA generativa negli ultimi tre mesi.",
+         "domanda": "E i nostri alunni?",
+         "fonti": [
+          {
+           "testo": "Istat, aprile 2026",
+           "indirizzo": "https://www.orizzontescuola.it/intelligenza-artificiale-litalia-e-penultima-in-europa-solo-il-199-degli-adulti-usa-questi-strumenti/"
+          }
+         ]
+        },
+        {
+         "cifra": "69%",
+         "testo": "I docenti che la usano, tra i 2.105 che hanno risposto a un'indagine.",
+         "domanda": "E voi, per che cosa la usate?",
+         "fonti": [
+          {
+           "testo": "INDIRE e Tecnica della Scuola, 2026",
+           "indirizzo": "https://www.tecnicadellascuola.it/ia-a-scuola-luso-tra-i-docenti-sale-dal-574-al-69-presentata-lindagine-indire-tecnica-della-scuola-a-didacta-abruzzo-2026"
+          }
+         ]
+        },
+        {
+         "cifra": "2 agosto",
+         "testo": "Dal 2 agosto 2026, in Europa, un chatbot deve dire che è una macchina.",
+         "domanda": "Vi è mai capitato di non capirlo?",
+         "fonti": [
+          {
+           "testo": "Milano Finanza, 2026",
+           "indirizzo": "https://www.milanofinanza.it/news/ai-act-dal-2-agosto-2026-entrano-in-vigore-gli-obblighi-di-trasparenza-per-i-chatbot-ecco-cosa-202607311152178104"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "A coppie, due minuti: *quale vi tocca di più, e perché?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Cos'è un'Intelligenza Artificiale?",
+   "minuti": 17,
+   "pagine": [
+    {
+     "id": "non-e",
+     "titolo": "Che cosa NON è un'Intelligenza Artificiale",
+     "slide": "4 e 5",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "HAL 9000",
+         "immagine": {
+          "file": "libera-hal.svg",
+          "descrizione": "Un disegno dell'occhio rosso di HAL 9000, dal film «2001: Odissea nello spazio»",
+          "crediti": "Cryteria, CC BY 3.0",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Pensa, mente, ha paura di essere spento. È in un film del 1968: **una macchina così non esiste.**"
+        },
+        {
+         "titolo": "WALL-E",
+         "immagine": {
+          "file": "",
+          "didascalia": "Il robot WALL-E, dal film di animazione"
+         },
+         "testo": "È un robot curioso, che si innamora. **Le IA di oggi non provano emozioni**, anche quando scrivono di provarle."
+        },
+        {
+         "titolo": "Google",
+         "immagine": {
+          "file": "libera-google.svg",
+          "descrizione": "Il logo di Google",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Trova pagine scritte da altri. **Attenzione:** dal 2025, in cima, può esserci un riassunto scritto dall'IA. E può sbagliare."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Il cinema ci ha abituati male. *E voi, che cosa vi aspettavate da un'IA?*"
+      }
+     ]
+    },
+    {
+     "id": "definizioni",
+     "titolo": "Possibili definizioni di IA",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Alan Turing",
+         "immagine": {
+          "file": "libera-turing.jpg",
+          "descrizione": "Alan Turing a Princeton, nel 1936",
+          "crediti": "Princeton, 1936. Pubblico dominio",
+          "centro": "50% 25%",
+          "libera": true
+         },
+         "testo": "**1936.** Inventa, sulla carta, la struttura del computer.\n**1950.** Propone un test: è «intelligente» la macchina che, in una conversazione, **non si distingue da una persona**."
+        },
+        {
+         "titolo": "John McCarthy",
+         "immagine": {
+          "file": "",
+          "didascalia": "John McCarthy al lavoro davanti a un grande computer"
+         },
+         "testo": "**1956.** Conia il termine «Intelligenza Artificiale».\nLa definisce «**scienza ed ingegneria di creare macchine intelligenti**»."
+        },
+        {
+         "titolo": "Marvin Minsky",
+         "immagine": {
+          "file": "libera-minsky.jpg",
+          "descrizione": "Marvin Minsky a BergamoScienza, nel 2006",
+          "crediti": "David Orban, CC BY 2.0",
+          "centro": "50% 25%",
+          "libera": true
+         },
+         "testo": "**1968.** Per molti è il padre dell'IA.\n«La scienza di far fare alle macchine cose che **richiederebbero intelligenza se fatte dagli uomini**»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "definizione-legge",
+     "titolo": "E oggi? La definizione della legge europea",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "catena",
+       "voci": [
+        {
+         "titolo": "Riceve",
+         "testo": "Entrano dei dati: un testo, una foto, dei numeri. È l'**input**.",
+         "esempio": "**Il filtro della posta.** Arriva una mail.",
+         "segno": "posta"
+        },
+        {
+         "titolo": "Deduce",
+         "testo": "Nessuno ha scritto la risposta: la ricava il sistema, con un certo grado di **autonomia**.",
+         "esempio": "Somiglia a tante truffe già viste.",
+         "segno": "cerca"
+        },
+        {
+         "titolo": "Produce",
+         "testo": "Escono previsioni, contenuti, raccomandazioni o decisioni. È l'**output**.",
+         "esempio": "Dice: «È spam, al 97%».",
+         "segno": "percento"
+        },
+        {
+         "titolo": "Ha effetti",
+         "testo": "Il risultato cambia qualcosa: ciò che leggiamo, che compriamo, che decidiamo.",
+         "esempio": "La mail finisce nella cartella dello spam.",
+         "segno": "cestino"
+        }
+       ]
+      },
+      {
+       "tipo": "citazione",
+       "testo": "«un sistema automatizzato progettato per funzionare con livelli di autonomia variabili […] che, per obiettivi espliciti o impliciti, deduce dall'input che riceve come generare output quali previsioni, contenuti, raccomandazioni o decisioni che possono influenzare ambienti fisici o virtuali»",
+       "fonti": [
+        {
+         "testo": "AI Act, art. 3",
+         "indirizzo": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-3"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La parola chiave è *deduce*. Se segue solo regole scritte da noi, per la legge non è IA."
+      }
+     ]
+    },
+    {
+     "id": "turing",
+     "titolo": "Il test di Turing, dal vivo",
+     "tempo": 6,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Una domanda personale. Per esempio: «Il ricordo più bello di una gita scolastica?»."
+          },
+          {
+           "testo": "Un collega scrive la risposta su un foglio, in tre righe."
+          },
+          {
+           "testo": "Il formatore fa la stessa domanda a un chatbot: «Rispondi come un docente, in tre righe»."
+          },
+          {
+           "testo": "Si leggono le due risposte, senza dire di chi sono."
+          },
+          {
+           "testo": "Si vota per alzata di mano: **chi è la persona?** Che cosa vi ha convinto?"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "barre",
+         "titolo": "Quante volte la macchina è stata scambiata per la persona",
+         "unita": "%",
+         "massimo": 100,
+         "voci": [
+          {
+           "nome": "GPT-4.5",
+           "valore": 73,
+           "forte": true
+          },
+          {
+           "nome": "LLaMa 3.1",
+           "valore": 56
+          },
+          {
+           "nome": "ELIZA, 1966",
+           "valore": 23
+          },
+          {
+           "nome": "GPT-4o",
+           "valore": 21
+          }
+         ]
+        },
+        {
+         "tipo": "testo",
+         "testo": "Conversazioni di 5 minuti, con una persona e una macchina insieme. Ai primi due era stato chiesto di recitare un personaggio. [Jones e Bergen, 2025](https://arxiv.org/abs/2503.23674)",
+         "misura": "piccolo"
+        },
+        {
+         "tipo": "riquadro",
+         "tono": "forte",
+         "misura": "grande",
+         "testo": "**Imitare bene non vuol dire capire.**"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "intelligenze",
+     "titolo": "Di quale intelligenza parliamo?",
+     "slide": "7",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "intelligenze",
+       "voci": [
+        {
+         "breve": "Musicale",
+         "titolo": "Musicale",
+         "persona": "Cantare, suonare, sentire il ritmo.",
+         "macchina": "Crea una canzone in pochi secondi, imitando quelle che ha ascoltato. Non ha gusti e non si commuove.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "1"
+        },
+        {
+         "breve": "Corporeo-\ncinestetica",
+         "titolo": "Corporeo-cinestetica",
+         "persona": "Muoversi, costruire, usare le mani.",
+         "macchina": "I robot camminano e spostano pacchi. Allacciare una scarpa, facile per un bambino, resta difficile.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "1"
+        },
+        {
+         "breve": "Interpersonale",
+         "titolo": "Interpersonale",
+         "persona": "Capire gli altri, collaborare, consolare.",
+         "macchina": "Imita un tono gentile, perché l'ha trovato nei testi. Non prova niente per chi ha davanti.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "0"
+        },
+        {
+         "breve": "Linguistica",
+         "titolo": "Linguistica",
+         "persona": "Parlare, leggere, scrivere, raccontare.",
+         "macchina": "Scrive, riassume e traduce scegliendo la parola più probabile. Non sa se quello che scrive è vero.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "2"
+        },
+        {
+         "breve": "Logico-\nmatematica",
+         "titolo": "Logico-matematica",
+         "persona": "Contare, ragionare, trovare la strategia.",
+         "macchina": "Calcola più in fretta di chiunque: dal 1997 batte i campioni di scacchi. Un chatbot però può sbagliare un conto, perché sceglie parole.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "2"
+        },
+        {
+         "breve": "Naturalistica",
+         "titolo": "Naturalistica",
+         "persona": "Osservare e riconoscere piante e animali.",
+         "macchina": "Dà un nome a una pianta da una foto o a un uccello dal canto. Non ha mai camminato in un bosco.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "2"
+        },
+        {
+         "breve": "Intrapersonale",
+         "titolo": "Intrapersonale",
+         "persona": "Conoscersi, capire che cosa si prova.",
+         "macchina": "Nessuna macchina lo fa. Può scrivere «sono felice», ma sono solo parole.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "0"
+        },
+        {
+         "breve": "Visuo-\nspaziale",
+         "titolo": "Visuo-spaziale",
+         "persona": "Immaginare, disegnare, orientarsi.",
+         "macchina": "Riconosce oggetti e crea immagini. Può confondersi per un particolare che noi non notiamo neppure.",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "giudizio": "2"
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "La teoria di Howard Gardner (1983) è discussa. Qui serve come lente, non per misurare le persone.",
+       "misura": "piccolo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Classificazione in base alle capacità",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "ani",
+     "titolo": "Classificazione in base alle capacità: IA debole (ANI)",
+     "slide": "8 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Sistemi che svolgono uno o più compiti specifici grazie all'[[addestramento]] fornito dall'uomo, **senza consapevolezza** di ciò che fanno. È l'unica forma di IA che esiste oggi."
+      },
+      {
+       "tipo": "lineaTempo",
+       "disposizione": "schede",
+       "voci": [
+        {
+         "anno": "1997",
+         "titolo": "Deep Blue",
+         "testo": "Deep Blue (IBM) batte il campione mondiale di scacchi Garry Kasparov. **Non sapeva di giocare a scacchi.**",
+         "immagine": {
+          "file": "l1-deep-blue.svg",
+          "descrizione": "Disegno: una scacchiera e un computer di fronte al re",
+          "adatta": "intera",
+          "libera": true
+         },
+         "link": {
+          "testo": "Il video",
+          "indirizzo": "https://www.youtube.com/watch?v=KF6sLCeBj0s"
+         }
+        },
+        {
+         "anno": "Anni 2000",
+         "quando": 2005,
+         "titolo": "Consigli e ricerca",
+         "testo": "Si diffonde l'IA per la profilazione dei clienti, le raccomandazioni e la ricerca: Amazon, Google, Netflix.",
+         "immagine": {
+          "file": "l1-consigli.svg",
+          "descrizione": "Disegno: una persona ha scelto due prodotti e il programma gliene consiglia un terzo",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "anno": "2017",
+         "titolo": "Transformer",
+         "testo": "Google pubblica «Attention Is All You Need»: nasce l'architettura Transformer. Ogni parola tiene conto delle altre.",
+         "immagine": {
+          "file": "l1-attenzione.svg",
+          "descrizione": "Disegno: nella frase «Il gatto non sale sul tavolo: è stanco», «stanco» si collega a «gatto» più che a «tavolo»",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "anno": "2018-2022",
+         "quando": 2022,
+         "titolo": "Da GPT-1 a ChatGPT",
+         "testo": "OpenAI sviluppa la serie GPT, da GPT-1 a GPT-3. Il 30 novembre 2022 lancia **ChatGPT**.",
+         "immagine": {
+          "file": "l1-gpt.svg",
+          "descrizione": "Disegno: tre cerchi, sempre più grandi, per GPT-1, GPT-2 e GPT-3. Le aree sono in proporzione al numero di parametri",
+          "adatta": "intera",
+          "libera": true
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "agi-asi",
+     "titolo": "Classificazione in base alle capacità: IA forte e super IA",
+     "slide": "9 e 10",
+     "blocchi": [
+      {
+       "tipo": "scalini",
+       "voci": [
+        {
+         "titolo": "IA debole (ANI)",
+         "immagine": {
+          "file": "libera-ani.svg",
+          "descrizione": "Nove quadratini, uno solo è colorato: sa fare una cosa sola",
+          "adatta": "intera",
+          "libera": true
+         },
+         "stato": "C'è già: è l'unica che esiste.",
+         "testo": "Svolge uno o più compiti precisi, grazie all'addestramento fornito dall'uomo."
+        },
+        {
+         "titolo": "IA forte (AGI)",
+         "ipotesi": true,
+         "immagine": {
+          "file": "libera-agi.svg",
+          "descrizione": "Nove quadratini, tutti colorati: saprebbe fare tutto, come una persona",
+          "adatta": "intera",
+          "libera": true
+         },
+         "stato": "NON è disponibile.",
+         "testo": "Saprebbe imparare da sola, capire a fondo i problemi e trasferire ciò che sa a problemi nuovi."
+        },
+        {
+         "titolo": "Super IA (ASI)",
+         "ipotesi": true,
+         "immagine": {
+          "file": "libera-asi.svg",
+          "descrizione": "I nove quadratini di una persona e altri intorno: saprebbe fare di più",
+          "adatta": "intera",
+          "libera": true
+         },
+         "stato": "Non si sa se sarà mai possibile.",
+         "testo": "Un sistema cosciente, consapevole delle proprie capacità e di ciò che ha intorno."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "opinioni",
+     "titolo": "Super IA: opinioni divergenti",
+     "slide": "11 e 12 revisionate",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "**Se un giorno una macchina fosse più intelligente di noi, sarebbe un pericolo?** Questi due scienziati hanno vinto insieme il [premio Turing 2018](https://www.acm.org/media-center/2019/march/turing-award-2018) per le reti neurali. Eppure rispondono in modo opposto."
+      },
+      {
+       "tipo": "persone",
+       "voci": [
+        {
+         "nome": "Geoffrey Hinton",
+         "chi": "Premio Nobel per la Fisica 2024. Nel 2023 ha lasciato Google per parlare liberamente dei rischi.",
+         "immagine": {
+          "file": "libera-hinton.jpg",
+          "descrizione": "Geoffrey Hinton parla a Stoccolma, nella settimana del premio Nobel 2024",
+          "centro": "50% 30%",
+          "libera": true
+         },
+         "tesi": "Sì: potrebbe sfuggirci di mano.",
+         "citazione": "«In questo momento non sono più intelligenti di noi, per quanto ne so. Ma penso che presto potrebbero esserlo.»",
+         "fonti": [
+          {
+           "testo": "BBC, 2023, riportata dal Christian Science Monitor",
+           "indirizzo": "https://www.csmonitor.com/Science/2023/0503/Heed-the-warning-signs-Godfather-of-AI-cautions-misuse-of-AI"
+          }
+         ],
+         "nota": "Traduzione nostra.",
+         "segno": "attenzione",
+         "perche": "**Perché.** Di solito chi è più intelligente comanda. Lui conosce un solo caso contrario: un neonato con la sua mamma. [Premio Nobel, intervista](https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/)"
+        },
+        {
+         "nome": "Yann LeCun",
+         "chi": "Ha guidato la ricerca sull'IA di Meta. Poi ha fondato un'azienda sua, AMI Labs.",
+         "immagine": {
+          "file": "libera-lecun.jpg",
+          "descrizione": "Yann LeCun parla a una conferenza, nel 2018",
+          "centro": "50% 20%",
+          "libera": true
+         },
+         "tesi": "No: resterà uno strumento.",
+         "citazione": "«L'intelligenza non ha niente a che vedere con il desiderio di dominare. Non è vero nemmeno per gli esseri umani.»",
+         "fonti": [
+          {
+           "testo": "Financial Times, 2023, riportata da Business Insider",
+           "indirizzo": "https://businessinsider.in/tech/news/youre-wrongly-conditioned-by-sci-fi-to-believe-robots-want-to-kill-humans-metas-ai-boss-says/amp_articleshow/104587516.cms"
+          }
+         ],
+         "nota": "Traduzione nostra.",
+         "segno": "macchina",
+         "perche": "**Perché.** I chatbot non capiscono il mondo fisico, non ragionano e non fanno piani. Un gatto, dice, ci riesce meglio. [Intervista, 2024](https://lexfridman.com/yann-lecun-3-transcript/)"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "In piedi, lungo una linea: da «mi preoccupa molto» a «sono tranquillo». *Perché vi siete messi lì?*",
+       "risposta": "Sono previsioni, non fatti: oggi la super IA non esiste."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Classificazione in base alle diverse tecnologie",
+   "minuti": 20,
+   "pagine": [
+    {
+     "id": "glossario-1",
+     "titolo": "Glossario essenziale (1/2)",
+     "slide": "13 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Per orientarsi tra le tecnologie disponibili è utile condividere alcuni termini chiave."
+      },
+      {
+       "tipo": "definizioni",
+       "voci": [
+        {
+         "termine": "Algoritmo",
+         "testo": "Sequenza finita di istruzioni elementari, eseguibili da un computer, per risolvere un problema o produrre un risultato. **Come una ricetta.**"
+        },
+        {
+         "termine": "Machine learning (ML)",
+         "testo": "Apprendimento automatico: tecniche con cui un sistema apprende dai dati, anziché seguire regole scritte da un programmatore."
+        },
+        {
+         "termine": "Deep learning (DL)",
+         "testo": "Una parte del machine learning, basata su reti neurali profonde, cioè con molti strati. Imita, in modo semplificato, l'organizzazione dei neuroni nel cervello."
+        },
+        {
+         "termine": "Reti neurali (NN)",
+         "testo": "Modelli matematici composti da neuroni artificiali interconnessi. Sono la base di tutto il deep learning."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "glossario-2",
+     "titolo": "Glossario essenziale (2/2)",
+     "slide": "14 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Termini dell'IA generativa, indispensabili per usare in modo consapevole ChatGPT, Claude o Gemini."
+      },
+      {
+       "tipo": "definizioni",
+       "voci": [
+        {
+         "termine": "LLM",
+         "testo": "Large Language Model: rete neurale di grandi dimensioni, addestrata su enormi quantità di testo per elaborare e generare il linguaggio. Per esempio GPT, Claude, Gemini."
+        },
+        {
+         "termine": "IA generativa",
+         "testo": "Sistemi capaci di produrre contenuti nuovi (testo, immagini, audio, video) a partire da una richiesta."
+        },
+        {
+         "termine": "Prompt",
+         "testo": "L'istruzione che l'utente scrive all'IA. La qualità della risposta dipende molto da come è formulata."
+        },
+        {
+         "termine": "Allucinazione",
+         "testo": "Errore tipico degli LLM: informazioni plausibili ma **false**, con fatti, fonti o citazioni inventati. Va sempre verificato ciò che l'IA afferma."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "insiemi",
+     "titolo": "Classificazione in base alle diverse tecnologie",
+     "slide": "16",
+     "blocchi": [
+      {
+       "tipo": "insiemi",
+       "voci": [
+        {
+         "zona": "ia",
+         "titolo": "Intelligenza artificiale",
+         "testo": "Il campo più grande: tutte le tecniche per far fare a una macchina cose che, di solito, richiedono intelligenza.\nDire «è un'IA» quindi dice poco: bisogna chiedersi quale tecnica usa."
+        },
+        {
+         "zona": "regole",
+         "titolo": "Programmi deterministici",
+         "breve": "Programmi\ndeterministici",
+         "testo": "Le regole le scrive una persona. Con gli stessi dati danno sempre la stessa risposta.\nSi può controllare ogni passaggio. Ma se manca una regola il programma non sa che cosa fare."
+        },
+        {
+         "zona": "ml",
+         "titolo": "Machine learning",
+         "testo": "La persona mostra gli esempi. Le regole le ricava la macchina, provando e correggendosi.\nServe quando la regola non si riesce a scrivere. La risposta è una probabilità."
+        },
+        {
+         "zona": "reti",
+         "titolo": "Reti neurali e deep learning",
+         "breve": "Reti neurali e\ndeep learning",
+         "testo": "Machine learning fatto con neuroni artificiali disposti su molti strati.\nQui ci sono i chatbot, i traduttori, i programmi che creano immagini. Ne parliamo nella lezione 2."
+        },
+        {
+         "zona": "fuori",
+         "titolo": "Fuori dall'insieme",
+         "breve": "Altri programmi",
+         "testo": "Tanti programmi non sono IA: la calcolatrice, la sveglia, un foglio di calcolo. Fanno conti o ripetono sempre le stesse azioni.\nNessuno li chiama «intelligenti», anche se sono molto utili."
+        }
+       ],
+       "esempi": [
+        {
+         "testo": "Deep Blue, scacchi, 1997",
+         "breve": "Deep Blue",
+         "zona": "regole"
+        },
+        {
+         "testo": "Filtro antispam che impara",
+         "breve": "Filtro antispam",
+         "zona": "ml"
+        },
+        {
+         "testo": "ChatGPT",
+         "zona": "reti"
+        },
+        {
+         "testo": "Calcolatrice",
+         "zona": "fuori"
+        },
+        {
+         "testo": "Riconoscere un volto",
+         "zona": "reti"
+        },
+        {
+         "testo": "ELIZA, chatbot, 1966",
+         "breve": "ELIZA",
+         "zona": "regole"
+        },
+        {
+         "testo": "Prezzo di una casa",
+         "zona": "ml"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "confronto",
+     "titolo": "Programmi «tradizionali» e machine learning: il confronto",
+     "slide": "17",
+     "blocchi": [
+      {
+       "tipo": "confronto",
+       "titoli": {
+        "entra": "Entra",
+        "macchina": "Il computer",
+        "esce": "Esce"
+       },
+       "voci": [
+        {
+         "titolo": "Programmazione classica",
+         "sotto": "algoritmi",
+         "entra": [
+          {
+           "testo": "Dati / input"
+          },
+          {
+           "testo": "Regole"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Risposte desiderate",
+           "forte": true
+          }
+         ],
+         "esempio": "**Uno sconto del 20%.** La regola la sappiamo e la scriviamo noi: prezzo per 0,80."
+        },
+        {
+         "titolo": "Addestramento",
+         "sotto": "machine learning",
+         "entra": [
+          {
+           "testo": "Dati / input"
+          },
+          {
+           "testo": "Risposte desiderate"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "IA addestrata (regole)",
+           "forte": true
+          }
+         ],
+         "esempio": "**Riconoscere un gatto.** La regola non la sappiamo scrivere: mostriamo migliaia di foto."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "filtro-regole",
+     "titolo": "Un filtro antispam con le regole",
+     "tempo": 4,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "filtroRegole",
+       "parole": [
+        {
+         "testo": "vinto"
+        },
+        {
+         "testo": "gratis"
+        },
+        {
+         "testo": "clicca"
+        },
+        {
+         "testo": "premio"
+        },
+        {
+         "testo": "offerta"
+        },
+        {
+         "testo": "subito"
+        },
+        {
+         "testo": "urgente"
+        },
+        {
+         "testo": "telefono"
+        }
+       ],
+       "spam": [
+        {
+         "testo": "Hai vinto un premio: clicca subito"
+        },
+        {
+         "testo": "Offerta gratis solo per oggi, clicca qui"
+        },
+        {
+         "testo": "Urgente: conto bloccato, clicca subito"
+        },
+        {
+         "testo": "Hai vinto un telefono gratis"
+        },
+        {
+         "testo": "Ritira subito il premio in denaro"
+        },
+        {
+         "testo": "Ultima offerta: guadagni facili da casa"
+        }
+       ],
+       "normali": [
+        {
+         "testo": "La riunione è spostata a martedì"
+        },
+        {
+         "testo": "Domani verifica di tecnologia"
+        },
+        {
+         "testo": "La nostra classe ha vinto il torneo"
+        },
+        {
+         "testo": "Ingresso gratis al museo per la classe"
+        },
+        {
+         "testo": "Urgente: manca la firma per la gita"
+        },
+        {
+         "testo": "Oggi si esce un'ora prima"
+        }
+       ],
+       "nuovi": [
+        {
+         "testo": "Clicca subito: telefono gratis!",
+         "spam": true
+        },
+        {
+         "testo": "La classe ha vinto la gita"
+        },
+        {
+         "testo": "Complimenti! Ritira il buono sconto",
+         "spam": true
+        },
+        {
+         "testo": "Premio alla classe più ordinata"
+        },
+        {
+         "testo": "Urgente: riunione oggi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "filtro-esempi",
+     "titolo": "Lo stesso filtro, con gli esempi",
+     "tempo": 5,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "filtroEsempi",
+       "spam": [
+        {
+         "testo": "Hai vinto un premio: clicca subito"
+        },
+        {
+         "testo": "Offerta gratis solo per oggi, clicca qui"
+        },
+        {
+         "testo": "Urgente: conto bloccato, clicca subito"
+        },
+        {
+         "testo": "Hai vinto un telefono gratis"
+        },
+        {
+         "testo": "Ritira subito il premio in denaro"
+        },
+        {
+         "testo": "Ultima offerta: guadagni facili da casa"
+        }
+       ],
+       "normali": [
+        {
+         "testo": "La riunione è spostata a martedì"
+        },
+        {
+         "testo": "Domani verifica di tecnologia"
+        },
+        {
+         "testo": "La nostra classe ha vinto il torneo"
+        },
+        {
+         "testo": "Ingresso gratis al museo per la classe"
+        },
+        {
+         "testo": "Urgente: manca la firma per la gita"
+        },
+        {
+         "testo": "Oggi si esce un'ora prima"
+        }
+       ],
+       "nuovi": [
+        {
+         "testo": "Clicca subito: telefono gratis!",
+         "spam": true
+        },
+        {
+         "testo": "La classe ha vinto la gita"
+        },
+        {
+         "testo": "Complimenti! Ritira il buono sconto",
+         "spam": true
+        },
+        {
+         "testo": "Premio alla classe più ordinata"
+        },
+        {
+         "testo": "Urgente: riunione oggi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "caratteristiche",
+     "titolo": "Caratteristiche dell'Intelligenza Artificiale",
+     "slide": "18",
+     "blocchi": [
+      {
+       "tipo": "identita",
+       "esempi": [
+        {
+         "nome": "Un traduttore"
+        },
+        {
+         "nome": "Un chatbot"
+        },
+        {
+         "nome": "Un'app che riconosce le piante"
+        }
+       ],
+       "parti": [
+        {
+         "titolo": "Ha bisogno di",
+         "segno": "dati",
+         "voci": [
+          {
+           "testo": "dati",
+           "segno": "dati",
+           "esempi": [
+            "Milioni di frasi già tradotte.",
+            "Miliardi di parole: libri, siti, conversazioni.",
+            "Migliaia di foto, con il nome della pianta."
+           ]
+          },
+          {
+           "testo": "algoritmi",
+           "segno": "algoritmo",
+           "esempi": [
+            "Le istruzioni per correggersi dopo ogni errore.",
+            "Le istruzioni per indovinare la parola che segue.",
+            "Le istruzioni per correggersi dopo ogni errore."
+           ]
+          },
+          {
+           "testo": "potenza di calcolo",
+           "segno": "calcolo",
+           "esempi": [
+            "Computer molto potenti.",
+            "Migliaia di processori, per settimane.",
+            "Un computer potente. Dopo, basta il telefono."
+           ]
+          }
+         ]
+        },
+        {
+         "titolo": "Comprende",
+         "segno": "strati",
+         "dentro": true,
+         "voci": [
+          {
+           "testo": "molte altre categorie"
+          },
+          {
+           "testo": "machine learning"
+          },
+          {
+           "testo": "reti neurali"
+          },
+          {
+           "testo": "deep learning"
+          }
+         ],
+         "nota": "I tre esempi in alto stanno tutti nel riquadro più interno."
+        },
+        {
+         "titolo": "È capace di",
+         "segno": "spunte",
+         "voci": [
+          {
+           "testo": "elaborare e generare dati",
+           "segno": "calcoli",
+           "esempi": [
+            "Dà una probabilità a ogni parola possibile.",
+            "Legge una tabella e ne ricava un grafico.",
+            "Dà un nome e una probabilità: «ortica, 92%»."
+           ]
+          },
+          {
+           "testo": "generare testi",
+           "segno": "testo",
+           "esempi": [
+            "Riscrive una frase in un'altra lingua.",
+            "Risponde, riassume, corregge.",
+            "—"
+           ]
+          },
+          {
+           "testo": "generare immagini",
+           "segno": "figura",
+           "esempi": [
+            "—",
+            "Molti chatbot oggi creano anche immagini.",
+            "—"
+           ]
+          }
+         ]
+        },
+        {
+         "titolo": "Non può",
+         "segno": "divieto",
+         "no": true,
+         "voci": [
+          {
+           "testo": "comprendere i significati",
+           "esempi": [
+            "Traduce «in bocca al lupo» senza sapere che cos'è un lupo.",
+            "Spiega come si nuota. Non è mai entrato in acqua.",
+            "Scrive «ortica» e non sa che cosa vuol dire pungersi."
+           ]
+          },
+          {
+           "testo": "provare emozioni",
+           "esempi": [
+            "Traduce allo stesso modo una lettera d'amore e una bolletta.",
+            "Può scrivere «mi dispiace». Non gli dispiace.",
+            "Un bosco o un muro: per lei è lo stesso."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il quadro normativo: l'AI Act europeo",
+   "minuti": 6,
+   "pagine": [
+    {
+     "id": "ai-act",
+     "titolo": "Il quadro normativo: l'AI Act europeo",
+     "slide": "15 revisionata",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Regolamento (UE) 2024/1689. **Più il rischio è alto, più regole ci sono.**"
+      },
+      {
+       "tipo": "livelli",
+       "voci": [
+        {
+         "titolo": "Rischio inaccettabile",
+         "regola": "Vietato.",
+         "testo": "Social scoring, manipolazione, polizia predittiva. A scuola: leggere le emozioni."
+        },
+        {
+         "titolo": "Rischio alto",
+         "regola": "Permesso con obblighi stringenti.",
+         "testo": "IA in istruzione, lavoro, sanità, giustizia, infrastrutture critiche."
+        },
+        {
+         "titolo": "Rischio limitato",
+         "regola": "Obblighi di trasparenza.",
+         "testo": "Chatbot, [[deepfake]], contenuti sintetici: chi li usa deve saperlo."
+        },
+        {
+         "titolo": "Rischio minimo",
+         "regola": "Libero utilizzo.",
+         "testo": "Filtri antispam, videogiochi con IA, sistemi di raccomandazione semplici."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Si applica a tappe: divieti da febbraio 2025, trasparenza da agosto 2026, rischio alto da dicembre 2027 ([rinviato](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX%3A32026R1744)).",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "quale-livello",
+     "titolo": "Otto casi: qual è il livello di rischio?",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "colori": true,
+       "altro": "Non proprio. Provare con un altro livello.",
+       "gruppi": [
+        {
+         "id": "v",
+         "numero": "4",
+         "titolo": "Inaccettabile"
+        },
+        {
+         "id": "a",
+         "numero": "3",
+         "titolo": "Alto"
+        },
+        {
+         "id": "l",
+         "numero": "2",
+         "titolo": "Limitato"
+        },
+        {
+         "id": "m",
+         "numero": "1",
+         "titolo": "Minimo"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Un programma corregge l'esame e propone il voto.",
+         "breve": "Propone il voto dell'esame",
+         "gruppo": "a",
+         "perche": "Valutare gli apprendimenti è ad alto rischio (allegato III).",
+         "segno": "scheda"
+        },
+        {
+         "testo": "Un sistema dà un punteggio a ogni cittadino.",
+         "breve": "Punteggio ai cittadini",
+         "gruppo": "v",
+         "perche": "È il «social scoring»: vietato (art. 5).",
+         "segno": "persona"
+        },
+        {
+         "testo": "Un chatbot risponde sul sito del Comune.",
+         "breve": "Chatbot del Comune",
+         "gruppo": "l",
+         "perche": "Si può usare, ma deve dire che è una macchina (art. 50).",
+         "segno": "chat"
+        },
+        {
+         "testo": "Il filtro antispam della posta.",
+         "breve": "Filtro antispam",
+         "gruppo": "m",
+         "perche": "Nessun obbligo particolare.",
+         "segno": "posta"
+        },
+        {
+         "testo": "Una telecamera in classe legge le emozioni dal volto.",
+         "breve": "Emozioni lette in classe",
+         "gruppo": "v",
+         "perche": "Riconoscere le emozioni a scuola è vietato (art. 5).",
+         "segno": "occhio"
+        },
+        {
+         "testo": "Un video falso fa parlare un cantante famoso.",
+         "breve": "Video falso di un cantante",
+         "gruppo": "l",
+         "perche": "Va dichiarato che è artificiale (art. 50). Se danneggia la persona può essere anche un reato.",
+         "segno": "pellicola"
+        },
+        {
+         "testo": "Un programma sceglie chi chiamare per un lavoro.",
+         "breve": "Scelta per un lavoro",
+         "gruppo": "a",
+         "perche": "Decidere del lavoro delle persone è ad alto rischio (allegato III).",
+         "segno": "cartella"
+        },
+        {
+         "testo": "Gli avversari di un videogioco.",
+         "breve": "Avversari di un videogioco",
+         "gruppo": "m",
+         "perche": "Nessun obbligo particolare.",
+         "segno": "gioco"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Alcuni campi d'applicazione",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "campi-1",
+     "titolo": "Alcuni campi d'applicazione (1/2)",
+     "slide": "19",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Smartphone",
+         "immagine": {
+          "file": "l1-smartphone.jpg",
+          "descrizione": "Una mano tiene uno smartphone con il simbolo di un assistente vocale",
+          "centro": "50% 40%",
+          "libera": true
+         },
+         "testo": "**Entra** la foto del viso, la voce, le parole scritte.\n**Esce** lo sblocco, la traduzione, la parola suggerita dalla tastiera."
+        },
+        {
+         "titolo": "Smart speaker",
+         "immagine": {
+          "file": "l4-altoparlante.jpg",
+          "descrizione": "Un altoparlante intelligente con uno schermo",
+          "centro": "50% 45%",
+          "libera": true
+         },
+         "testo": "**Entra** la voce, che diventa parole scritte.\n**Esce** una risposta letta ad alta voce, oppure un'azione: accendere la luce."
+        },
+        {
+         "titolo": "Automotive",
+         "immagine": {
+          "file": "l1-automotive.jpg",
+          "descrizione": "Un'automobile in città, con dei cerchi luminosi intorno: sono i sensori",
+          "centro": "50% 50%",
+          "libera": true
+         },
+         "testo": "**Entrano** le immagini delle telecamere.\n**Esce** una frenata o una sterzata. A Londra certi [taxi guidano da soli](https://www.lapresse.it/tecnologia/2026/09/03/il-robotaxi-debutta-sulle-strade-di-londra/), sorvegliati."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "*Quante volte l'avete usata oggi,* senza pensarci?"
+      }
+     ]
+    },
+    {
+     "id": "campi-2",
+     "titolo": "Alcuni campi d'applicazione (2/2)",
+     "slide": "19 revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Robot e droni",
+         "immagine": {
+          "file": "l1-robot.jpg",
+          "descrizione": "Un robot a forma di cane in una strada di città",
+          "centro": "40% 25%",
+          "libera": true
+         },
+         "testo": "Vedono gli ostacoli, si muovono da soli, prendono e spostano oggetti.\n**Esempi:** robot industriali, droni di consegna, robot umanoidi come Atlas, Optimus e Figure."
+        },
+        {
+         "titolo": "Assistenti IA generativi",
+         "immagine": {
+          "file": "libera-chatgpt.jpg",
+          "descrizione": "Una mano tiene un telefono, accanto alla scritta ChatGPT",
+          "crediti": "Jernej Furman, CC BY 2.0",
+          "centro": "50% 50%",
+          "libera": true
+         },
+         "testo": "**ChatGPT** di OpenAI, **Claude** di Anthropic, **Gemini** di Google, **Copilot** di Microsoft.\nScrivono, riassumono, traducono. Le differenze le vediamo nella **lezione 3**."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Proviamo",
+   "minuti": 15,
+   "pagine": [
+    {
+     "id": "stress-test",
+     "titolo": "Mettiamo alla prova un chatbot: quanto ci possiamo fidare?",
+     "tempo": 9,
+     "blocchi": [
+      {
+       "tipo": "consegna",
+       "fare": "A coppie: due domande a un chatbot, una vera e una con un tranello. Poi si controlla la risposta, **frase per frase**.",
+       "fine": "Tre frasi vostre, da completare qui sotto."
+      },
+      {
+       "tipo": "passi",
+       "colonne": 2,
+       "voci": [
+        {
+         "testo": "**La domanda.** Ogni coppia ne scrive una della propria disciplina, di cui conosce bene la risposta."
+        },
+        {
+         "testo": "**Il tranello.** Una seconda domanda su qualcosa che non esiste: un libro mai scritto, una data sbagliata."
+        },
+        {
+         "testo": "**Al chatbot.** Il formatore le scrive alla lavagna, con il proprio accesso."
+        },
+        {
+         "testo": "**Il semaforo.** Frase per frase: verde è giusto, giallo non lo so, rosso è sbagliato."
+        },
+        {
+         "testo": "**La verifica.** Ogni giallo si controlla su due fonti: libro di testo, enciclopedia, sito ufficiale."
+        },
+        {
+         "testo": "**Si riprova.** Si riscrive la richiesta: «Se non sei sicuro dillo. Indica le fonti». Cambia qualcosa?"
+        }
+       ]
+      },
+      {
+       "tipo": "schede",
+       "passaggi": false,
+       "voci": [
+        {
+         "titolo": "Lo userei per…",
+         "segno": "spunta",
+         "testo": "Una frase per coppia."
+        },
+        {
+         "titolo": "NON lo userei per…",
+         "segno": "divieto",
+         "testo": "Una frase per coppia."
+        },
+        {
+         "titolo": "Con gli studenti farei così…",
+         "segno": "studenti",
+         "testo": "Una frase per coppia."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quickdraw",
+     "titolo": "Quick, Draw! Una rete indovina i nostri disegni",
+     "slide": "21",
+     "tempo": 4,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-quickdraw.jpg",
+          "descrizione": "Tanti disegni fatti a mano dai giocatori di «Quick, Draw!»",
+          "crediti": "Disegni dei giocatori. Google, CC BY 4.0",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "tipo": "riquadro",
+         "tono": "attenzione",
+         "titolo": "Attenzione",
+         "testo": "I disegni vengono conservati, con il Paese e l'ora, e possono diventare pubblici: ce ne sono 50 milioni. Mai nomi, mai firme. [Che cosa contiene la raccolta](https://github.com/googlecreativelab/quickdraw-dataset)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Aprire [quickdraw.withgoogle.com](https://quickdraw.withgoogle.com/). Non chiede un account. In italiano si chiama «Presto, disegna!»."
+          },
+          {
+           "testo": "Il gioco dice che cosa disegnare: 6 disegni, 20 secondi ciascuno. Una rete neurale prova a indovinare mentre disegniamo."
+          },
+          {
+           "testo": "Un disegno riconosciuto: **quali tratti l'hanno aiutata?**"
+          },
+          {
+           "testo": "Uno non riconosciuto: guardiamo come l'hanno disegnato gli altri."
+          }
+         ],
+         "grande": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "titolo": "Google Labs: la vetrina degli esperimenti",
+     "slide": "21",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "**[Google Labs](https://labs.google/)** è il posto dove Google fa provare al pubblico i suoi esperimenti con l'IA. Chi li prova aiuta a capire se funzionano. Ci interessa perché qui si vede in anticipo che cosa potrebbe arrivare nei programmi di tutti. **Potrebbe:** ecco tre storie vere."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "È cresciuto",
+         "segno": "cresce",
+         "testo": "**NotebookLM** nasce qui nel 2023, con il nome Project Tailwind. Risponde solo partendo dai documenti che gli diamo.",
+         "domanda": "Oggi è un prodotto vero e si chiama Gemini Notebook.",
+         "fonti": [
+          {
+           "testo": "Google, luglio 2026",
+           "indirizzo": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+          }
+         ],
+         "link": {
+          "testo": "Come si usa: lezione 3",
+          "indirizzo": "#docenti-3-notebook"
+         }
+        },
+        {
+         "titolo": "Ha chiuso",
+         "segno": "croce",
+         "testo": "**Whisk** univa tre immagini in una nuova: un soggetto, un luogo, uno stile.",
+         "domanda": "Google lo ha spento il 30 aprile 2026. Chi lo usava ha dovuto cambiare.",
+         "fonti": [
+          {
+           "testo": "Google, marzo 2026",
+           "indirizzo": "https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html"
+          }
+         ]
+        },
+        {
+         "titolo": "È fermo",
+         "segno": "pausa",
+         "testo": "**Learn Your Way** trasforma la pagina di un libro in una lezione su misura, con domande ed esempi.",
+         "domanda": "È nato per la scuola. A dicembre 2026 la sua pagina dice: «in costruzione».",
+         "fonti": [
+          {
+           "testo": "Google Research, 2025",
+           "indirizzo": "https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai/"
+          }
+         ],
+         "link": {
+          "testo": "Vedere se ha riaperto",
+          "indirizzo": "https://learnyourway.withgoogle.com/"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "tono": "attenzione",
+       "titolo": "Serve a noi, non alla classe",
+       "testo": "Chiede 18 anni e un account Google personale. Quello che scriviamo può essere letto da persone che controllano il servizio: mai nomi, mai dati della scuola. [Domande frequenti di Google Labs](https://labs.google/fx/en/faq)"
+      }
+     ]
+    },
+    {
+     "id": "labs-strumenti",
+     "titolo": "Google Labs: sei strumenti da conoscere",
+     "slide": "21",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "Flow",
+         "segno": "pellicola",
+         "testo": "Crea brevi video e immagini.\n*Per esempio:* un vulcano in eruzione, per aprire la lezione.",
+         "nota": "**In Italia sì.** 18 anni, account Google.",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://flow.google.com/"
+         }
+        },
+        {
+         "titolo": "Gemini Notebook",
+         "segno": "libro",
+         "testo": "Risponde sui nostri documenti.\n*Per esempio:* dieci domande di ripasso dai nostri appunti.",
+         "nota": "**In Italia sì.** È nella [lezione 3](#docenti-3-notebook).",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://notebooklm.google/"
+         }
+        },
+        {
+         "titolo": "Flow Music",
+         "segno": "musica",
+         "testo": "Compone canzoni da una frase.\n*Per esempio:* la canzone delle tabelline, in stile rock.",
+         "nota": "**Da provare:** 18 anni. Google non dice in quali Paesi funziona.",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://www.flowmusic.app/"
+         }
+        },
+        {
+         "titolo": "Stitch",
+         "segno": "telefono",
+         "testo": "Disegna le schermate di un'app.\n*Per esempio:* un'app per la biblioteca di classe.",
+         "nota": "**Da provare:** versione di prova. Età e Paesi non indicati.",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://stitch.google.com/"
+         }
+        },
+        {
+         "titolo": "Playground",
+         "segno": "gioco",
+         "testo": "Crea piccoli videogiochi.\n*Per esempio:* un gioco sulle capitali, senza programmare.",
+         "nota": "**Non per tutti:** 18 anni, solo alcuni Paesi.",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://labs.google/playground"
+         }
+        },
+        {
+         "titolo": "Project Genie",
+         "segno": "mondo",
+         "testo": "Crea un mondo da esplorare.\n*Per esempio:* una piazza dell'antica Roma.",
+         "nota": "**Non per tutti:** serve l'abbonamento Google AI Ultra.",
+         "link": {
+          "testo": "Apri",
+          "indirizzo": "https://labs.google/projectgenie"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Controllato il 30 dicembre 2026 sulle pagine ufficiali. Sono esperimenti: possono cambiare o sparire. Provarli sempre prima della lezione."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Rischi e cautele",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "successo",
+     "titolo": "È già successo",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "Sentenze inventate",
+         "testo": "Firenze, marzo 2025. Negli atti di una causa ci sono sentenze della Cassazione che non esistono. Secondo l'avvocato le aveva cercate una collaboratrice, con ChatGPT.",
+         "fonti": [
+          {
+           "testo": "Diritto.it",
+           "indirizzo": "https://www.diritto.it/intelligenza-artificiale-atti-difensivi-allucinazio/"
+          },
+          {
+           "testo": "AGI, 2025",
+           "indirizzo": "https://www.agi.it/cronaca/news/2025-03-28/giudici-avvocatti-uso-improprio-chatgpt-30654198/"
+          }
+         ]
+        },
+        {
+         "cifra": "45%",
+         "testo": "Le risposte dei chatbot sulle notizie con almeno un problema importante. Ne hanno controllate 2.709 i giornalisti di 22 radio e TV pubbliche, in 18 Paesi.",
+         "fonti": [
+          {
+           "testo": "EBU e BBC, ottobre 2025",
+           "indirizzo": "https://www.ebu.ch/Report/MIS-BBC/NI_AI_2025.pdf"
+          }
+         ]
+        },
+        {
+         "cifra": "5 milioni di euro",
+         "testo": "La multa del Garante alla società di Replika, un «amico virtuale». Usava i dati personali senza una base legale e non controllava l'età. C'è un ricorso, ancora aperto.",
+         "fonti": [
+          {
+           "testo": "Garante privacy, 2025",
+           "indirizzo": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10132048"
+          }
+         ]
+        },
+        {
+         "cifra": "Da 1 a 5 anni",
+         "testo": "La pena per chi danneggia una persona diffondendo, senza il suo consenso, immagini o voci false fatte con l'IA. A Rimini, a ottobre 2026, è stato denunciato un minorenne per dei falsi nudi.",
+         "fonti": [
+          {
+           "testo": "Codice penale, art. 612-quater",
+           "indirizzo": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-iii/art612quater.html"
+          },
+          {
+           "testo": "ANSA, 2026",
+           "indirizzo": "https://www.ansa.it/sito/notizie/cronaca/2026/10/01/falsi-nudi-con-lintelligenza-artificiale-denunciato-minore-a-rimini_ea42f320-d793-46cf-b966-970d26030436.html"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Chi ne risponde?",
+       "risposta": "Una persona o un'azienda. Mai la macchina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "In classe e chiusura",
+   "minuti": 4,
+   "pagine": [
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "attivitaAlunni",
+         "gruppi": [
+          {
+           "titolo": "Primaria",
+           "voci": [
+            {
+             "titolo": "IA o non IA?",
+             "testo": "Dodici oggetti, tre risposte.",
+             "scheda": "l1-ia-o-non-ia.pdf",
+             "nome": "IA o non IA.pdf",
+             "ordine": "primaria",
+             "classi": "Classi 1ª, 2ª e 3ª",
+             "durata": 40,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Il robot ubbidiente",
+             "testo": "Un algoritmo, camminando.",
+             "scheda": "l1-robot-ubbidiente.pdf",
+             "nome": "Il robot ubbidiente.pdf",
+             "ordine": "primaria",
+             "classi": "Classi 2ª, 3ª e 4ª",
+             "durata": 45,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Persona o macchina?",
+             "testo": "Il gioco dell'imitazione di Turing.",
+             "scheda": "l1-persona-o-macchina.pdf",
+             "nome": "Persona o macchina.pdf",
+             "ordine": "primaria",
+             "classi": "Classi 3ª, 4ª e 5ª",
+             "durata": 50,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Otto modi di essere intelligenti",
+             "testo": "Che cosa so fare io, e una macchina?",
+             "scheda": "l1-otto-intelligenze.pdf",
+             "nome": "Otto modi di essere intelligenti.pdf",
+             "ordine": "primaria",
+             "classi": "Classi 4ª e 5ª",
+             "durata": 50,
+             "computer": "Senza computer"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tipo": "riquadro",
+         "testo": "Nessun alunno usa l'IA da solo: bastano carta e matita, o la mostra il docente. [Norme e minori](#documento-norme)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "attivitaAlunni",
+         "gruppi": [
+          {
+           "titolo": "Secondaria",
+           "voci": [
+            {
+             "titolo": "La tombola dell'IA",
+             "testo": "Che cosa entra e che cosa esce?",
+             "scheda": "l1-tombola.pdf",
+             "nome": "La tombola dell'IA.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 1ª e 2ª",
+             "durata": 45,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Regole o esempi?",
+             "testo": "Un filtro antispam, fatto a mano.",
+             "scheda": "l1-regole-o-esempi.pdf",
+             "nome": "Regole o esempi.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 2ª e 3ª",
+             "durata": 60,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Quattro livelli di rischio",
+             "testo": "Otto situazioni e una legge.",
+             "scheda": "l1-quattro-livelli.pdf",
+             "nome": "Quattro livelli di rischio.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 2ª e 3ª",
+             "durata": 50,
+             "computer": "Senza computer"
+            },
+            {
+             "titolo": "Parla con ELIZA",
+             "testo": "Il chatbot del 1966, a carte scoperte.",
+             "scheda": "l1-eliza.pdf",
+             "nome": "Parla con ELIZA.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 1ª, 2ª e 3ª",
+             "durata": 50,
+             "computer": "Il docente alla lavagna",
+             "link": {
+              "testo": "Apri ELIZA",
+              "indirizzo": "#docenti-1-eliza"
+             }
+            },
+            {
+             "titolo": "Stress test",
+             "testo": "Il docente chiede, la classe verifica.",
+             "scheda": "l1-stress-test.pdf",
+             "nome": "Stress test.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 2ª e 3ª",
+             "durata": 60,
+             "computer": "Il docente alla lavagna",
+             "link": {
+              "testo": "Alla pagina",
+              "indirizzo": "#docenti-1-stress-test"
+             }
+            },
+            {
+             "titolo": "Presto, disegna!",
+             "testo": "Venti secondi per un disegno.",
+             "scheda": "l1-presto-disegna.pdf",
+             "nome": "Presto, disegna.pdf",
+             "ordine": "secondaria",
+             "classi": "Classi 1ª, 2ª e 3ª",
+             "durata": 45,
+             "computer": "Il docente alla lavagna",
+             "link": {
+              "testo": "Apri il gioco",
+              "indirizzo": "https://quickdraw.withgoogle.com/"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eliza",
+     "titolo": "Parla con ELIZA, il chatbot del 1966",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "eliza",
+       "saluto": "Ciao. Che cosa ti preoccupa?",
+       "esempi": [
+        "Sono stanca di correggere verifiche",
+        "Mia madre non usa il computer",
+        "Sono un tostapane",
+        "Il sole è verde"
+       ],
+       "regole": [
+        {
+         "cerca": "parole che parlano di farsi male o di violenza",
+         "trova": "\\b(?:morire|uccider\\p{L}*|ammazzar\\p{L}*|suicid\\p{L}*|farmi (?:del )?male|tagliarmi|mi picchia\\p{L}*|violenz[ae])",
+         "dice": [
+          "Di questo non si parla con un programma: serve una persona di cui ti fidi, subito. Per bambini e ragazzi il Telefono Azzurro risponde giorno e notte: 1.96.96."
+         ],
+         "nota": "Questa regola l'abbiamo aggiunta noi: certe cose non sono un gioco."
+        },
+        {
+         "cerca": "«ciao», «buongiorno»",
+         "trova": "^(?:ciao|salve|buongiorno|buonasera|ehi)\\b",
+         "dice": [
+          "Ciao. Di che cosa vuoi parlare?",
+          "Ciao. Come va oggi?"
+         ]
+        },
+        {
+         "cerca": "«ho sognato», «sogno»",
+         "trova": "\\b(?:sognat[oa]|sogn[oi])\\b",
+         "dice": [
+          "Che cosa ti fa pensare quel sogno?",
+          "Fai spesso sogni così?"
+         ]
+        },
+        {
+         "cerca": "una persona cara, come «mia madre»",
+         "trova": "\\b((?:l[ae] |il |i |gli )?(?:mi[ao]|mie|miei) (?:madre|mamma|padre|papà|sorell[ae]|fratell[oi]|nonn[aoi]|figli[ao]?|marito|moglie|compagn[aoi]|famiglia|genitori|amic[aoi]))(?!\\p{L})",
+         "dice": [
+          "{}: raccontami di più.",
+          "{}: che cosa ti viene in mente?"
+         ]
+        },
+        {
+         "cerca": "«mi sento …»",
+         "trova": "\\bmi sento ([^.,;:!?]+)",
+         "dice": [
+          "Perché ti senti {}?",
+          "Da quando ti senti {}?"
+         ]
+        },
+        {
+         "cerca": "«non riesco a …»",
+         "trova": "\\bnon riesco (?:più )?a ([^.,;:!?]+)",
+         "dice": [
+          "Che cosa ti impedisce di {}?",
+          "Che cosa succede quando provi a {}?"
+         ]
+        },
+        {
+         "cerca": "«ho paura …»",
+         "trova": "\\bho (paura[^.,;:!?]*)",
+         "dice": [
+          "Da quando hai {}?"
+         ]
+        },
+        {
+         "cerca": "«penso che …», «credo che …»",
+         "trova": "\\b(?:penso|credo) ((?:che|di) [^.,;:!?]+)",
+         "dice": [
+          "Che cosa ti fa pensare {}?"
+         ]
+        },
+        {
+         "cerca": "«sono …»",
+         "trova": "\\bsono ([^.,;:!?]+)",
+         "dice": [
+          "Da quanto tempo sei {}?",
+          "Come ti fa stare, essere {}?"
+         ]
+        },
+        {
+         "cerca": "«voglio …», «vorrei …»",
+         "trova": "\\b(?:voglio|vorrei) ([^.,;:!?]+)",
+         "dice": [
+          "Perché vuoi {}?",
+          "Che cosa cambierebbe, per te?"
+         ]
+        },
+        {
+         "cerca": "«non posso …»",
+         "trova": "\\bnon posso ([^.,;:!?]+)",
+         "dice": [
+          "Che cosa succederebbe, se potessi {}?"
+         ]
+        },
+        {
+         "cerca": "«mi piace …»",
+         "trova": "\\bmi (piacciono|piace) ([^.,;:!?]+)",
+         "dice": [
+          "Da quando ti {}?"
+         ]
+        },
+        {
+         "cerca": "«odio …»",
+         "trova": "\\bodio ([^.,;:!?]+)",
+         "dice": [
+          "Perché odi {}?"
+         ]
+        },
+        {
+         "cerca": "«computer», «robot», «macchina»",
+         "trova": "\\b(?:computer|robot|macchin[ae]|chatbot|chatgpt|intelligenza artificiale|programm[ai])\\b",
+         "dice": [
+          "Le macchine ti preoccupano?",
+          "Che cosa c'entrano le macchine con te?"
+         ]
+        },
+        {
+         "cerca": "«ho …»",
+         "trova": "\\bho ([^.,;:!?]+)",
+         "dice": [
+          "Che effetto ti fa, avere {}?",
+          "Perché mi dici che hai {}?"
+         ]
+        },
+        {
+         "cerca": "«scuola», «classe», «alunni»",
+         "trova": "\\b(?:scuol[ae]|class[ei]|alunn[aio]|compiti|verific\\p{L}+|lezion[ei]|maestr[aoi]|professor\\p{L}*)\\b",
+         "dice": [
+          "Che cosa succede a scuola?",
+          "Come ti trovi a scuola?"
+         ]
+        },
+        {
+         "cerca": "«sempre»",
+         "trova": "\\bsempre\\b",
+         "dice": [
+          "Proprio sempre? Fammi un esempio."
+         ]
+        },
+        {
+         "cerca": "«mai»",
+         "trova": "\\bmai\\b",
+         "dice": [
+          "Proprio mai?"
+         ]
+        },
+        {
+         "cerca": "«tutti», «nessuno»",
+         "trova": "\\b(?:tutti|tutte|nessuno)\\b",
+         "dice": [
+          "Pensi a una persona in particolare?"
+         ]
+        },
+        {
+         "cerca": "«perché»",
+         "trova": "\\bperch[eéè](?!\\p{L})",
+         "dice": [
+          "È proprio questo il motivo?",
+          "Ci sono altri motivi?"
+         ]
+        },
+        {
+         "cerca": "un punto di domanda",
+         "trova": "\\?\\s*$",
+         "dice": [
+          "Perché me lo chiedi?",
+          "E tu che risposta ti dai?"
+         ]
+        },
+        {
+         "cerca": "«sì»",
+         "trova": "^s[iì](?!\\p{L})",
+         "dice": [
+          "Sembra una cosa sicura. Perché?"
+         ]
+        },
+        {
+         "cerca": "«no»",
+         "trova": "^no\\b",
+         "dice": [
+          "Perché no?"
+         ]
+        }
+       ],
+       "altrimenti": [
+        "Capisco. Continua.",
+        "Che cosa ti fa pensare?",
+        "Raccontami di più.",
+        "E come ti fa stare?"
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "ELIZA è di Joseph Weizenbaum, MIT. Queste regole in italiano sono state scritte per il corso. Non impara, non registra, non invia niente. [La storia, IEEE Spectrum](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot)"
+      }
+     ]
+    },
+    {
+     "id": "kasparov",
+     "titolo": "In chiusura",
+     "slide": "22",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-deep-blue.jpg",
+          "descrizione": "Deep Blue: un computer di IBM come quello che batté Kasparov nel 1997",
+          "crediti": "Deep Blue. James the photographer, CC BY 2.0",
+          "centro": "50% 35%",
+          "libera": true
+         }
+        },
+        {
+         "tipo": "testo",
+         "testo": "**Garry Kasparov**, il campione battuto da Deep Blue nel 1997. Vent'anni dopo è salito sul palco del TED per parlarne."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "coppie",
+         "sinistra": {
+          "titolo": "Le macchine hanno…",
+          "segno": "macchina"
+         },
+         "destra": {
+          "titolo": "Noi abbiamo…",
+          "segno": "persona"
+         },
+         "voci": [
+          {
+           "a": "i calcoli",
+           "segnoA": "calcoli",
+           "b": "la comprensione",
+           "segnoB": "idea"
+          },
+          {
+           "a": "istruzioni",
+           "segnoA": "istruzioni",
+           "b": "uno scopo",
+           "segnoB": "bersaglio"
+          },
+          {
+           "a": "l'obiettività",
+           "segnoA": "bilancia",
+           "b": "la passione",
+           "segnoB": "cuore"
+          }
+         ]
+        },
+        {
+         "tipo": "citazione",
+         "grande": true,
+         "testo": "«C'è una cosa che solo un essere umano può fare: sognare.»",
+         "fonti": [
+          {
+           "testo": "TED, aprile 2017: «Don't fear intelligent machines. Work with them»",
+           "indirizzo": "https://www.ted.com/talks/garry_kasparov_don_t_fear_intelligent_machines_work_with_them"
+          }
+         ],
+         "nota": "Circa 15 minuti. Traduzione nostra."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tre-cose",
+     "titolo": "Tre cose da portare a casa",
+     "blocchi": [
+      {
+       "tipo": "passi",
+       "grande": true,
+       "copri": true,
+       "voci": [
+        {
+         "testo": "**Oggi esiste solo l'IA debole.** Compiti precisi, senza sapere che cosa fa."
+        },
+        {
+         "testo": "**Impara dagli esempi e risponde con una probabilità.** Può essere sicura e sbagliare."
+        },
+        {
+         "testo": "**Si controlla sempre.** Due fonti, nessun dato personale. Decide una persona."
+        }
+       ]
+      },
+      {
+       "tipo": "domanda",
+       "testo": "Diciamo a un chatbot «Sei sicuro?». Lui si scusa e cambia risposta. Che cosa dimostra?",
+       "risposte": [
+        {
+         "testo": "Che adesso ha capito di sbagliare",
+         "perche": "Non capisce: ha prodotto le parole più adatte dopo la nostra obiezione."
+        },
+        {
+         "testo": "Che la prima risposta era giusta",
+         "perche": "Non lo sappiamo: né la prima né la seconda sono state controllate."
+        },
+        {
+         "testo": "Niente: bisogna verificare anche la seconda risposta",
+         "giusta": true,
+         "perche": "Un chatbot spesso cambia idea per accontentarci. Conta la fonte, non il tono."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Quale di queste è un'Intelligenza Artificiale?",
+         "risposte": [
+          {
+           "testo": "Un forno che si spegne dopo 30 minuti",
+           "perche": "Segue una regola scritta: passati 30 minuti, spegni."
+          },
+          {
+           "testo": "Una calcolatrice scientifica",
+           "perche": "Fa conti difficili, ma sempre con le stesse regole."
+          },
+          {
+           "testo": "Un programma che riconosce i funghi da una foto",
+           "giusta": true,
+           "perche": "Nessuno ha scritto la regola: l'ha ricavata da migliaia di foto."
+          }
+         ]
+        },
+        {
+         "testo": "Quale tipo di IA esiste oggi?",
+         "risposte": [
+          {
+           "testo": "Solo l'IA debole",
+           "giusta": true,
+           "perche": "Compiti precisi, senza consapevolezza. Vale anche per i chatbot."
+          },
+          {
+           "testo": "L'IA debole e l'IA forte",
+           "perche": "L'IA forte non è ancora disponibile, e non si sa quando lo sarà."
+          },
+          {
+           "testo": "Tutte e tre",
+           "perche": "La super IA per ora è solo un'ipotesi."
+          }
+         ]
+        },
+        {
+         "testo": "Che cos'è un prompt?",
+         "risposte": [
+          {
+           "testo": "La risposta dell'IA",
+           "perche": "La risposta è l'output."
+          },
+          {
+           "testo": "La richiesta che scriviamo all'IA",
+           "giusta": true,
+           "perche": "Più è chiara, più la risposta è utile."
+          },
+          {
+           "testo": "Un errore dell'IA",
+           "perche": "L'errore tipico si chiama allucinazione."
+          }
+         ]
+        },
+        {
+         "testo": "Un filtro antispam impara dagli esempi. Che cosa succede se segniamo come «spam» i messaggi della scuola?",
+         "risposte": [
+          {
+           "testo": "Comincia a bloccare i messaggi della scuola",
+           "giusta": true,
+           "perche": "Impara quello che gli mostriamo, errori compresi."
+          },
+          {
+           "testo": "Se ne accorge e li ignora",
+           "perche": "Non sa che cosa è la scuola. Si fida degli esempi."
+          },
+          {
+           "testo": "Niente: le regole sono fisse",
+           "perche": "Le regole fisse sono dell'altro filtro, quello scritto da noi."
+          }
+         ]
+        },
+        {
+         "testo": "Un programma propone i voti degli esami. Per l'AI Act che rischio ha?",
+         "risposte": [
+          {
+           "testo": "Minimo",
+           "perche": "Minimo è il filtro antispam."
+          },
+          {
+           "testo": "Nessuno, se il programma è preciso",
+           "perche": "Il livello dipende dall'uso, non dalla precisione."
+          },
+          {
+           "testo": "Alto",
+           "giusta": true,
+           "perche": "Decide qualcosa di importante per la vita di una persona."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video",
+     "titolo": "Video e attività online",
+     "slide": "8, 14, 18, 21 e 22",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Video",
+         "voci": [
+          {
+           "titolo": "Garry Kasparov: non temere le macchine intelligenti",
+           "indirizzo": "https://www.ted.com/talks/garry_kasparov_don_t_fear_intelligent_machines_work_with_them",
+           "nota": "TED 2017, circa 15 minuti, in inglese."
+          },
+          {
+           "titolo": "La partita tra Deep Blue e Kasparov",
+           "indirizzo": "https://www.youtube.com/watch?v=KF6sLCeBj0s",
+           "nota": "Il video della slide 8."
+          }
+         ]
+        },
+        {
+         "titolo": "Attività online",
+         "voci": [
+          {
+           "titolo": "Quick, Draw! (Presto, disegna!)",
+           "indirizzo": "https://quickdraw.withgoogle.com/",
+           "nota": "Senza account. I disegni vengono conservati."
+          },
+          {
+           "titolo": "Google Labs",
+           "indirizzo": "https://labs.google/",
+           "nota": "Esperimenti di Google. Per maggiorenni, con account."
+          },
+          {
+           "titolo": "Dizionario dell'intelligenza artificiale",
+           "indirizzo": "https://www.intelligenzaartificialeitalia.net/post/il-dizionario-dell-intelligenza-artificiale-i-termini-che-devi-conoscere",
+           "nota": "Il glossario citato nelle slide."
+          },
+          {
+           "titolo": "Mappa «Caratteristiche dell'IA»",
+           "indirizzo": "https://www.mindomo.com/mindmap/7eff2367da34446b947bd5cf039ec134",
+           "nota": "La mappa della slide 18."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "23",
+     "blocchi": [
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Domande, dubbi, riflessioni?",
+       "prossima": "Come si addestra un'Intelligenza Artificiale. Tre amici, un leopardo e una rete neurale da costruire insieme."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

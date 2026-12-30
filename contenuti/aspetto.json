@@ -1,0 +1,10 @@
+{
+ "tema": "scuro",
+ "carattere": "Verdana, \"DejaVu Sans\", Geneva, sans-serif",
+ "spazi": 100,
+ "angoli": 8,
+ "colori": {
+  "scuro": {},
+  "chiaro": {}
+ }
+}

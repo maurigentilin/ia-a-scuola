@@ -1,0 +1,88 @@
+{
+ "titolo": "L'IA a scuola",
+ "sottotitolo": "Corso di formazione per docenti di scuola primaria e secondaria di primo grado",
+ "aree": [
+  {
+   "id": "docenti",
+   "titolo": "Docenti",
+   "descrizione": "Le stesse lezioni, da seguire da soli e con i propri tempi.",
+   "stato": "pronta"
+  },
+  {
+   "id": "studenti",
+   "titolo": "Studenti",
+   "descrizione": "Attività di laboratorio, sempre insieme a un docente.",
+   "stato": "preparazione"
+  }
+ ],
+ "lezioni": [
+  {
+   "numero": 1,
+   "titolo": "Introduzione all'Intelligenza Artificiale",
+   "docenti": "docenti/lezione-1.json"
+  },
+  {
+   "numero": 2,
+   "titolo": "Come addestrare un'Intelligenza Artificiale",
+   "docenti": "docenti/lezione-2.json"
+  },
+  {
+   "numero": 3,
+   "titolo": "IA generativa e generazione di testo",
+   "docenti": "docenti/lezione-3.json"
+  },
+  {
+   "numero": 4,
+   "titolo": "IA generativa multimediale",
+   "docenti": "docenti/lezione-4.json"
+  },
+  {
+   "numero": 5,
+   "titolo": "IA per il lavoro del docente"
+  },
+  {
+   "numero": 6,
+   "titolo": "Etica, privacy e quadro normativo"
+  },
+  {
+   "numero": 7,
+   "titolo": "IA, società e futuro"
+  }
+ ],
+ "documenti": [
+  {
+   "id": "norme",
+   "titolo": "Norme e minori",
+   "file": "documenti/norme.json"
+  },
+  {
+   "id": "fonti",
+   "titolo": "Fonti e crediti",
+   "file": "documenti/fonti.json"
+  }
+ ],
+ "menu": [
+  {
+   "titolo": "Glossario",
+   "indirizzo": "#glossario",
+   "segno": "libro"
+  },
+  {
+   "titolo": "Schede",
+   "indirizzo": "#schede",
+   "segno": "scheda"
+  },
+  {
+   "titolo": "Norme e minori",
+   "indirizzo": "#documento-norme",
+   "segno": "info"
+  },
+  {
+   "titolo": "Fonti e crediti",
+   "indirizzo": "#documento-fonti",
+   "segno": "info"
+  }
+ ],
+ "areaFormatore": "https://claude.ai/artifact/KRunxnFt5otFfND15aiDsX",
+ "copia": true
+}

@@ -1,0 +1,2419 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Provare la connessione e Teachable Machine su un computer del laboratorio."
+  },
+  {
+   "testo": "Preparare su ogni computer due cartelle, «Cani» e «Gatti», con almeno 20 foto ciascuna, e una cartella «Nuove»."
+  },
+  {
+   "testo": "Tenere pronti 8 gettoni o graffette per il neurone umano."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "Ridurre il laboratorio a 8 minuti."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "Come addestrare un'Intelligenza Artificiale",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina"
+      }
+     ]
+    },
+    {
+     "id": "programmi",
+     "titolo": "Programmi tradizionali e machine learning",
+     "slide": "16 del canovaccio",
+     "blocchi": [
+      {
+       "tipo": "confronto",
+       "titoli": {
+        "entra": "Entra",
+        "macchina": "Il computer",
+        "esce": "Esce"
+       },
+       "voci": [
+        {
+         "titolo": "Programmazione classica",
+         "sotto": "algoritmi",
+         "entra": [
+          {
+           "testo": "Dati / input"
+          },
+          {
+           "testo": "Regole"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Risposte desiderate",
+           "forte": true
+          }
+         ]
+        },
+        {
+         "titolo": "Addestramento",
+         "sotto": "machine learning",
+         "entra": [
+          {
+           "testo": "Dati / input"
+          },
+          {
+           "testo": "Risposte desiderate"
+          }
+         ],
+         "esce": [
+          {
+           "testo": "IA addestrata (regole)",
+           "forte": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Nella lezione 1 abbiamo visto la differenza. *Oggi guardiamo dentro la seconda scatola.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Cosa si intende per addestramento",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "addestramento",
+     "titolo": "Cosa si intende per addestramento?",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "**Da tenere a mente**"
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "immagine": {
+          "file": "libera-rete.svg",
+          "descrizione": "Una rete neurale: tre pallini di ingresso, tre colonne di pallini nascosti, un pallino di uscita",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Parliamo di **[[machine learning]]** (apprendimento automatico) con le **[[reti neurali artificiali]]**."
+        },
+        {
+         "immagine": {
+          "file": "libera-neurone-percettrone.svg",
+          "descrizione": "A sinistra un neurone con dendriti, nucleo e assone. A destra il percettrone, con ingressi, pesi, somma, funzione e uscita",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Queste reti sono **ispirate** al funzionamento dei neuroni."
+        },
+        {
+         "immagine": {
+          "file": "libera-neurone-artificiale.svg",
+          "descrizione": "Un neurone artificiale: ingressi, pesi, bias, somma, funzione e uscita",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Nel cervello i messaggi sono segnali elettrici e chimici. Qui si trasmettono **numeri**, con addizioni e moltiplicazioni."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rete",
+     "titolo": "Una semplice rete neurale",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "rete",
+       "immagine": {
+        "file": "libera-cane.svg",
+        "descrizione": "Un cane con le macchie di un leopardo e un collare rosso",
+        "adatta": "intera",
+        "libera": true
+       },
+       "nota": "Pesi inventati, per seguire i conti",
+       "strati": [
+        {
+         "testo": "strato di ingresso"
+        },
+        {
+         "testo": "strato nascosto"
+        },
+        {
+         "testo": "strato di uscita"
+        }
+       ],
+       "nomi": {
+        "macchie": "macchie",
+        "collare": "collare",
+        "cane": "cane",
+        "leopardo": "leopardo",
+        "si": "Sì",
+        "no": "No"
+       },
+       "domande": {
+        "macchie": "Macchie?",
+        "collare": "Collare?"
+       },
+       "passi": [
+        {
+         "titolo": "Ingresso: i dati in numeri",
+         "testo": "Nella foto si vedono le macchie? C'è un collare? **Sì vale 1, no vale 0.** Qui non si calcola niente: i due numeri passano avanti."
+        },
+        {
+         "titolo": "Pesi: ogni freccia moltiplica",
+         "testo": "Ogni numero viene moltiplicato per il **peso** della freccia. Più è spessa, più quel dato conta. Un peso negativo frena."
+        },
+        {
+         "titolo": "Nascosto: ogni neurone somma",
+         "testo": "Il neurone **somma** ciò che riceve e aggiunge il **bias**, il suo punto di partenza. Se il totale non supera 0 resta spento."
+        },
+        {
+         "titolo": "Uscita: una probabilità",
+         "testo": "Stesso conto: **V = {V}**. Una funzione lo porta tra 0 e 1: **{p}**. La rete risponde: **cane {cane}%, leopardo {leopardo}%**. È quanto è sicura, non la prova che abbia ragione.",
+         "testoPari": "Stesso conto: **V = {V}**. Una funzione lo porta tra 0 e 1: **{p}**. Metà e metà: **la rete non sa decidere**. È quanto è sicura, non la prova che abbia ragione."
+        },
+        {
+         "titolo": "Addestrare: si torna indietro",
+         "testo": "Un esperto dice: **era un cane**. La rete doveva dire 100%. Si misura quanto manca, si torna indietro e si ritoccano un po' **tutti i pesi e i bias**. Poi un'altra foto."
+        }
+       ],
+       "rete": {
+        "nascosti": [
+         {
+          "macchie": 2,
+          "collare": -1,
+          "bias": 0
+         },
+         {
+          "macchie": -1,
+          "collare": 2,
+          "bias": 1
+         },
+         {
+          "macchie": 1,
+          "collare": 1,
+          "bias": -1
+         },
+         {
+          "macchie": -1,
+          "collare": -1,
+          "bias": 1
+         }
+        ],
+        "uscita": [
+         -2,
+         1,
+         2,
+         -1
+        ],
+        "seguito": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "percettrone",
+     "titolo": "Neurone vs Percettrone",
+     "slide": "4",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "figuraZone",
+       "immagine": {
+        "file": "libera-neurone-percettrone.svg",
+        "descrizione": "A sinistra un neurone con dendriti, nucleo e assone. A destra il percettrone, con ingressi, pesi, somma, funzione e uscita",
+        "adatta": "intera",
+        "libera": true
+       },
+       "proporzione": 2.33,
+       "colonne": [
+        {
+         "testo": "Nel cervello"
+        },
+        {
+         "testo": "Nel percettrone"
+        }
+       ],
+       "voci": [
+        {
+         "titolo": "Riceve",
+         "righe": [
+          {
+           "nome": "Dendriti",
+           "testo": "raccolgono i segnali",
+           "x": 15,
+           "y": 50,
+           "l": 16,
+           "a": 45
+          },
+          {
+           "nome": "Ingressi e pesi",
+           "testo": "ogni numero per il suo peso",
+           "x": 64,
+           "y": 50,
+           "l": 16,
+           "a": 85
+          }
+         ]
+        },
+        {
+         "titolo": "Somma",
+         "righe": [
+          {
+           "nome": "Corpo cellulare",
+           "testo": "unisce i segnali",
+           "x": 18,
+           "y": 61,
+           "l": 8,
+           "a": 20
+          },
+          {
+           "nome": "Somma Σ",
+           "testo": "addiziona tutto, più il bias",
+           "x": 75,
+           "y": 49,
+           "l": 8,
+           "a": 34
+          }
+         ]
+        },
+        {
+         "titolo": "Decide",
+         "righe": [
+          {
+           "nome": "Soglia",
+           "testo": "scatta oppure tace",
+           "x": 21.5,
+           "y": 59,
+           "l": 5,
+           "a": 16
+          },
+          {
+           "nome": "Funzione f",
+           "testo": "trasforma la somma in risposta",
+           "x": 81.8,
+           "y": 49,
+           "l": 7,
+           "a": 34
+          }
+         ]
+        },
+        {
+         "titolo": "Trasmette",
+         "righe": [
+          {
+           "nome": "Assone",
+           "testo": "porta avanti il segnale",
+           "x": 33,
+           "y": 55,
+           "l": 26,
+           "a": 45
+          },
+          {
+           "nome": "Uscita",
+           "testo": "la risposta, o un dato per altri neuroni",
+           "x": 90,
+           "y": 50,
+           "l": 13,
+           "a": 22
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "perceptron",
+     "titolo": "Dal neurone biologico al Perceptron",
+     "slide": "4 revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "In natura: il neurone",
+         "immagine": {
+          "file": "libera-neurone.svg",
+          "descrizione": "Un neurone: i dendriti, il corpo della cellula con il nucleo, il lungo assone",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Riceve segnali tramite i dendriti e li integra nel soma, il corpo della cellula.\nSe superano una soglia, trasmette un impulso lungo l'assone. Se non la superano, tace."
+        },
+        {
+         "titolo": "1943: McCulloch e Pitts",
+         "immagine": {
+          "file": "libera-mcculloch-pitts.svg",
+          "descrizione": "Due ingressi che valgono 1, due pesi fissi che valgono 1. La somma è 2, la soglia è 2: risponde sì",
+          "adatta": "intera",
+          "libera": true
+         },
+         "testo": "Primo modello matematico. I pesi sono **fissi**: li sceglie una persona. Calcola, ma non impara."
+        },
+        {
+         "titolo": "1958: Perceptron",
+         "immagine": {
+          "file": "libera-perceptron.jpg",
+          "descrizione": "Un uomo al lavoro sul Mark I Perceptron, la macchina di Rosenblatt",
+          "crediti": "Il Mark I Perceptron. U.S. Navy, 1960",
+          "centro": "35% 40%",
+          "libera": true
+         },
+         "testo": "Rosenblatt: primo neurone **addestrabile**. I pesi si aggiornano in base agli errori: così impara."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Un esempio per capire il concetto di addestramento",
+   "minuti": 17,
+   "pagine": [
+    {
+     "id": "amici",
+     "titolo": "Un esempio per capire il concetto di addestramento",
+     "slide": "5",
+     "blocchi": [
+      {
+       "tipo": "spiegazione",
+       "domanda": "Immaginiamo di avere un solo neurone artificiale al posto del cervello. Dobbiamo decidere: **cane o leopardo?**",
+       "immagine": {
+        "file": "libera-cane-cuccioli.svg",
+        "descrizione": "Un cane con le macchie di un leopardo, con due cuccioli senza macchie",
+        "adatta": "intera",
+        "libera": true
+       },
+       "opzioni": [
+        {
+         "testo": "cane"
+        },
+        {
+         "testo": "leopardo"
+        }
+       ],
+       "giusta": "cane",
+       "frasi": [
+        {
+         "testo": "Guardo la foto e non sono sicuro."
+        },
+        {
+         "testo": "Tre amici, Gigi, Mario e Luca, danno la loro opinione."
+        },
+        {
+         "testo": "Metto insieme le opinioni e decido."
+        },
+        {
+         "testo": "Un biologo conferma o corregge la mia risposta."
+        }
+       ],
+       "peso": "Credibilità",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "frase": "Secondo me è un cane",
+         "dice": "cane",
+         "prima": 1,
+         "dopo": 1
+        },
+        {
+         "nome": "Mario",
+         "frase": "Secondo me è un leopardo",
+         "dice": "leopardo",
+         "prima": 1,
+         "dopo": 0.5
+        },
+        {
+         "nome": "Luca",
+         "frase": "Secondo me è un leopardo",
+         "dice": "leopardo",
+         "prima": 1,
+         "dopo": 0.5
+        }
+       ],
+       "decisione": "leopardo",
+       "correzione": "Risposta errata: è un cane.",
+       "conseguenza": "Torno indietro e modifico i **pesi**, cioè la credibilità, di chi mi ha indotto a sbagliare."
+      }
+     ]
+    },
+    {
+     "id": "numeri",
+     "titolo": "Trasformare le informazioni in numeri",
+     "slide": "6 e 7",
+     "blocchi": [
+      {
+       "tipo": "neurone",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "dice": 1,
+         "peso": 1
+        },
+        {
+         "nome": "Mario",
+         "dice": -1,
+         "peso": 1
+        },
+        {
+         "nome": "Luca",
+         "dice": -1,
+         "peso": 1
+        }
+       ],
+       "bias": 1,
+       "vero": 1,
+       "nota": "**Attenzione:** qui il «bias» è un numero. In etica «bias» vuol dire pregiudizio nei dati: stesso nome, cose diverse.",
+       "spiega": [
+        {
+         "titolo": "Codifica X",
+         "testo": "«Secondo me è un cane» vale **1**.\n«Secondo me è un leopardo» vale **−1**."
+        },
+        {
+         "titolo": "Pesi W",
+         "testo": "Quanto conta ogni amico: la sua credibilità. All'inizio sono casuali: qui tutti 1."
+        },
+        {
+         "titolo": "Bias b",
+         "testo": "Il pregiudizio di partenza: «credo che sia un cane». Qui vale 1."
+        },
+        {
+         "titolo": "Somma V",
+         "testo": "Ogni opinione per il suo peso, tutto sommato, più il bias.\n**V = b + X₁·W₁ + X₂·W₂ + X₃·W₃**"
+        },
+        {
+         "titolo": "Risposta F(V)",
+         "testo": "V maggiore di 0: F(V) = 1, **cane**.\nAltrimenti: F(V) = −1, **leopardo**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "test-1",
+     "titolo": "Primo test",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "neurone",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "dice": 1,
+         "peso": 1
+        },
+        {
+         "nome": "Mario",
+         "dice": -1,
+         "peso": 1
+        },
+        {
+         "nome": "Luca",
+         "dice": -1,
+         "peso": 1
+        }
+       ],
+       "bias": 1,
+       "vero": 1,
+       "frase": "Chi mi ha indotto a sbagliare?"
+      }
+     ]
+    },
+    {
+     "id": "test-2",
+     "titolo": "Secondo test: l'aggiornamento dei pesi",
+     "slide": "9",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Compreso l'errore, torno indietro e modifico i pesi, cioè la credibilità, di chi mi ha indotto a sbagliare."
+      },
+      {
+       "tipo": "neurone",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "dice": 1,
+         "peso": 1
+        },
+        {
+         "nome": "Mario",
+         "dice": -1,
+         "peso": 0.5
+        },
+        {
+         "nome": "Luca",
+         "dice": -1,
+         "peso": 0.5
+        }
+       ],
+       "bias": 1,
+       "vero": 1,
+       "svelto": true,
+       "prima": {
+        "pesi": [
+         1,
+         1,
+         1
+        ],
+        "bias": 1
+       },
+       "frase": "Gigi aveva ragione: il suo peso resta 1. Mario e Luca mi avevano ingannato: il loro si dimezza."
+      }
+     ]
+    },
+    {
+     "id": "test-3",
+     "titolo": "Terzo test: e se Gigi decidesse di mentire?",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "neurone",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "dice": -1,
+         "peso": 1
+        },
+        {
+         "nome": "Mario",
+         "dice": -1,
+         "peso": 0.5
+        },
+        {
+         "nome": "Luca",
+         "dice": -1,
+         "peso": 0.5
+        }
+       ],
+       "bias": 1,
+       "vero": 1,
+       "svelto": true,
+       "frase": "I pesi sono quelli già corretti. Cambia solo quello che dice Gigi."
+      }
+     ]
+    },
+    {
+     "id": "addestrato",
+     "titolo": "Percettrone addestrato",
+     "slide": "11",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Si procede per **tentativi ed errori**: se si sbaglia, si torna indietro e si cambiano **pesi e bias**."
+      },
+      {
+       "tipo": "neurone",
+       "amici": [
+        {
+         "nome": "Gigi",
+         "dice": -1,
+         "peso": 0.75
+        },
+        {
+         "nome": "Mario",
+         "dice": -1,
+         "peso": 0.5
+        },
+        {
+         "nome": "Luca",
+         "dice": -1,
+         "peso": 0.5
+        }
+       ],
+       "bias": 2,
+       "vero": 1,
+       "svelto": true,
+       "prima": {
+        "pesi": [
+         1,
+         0.5,
+         0.5
+        ],
+        "bias": 1
+       },
+       "frase": "Stavolta mi ha ingannato Gigi: il suo peso scende. Alzo anche il bias: adesso parto da 2.",
+       "poi": {
+        "titolo": "E con un leopardo vero?",
+        "vero": -1,
+        "testo": "Tutti e tre dicono «leopardo», e questa volta è vero. Il neurone però risponde ancora cane: **ha visto una foto sola**. Servono molti esempi, di cani e di leopardi."
+       }
+      }
+     ]
+    },
+    {
+     "id": "neurone-umano",
+     "titolo": "Il neurone umano: facciamo la rete con i gettoni",
+     "tempo": 5,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "consegna",
+       "fare": "In cinque: tre amici, un neurone, un biologo. Si gioca con **6 foto**, una alla volta.",
+       "fine": "Un neurone che sa di chi fidarsi: lo dicono i gettoni."
+      },
+      {
+       "tipo": "schede",
+       "passaggi": false,
+       "voci": [
+        {
+         "titolo": "Tre amici",
+         "testo": "In segreto: Gigi dice il vero, Mario tira una moneta, Luca dice il contrario."
+        },
+        {
+         "titolo": "Un neurone",
+         "testo": "Non vede la foto. Ha 2 gettoni per ogni amico, più 2 sul piatto «cane»: è il bias."
+        },
+        {
+         "titolo": "Un biologo",
+         "testo": "Sceglie «cane» o «leopardo» e lo mostra solo agli amici."
+        }
+       ]
+      },
+      {
+       "tipo": "passi",
+       "colonne": 2,
+       "voci": [
+        {
+         "testo": "Ogni amico dice la sua, secondo il ruolo segreto."
+        },
+        {
+         "testo": "Il neurone mette i gettoni sul piatto «cane» o sul piatto «leopardo»."
+        },
+        {
+         "testo": "Vince il piatto con più gettoni. Se sono pari, vince leopardo."
+        },
+        {
+         "testo": "Il biologo dice la risposta giusta."
+        },
+        {
+         "testo": "Se è sbagliata, chi ha indotto all'errore perde un gettone."
+        },
+        {
+         "testo": "Dopo 6 foto: di chi si fida il neurone?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Storia e modi di imparare",
+   "minuti": 8,
+   "pagine": [
+    {
+     "id": "storia",
+     "titolo": "Una lunga storia: dal 1943 al deep learning",
+     "slide": "revisionata",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "lineaTempo",
+       "voci": [
+        {
+         "anno": "1943",
+         "titolo": "McCulloch e Pitts",
+         "testo": "Primo modello matematico di neurone"
+        },
+        {
+         "anno": "1958",
+         "titolo": "Perceptron",
+         "testo": "Rosenblatt: il primo neurone addestrabile"
+        },
+        {
+         "anno": "1969",
+         "titolo": "AI Winter",
+         "testo": "Minsky e Papert mostrano i limiti del Perceptron"
+        },
+        {
+         "anno": "1986",
+         "titolo": "Backpropagation",
+         "testo": "Rumelhart, Hinton, Williams: si addestrano reti con più strati"
+        },
+        {
+         "anno": "2012",
+         "titolo": "AlexNet",
+         "testo": "Il deep learning vince la gara ImageNet: GPU e grandi dataset"
+        },
+        {
+         "anno": "2017",
+         "titolo": "Transformer e LLM",
+         "testo": "Google, OpenAI, Anthropic, Meta: l'era degli LLM"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Perché un'idea del 1986 ha trionfato solo dopo il 2010?",
+       "risposta": "Servivano GPU, grandi dataset e algoritmi migliori."
+      }
+     ]
+    },
+    {
+     "id": "supervisionato",
+     "titolo": "Addestramento supervisionato e NON supervisionato",
+     "slide": "12",
+     "blocchi": [
+      {
+       "tipo": "video",
+       "testo": "Un addestramento come quello dei tre amici è **supervisionato** da un esperto umano. Richiede tempo ed energie: per ogni esempio qualcuno deve dire la risposta giusta.",
+       "domanda": "Siamo sicuri che le IA non possano addestrarsi da sole?",
+       "osservare": "Nei due video nessuno mostra la mossa giusta: i programmi imparano giocando, con punti e penalità.",
+       "voci": [
+        {
+         "titolo": "Un'intelligenza artificiale impara a giocare ad acchiapparella",
+         "fonte": "AI Warehouse, in inglese",
+         "indirizzo": "https://www.youtube.com/watch?v=hCmrMOzx5VA",
+         "immagine": {
+          "file": "",
+          "didascalia": "Una stanza divisa in quadrati, con un cubo arancione e un cubo blu"
+         }
+        },
+        {
+         "titolo": "Nascondino: programmi che inventano strategie",
+         "fonte": "Two Minute Papers, in inglese",
+         "indirizzo": "https://www.youtube.com/watch?v=Lu56xVlZ40M",
+         "immagine": {
+          "file": "",
+          "didascalia": "Un'arena con muri grigi: due personaggi si nascondono dietro delle casse"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "paradigmi",
+     "titolo": "I tre paradigmi dell'apprendimento automatico",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Supervisionato",
+         "testo": "**Impara da esempi etichettati**\nUn «professore» fornisce gli esempi con la risposta corretta.",
+         "nota": "Es.: cane o leopardo, riconoscimento dei volti, diagnosi da immagini mediche."
+        },
+        {
+         "titolo": "Non supervisionato",
+         "testo": "**Trova regolarità nei dati grezzi**\nNessuna etichetta. Il modello scopre da solo gruppi, strutture o anomalie.",
+         "nota": "Es.: gruppi di clienti simili, rilevamento di frodi, compressione dei dati."
+        },
+        {
+         "titolo": "Per rinforzo",
+         "testo": "**Impara per tentativi e ricompense**\nL'IA agisce, riceve premi o penalità e cerca la strategia che porta più punti.",
+         "nota": "Es.: AlphaGo, robot che camminano, rifinitura di ChatGPT, Claude e Gemini ([[RLHF]])."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Spesso i sistemi reali ne combinano più di uno. ChatGPT prima si esercita su enormi quantità di testo, poi viene rifinito con i giudizi delle persone."
+      }
+     ]
+    },
+    {
+     "id": "quale-dei-tre",
+     "titolo": "Quale dei tre? Ogni esempio nel suo gruppo",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "Non proprio. Provare con un altro modo.",
+       "gruppi": [
+        {
+         "id": "s",
+         "titolo": "Supervisionato",
+         "testo": "Qualcuno dà la risposta giusta."
+        },
+        {
+         "id": "n",
+         "titolo": "Non supervisionato",
+         "testo": "Nessuna etichetta: si cercano gruppi."
+        },
+        {
+         "id": "r",
+         "titolo": "Per rinforzo",
+         "testo": "Si prova: premi o penalità."
+        }
+       ],
+       "casi": [
+        {
+         "testo": "L'allenatore guarda ogni bracciata e corregge il nuotatore.",
+         "breve": "Allenatore e nuotatore",
+         "gruppo": "s",
+         "perche": "C'è un esperto che dice ogni volta che cosa è giusto."
+        },
+        {
+         "testo": "Un bambino impara a camminare: cade, si rialza, riprova.",
+         "breve": "Bambino che impara a camminare",
+         "gruppo": "r",
+         "perche": "Impara per tentativi. Il premio è restare in piedi."
+        },
+        {
+         "testo": "Dividiamo dei bottoni in gruppi, senza un criterio già deciso.",
+         "breve": "Bottoni in gruppi",
+         "gruppo": "n",
+         "perche": "Non ci sono etichette: si cercano somiglianze."
+        },
+        {
+         "testo": "Carte per le lingue: davanti la figura, dietro la parola giusta.",
+         "breve": "Carte per le lingue",
+         "gruppo": "s",
+         "perche": "Ogni esempio ha la sua risposta: l'etichetta sta sul retro."
+        },
+        {
+         "testo": "Un'app raggruppa canzoni simili, senza conoscerne il genere.",
+         "breve": "Canzoni simili",
+         "gruppo": "n",
+         "perche": "Trova gruppi nei dati. Il nome lo mette una persona."
+        },
+        {
+         "testo": "Un programma gioca mille partite e tiene le mosse che vincono.",
+         "breve": "Mille partite",
+         "gruppo": "r",
+         "perche": "Prova, riceve un punteggio, ripete ciò che funziona."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Cosa succede in casi più complessi?",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "casi-complessi",
+     "titolo": "Cosa succede in casi più complessi?",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "reteProfonda",
+       "strati": [
+        {
+         "testo": "strato di ingresso"
+        },
+        {
+         "testo": "strati nascosti"
+        },
+        {
+         "testo": "strato di uscita"
+        }
+       ],
+       "uscite": [
+        {
+         "testo": "cane 70%"
+        },
+        {
+         "testo": "leopardo 25%"
+        },
+        {
+         "testo": "gatto 5%"
+        }
+       ],
+       "testo": "Le reti neurali sono composte da numerosi percettroni, disposti in più strati.\nCon due o più strati nascosti la rete si dice **deep**, profonda. Sono le reti del **[[deep learning]]**.",
+       "descrizione": "Una rete neurale profonda: cinque ingressi, tre strati nascosti da sei neuroni, tre uscite. Ogni neurone è collegato a tutti quelli dello strato dopo.",
+       "voci": [
+        {
+         "titolo": "Ingresso",
+         "testo": "Ogni pallino verde riceve un numero."
+        },
+        {
+         "titolo": "Primo strato",
+         "testo": "Ogni pallino azzurro moltiplica, somma e decide, come abbiamo fatto noi."
+        },
+        {
+         "titolo": "Strati dopo",
+         "testo": "Rifanno lo stesso conto sui risultati dello strato prima."
+        },
+        {
+         "titolo": "Uscita",
+         "testo": "Una probabilità per ogni risposta: cane 70%, leopardo 25%, gatto 5%."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "immagine",
+     "titolo": "Casi più complessi: riconoscere un'immagine",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "matrice",
+       "inizio": 9,
+       "voci": [
+        {
+         "titolo": "Immagine",
+         "testo": "Un disegno di 5 per 5 pixel: 25 quadratini, bianchi o neri."
+        },
+        {
+         "titolo": "Codifica",
+         "testo": "Pixel bianco = 1, pixel nero = 0."
+        },
+        {
+         "titolo": "Ingressi",
+         "testo": "Riga per riga sono 25 numeri: 25 ingressi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "risposta",
+     "titolo": "Casi più complessi: dai numeri alla risposta",
+     "slide": "15",
+     "blocchi": [
+      {
+       "tipo": "cifre",
+       "inizio": 9
+      }
+     ]
+    },
+    {
+     "id": "feature",
+     "titolo": "Reti profonde: feature gerarchiche",
+     "slide": "15 revisionata",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Ogni strato nascosto impara caratteristiche (in inglese *[[feature]]*) sempre più astratte. Le costruisce con quelle dello strato prima: tante linee fanno un occhio, occhi e bocca fanno un volto."
+      },
+      {
+       "tipo": "gerarchia",
+       "voci": [
+        {
+         "titolo": "Input",
+         "testo": "Pixel grezzi",
+         "figura": "pixel"
+        },
+        {
+         "titolo": "Strato 1",
+         "testo": "Linee e bordi",
+         "figura": "linee"
+        },
+        {
+         "titolo": "Strato 2",
+         "testo": "Forme: occhi, naso, bocca",
+         "figura": "forme"
+        },
+        {
+         "titolo": "Strato 3",
+         "testo": "Volti completi",
+         "figura": "volti"
+        },
+        {
+         "titolo": "Output",
+         "testo": "Identità riconosciuta",
+         "figura": "esito"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Nessuno programma queste caratteristiche: *emergono dall'addestramento.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Generalizzare, non memorizzare",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "overfitting",
+     "titolo": "Generalizzare, non memorizzare: l'overfitting",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Studente «memorizzatore»",
+         "testo": "Impara a memoria gli esercizi: prende 10 sui compiti già visti, ma fallisce sui problemi nuovi. È l'**[[overfitting]]**."
+        },
+        {
+         "titolo": "Studente «che capisce»",
+         "testo": "Applica il metodo a problemi mai visti. Una rete ben addestrata fa lo stesso: **generalizza**."
+        }
+       ]
+      },
+      {
+       "tipo": "divisione",
+       "titolo": "La soluzione: dividere i dati in tre parti",
+       "unita": "%",
+       "voci": [
+        {
+         "nome": "Training",
+         "valore": 70,
+         "testo": "Per addestrare la rete: qui si aggiornano i pesi."
+        },
+        {
+         "nome": "Validation",
+         "valore": 15,
+         "testo": "Per regolare le impostazioni, per esempio il learning rate."
+        },
+        {
+         "nome": "Test",
+         "valore": 15,
+         "testo": "Per valutare la rete su dati mai visti prima."
+        }
+       ],
+       "nota": "Le percentuali sono indicative: cambiano con la quantità di dati disponibili."
+      }
+     ]
+    },
+    {
+     "id": "memorizzare",
+     "titolo": "Memorizzare o generalizzare? Proviamo",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "memoria",
+       "livelli": [
+        {
+         "vicini": 1,
+         "tappa": true,
+         "titolo": "Impara a memoria ogni foto",
+         "testo": "Ogni eccezione diventa un'isola: il confine è frastagliato. Sulle foto già viste non sbaglia mai, su quelle nuove sbaglia spesso. È lo studente che impara le risposte, non il metodo."
+        },
+        {
+         "vicini": 3,
+         "titolo": "Quasi a memoria",
+         "testo": "Le isole diminuiscono. Qualche foto vista viene sbagliata, ma con quelle nuove va già meglio."
+        },
+        {
+         "vicini": 7,
+         "tappa": true,
+         "titolo": "Cerca la regola",
+         "testo": "Il confine è una linea morbida: ignora le eccezioni e coglie l'andamento. Con le foto nuove dà il meglio."
+        },
+        {
+         "vicini": 15,
+         "titolo": "Regola chiara",
+         "testo": "I due risultati sono quasi uguali. È il segno che la macchina ha capito e non ricordato."
+        },
+        {
+         "vicini": 31,
+         "titolo": "Semplifica",
+         "testo": "La regola resta buona, ma comincia a perdere le curve del confine."
+        },
+        {
+         "vicini": 61,
+         "tappa": true,
+         "titolo": "Semplifica troppo",
+         "testo": "La regola è troppo rozza: sbaglia anche le foto già viste."
+        },
+        {
+         "vicini": 79,
+         "titolo": "Risponde quasi a caso",
+         "testo": "La macchina non distingue più: risponde quasi sempre allo stesso modo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "scala",
+     "titolo": "Stessi principi, scala diversa",
+     "slide": "revisionata",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Le idee viste oggi sono le stesse che fanno funzionare gli [[LLM]]. Cambia la scala, enormemente. Anche la loro risposta è una probabilità: **quale parola viene dopo?**"
+      },
+      {
+       "tipo": "tabella",
+       "grande": true,
+       "intestazioni": {
+        "voce": "",
+        "a": "Perceptron (1958)",
+        "b": "GPT-3 (2020)"
+       },
+       "righe": [
+        {
+         "voce": "Parametri (pesi)",
+         "a": "al massimo 4.096",
+         "b": "175 miliardi"
+        },
+        {
+         "voce": "Dati di addestramento",
+         "a": "50 prove con schede perforate",
+         "b": "300 miliardi di token"
+        },
+        {
+         "voce": "Hardware",
+         "a": "un IBM 704: 5 tonnellate",
+         "b": "migliaia di GPU"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Neuroni con pesi e bias, correzione dell'errore, feature apprese dai dati: *i principi restano gli stessi.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Siamo pronti per addestrare la nostra IA?",
+   "minuti": 17,
+   "pagine": [
+    {
+     "id": "pronti",
+     "titolo": "Siamo pronti per addestrare la nostra IA?",
+     "slide": "16",
+     "blocchi": [
+      {
+       "tipo": "catena",
+       "voci": [
+        {
+         "titolo": "Preparare i dati",
+         "testo": "Raccogliere le foto e dividerle in classi.",
+         "esempio": "48 cani, 80 gatti",
+         "segno": "cartella"
+        },
+        {
+         "titolo": "Scegliere modello e metodo",
+         "testo": "Una rete per le immagini. Metodo supervisionato.",
+         "esempio": "Ogni foto ha la sua etichetta",
+         "segno": "etichetta"
+        },
+        {
+         "titolo": "Addestrare",
+         "testo": "La rete risponde, confronta con l'etichetta, corregge i pesi. Poi ricomincia.",
+         "esempio": "50 volte tutte le foto",
+         "segno": "daCapo"
+        },
+        {
+         "titolo": "Validare",
+         "testo": "Due grafici: quante ne indovina (accuratezza), quanto sono gravi gli errori (perdita).",
+         "esempio": "Li leggiamo tra poco",
+         "segno": "cresce"
+        },
+        {
+         "titolo": "Provare",
+         "testo": "Foto nuove, mai viste: una probabilità per ogni classe.",
+         "esempio": "E una trappola: un orso",
+         "segno": "domanda"
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Le cinque fasi vengono da [eWeek, How to Train an AI Model](https://www.eweek.com/artificial-intelligence/how-to-train-an-ai-model/). Gli esempi sono quelli del nostro laboratorio.",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "classi",
+     "titolo": "Teachable Machine: le classi",
+     "slide": "17 e 18",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "proporzione": 2.33,
+         "immagine": {
+          "file": "libera-tm-classi.svg",
+          "descrizione": "Schema di Teachable Machine: due classi, poi addestramento, poi anteprima",
+          "adatta": "intera",
+          "libera": true
+         },
+         "punti": [
+          {
+           "titolo": "Class 1",
+           "x": 21,
+           "y": 10
+          },
+          {
+           "titolo": "Webcam, Carica",
+           "x": 41,
+           "y": 32
+          },
+          {
+           "titolo": "Addestra modello",
+           "x": 76.8,
+           "y": 44.6
+          },
+          {
+           "titolo": "Avanzate",
+           "x": 74,
+           "y": 64
+          },
+          {
+           "titolo": "Anteprima",
+           "x": 97.5,
+           "y": 17
+          }
+         ]
+        },
+        {
+         "tipo": "testo",
+         "testo": "[teachablemachine.withgoogle.com](https://teachablemachine.withgoogle.com/)\nFunziona nel browser, senza account."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Class 1",
+           "testo": "Il nome (l'etichetta) che diamo alle immagini dello stesso tipo."
+          },
+          {
+           "termine": "Webcam, Carica",
+           "testo": "Da qui si registrano o si caricano le immagini."
+          },
+          {
+           "termine": "Addestra modello",
+           "testo": "La rete guarda le foto e corregge i pesi."
+          },
+          {
+           "termine": "Avanzate",
+           "testo": "Impostazioni facoltative dell'addestramento."
+          },
+          {
+           "termine": "Anteprima",
+           "testo": "Si prova una foto nuova: esce una percentuale per classe."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "periodi",
+     "titolo": "Periodi, batch, tasso di apprendimento",
+     "slide": "19 e 20",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-tm-impostazioni.svg",
+          "descrizione": "Schema delle impostazioni avanzate: periodi 50, dimensione del batch 16, tasso di apprendimento 0,001",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "tipo": "barre",
+         "titolo": "Il nostro esempio",
+         "unita": "",
+         "massimo": 80,
+         "voci": [
+          {
+           "nome": "Cani",
+           "valore": 48
+          },
+          {
+           "nome": "Gatti",
+           "valore": 80,
+           "forte": true
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Periodi: 50",
+           "testo": "Quante volte la rete usa tutte le immagini caricate prima di finire."
+          },
+          {
+           "termine": "Dimensione del batch: 16",
+           "testo": "I pesi si correggono dopo ogni gruppetto di 16 immagini. 48 cani = 16 + 16 + 16: tre gruppi."
+          },
+          {
+           "termine": "Tasso di apprendimento: 0,001",
+           "testo": "Quanto rapidamente cambiano i pesi. Se è alto, i salti sono più grandi."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "laboratorio",
+     "titolo": "Laboratorio: addestriamo la nostra IA",
+     "tempo": 10,
+     "blocchi": [
+      {
+       "tipo": "laboratorio",
+       "voci": [
+        {
+         "testo": "Aprire Teachable Machine, scegliere un progetto con le immagini.",
+         "link": {
+          "testo": "Apri Teachable Machine",
+          "indirizzo": "https://teachablemachine.withgoogle.com/",
+          "nota": "Funziona nel browser, senza account."
+         }
+        },
+        {
+         "testo": "Chiamare le due classi Cani e Gatti: sono le etichette, cioè le risposte giuste."
+        },
+        {
+         "testo": "Con «Carica» inserire le foto delle due cartelle.",
+         "cartelle": [
+          {
+           "nome": "Cani",
+           "foto": 48
+          },
+          {
+           "nome": "Gatti",
+           "foto": 80
+          }
+         ]
+        },
+        {
+         "testo": "Premere «Addestra modello» e aspettare la fine: la rete ripassa tutte le foto 50 volte e corregge i pesi."
+        },
+        {
+         "testo": "In «Anteprima» scegliere File e provare le foto della cartella «Nuove»."
+        },
+        {
+         "testo": "Leggere le due percentuali: insieme fanno 100."
+        }
+       ],
+       "regola": {
+        "titolo": "Una regola sola",
+        "testo": "Foto di animali e oggetti.",
+        "forte": "Mai volti di persone."
+       },
+       "scrivere": {
+        "titolo": "Da scrivere",
+        "testo": "La foto che ha ingannato la rete, la sua risposta e la percentuale."
+       },
+       "risposte": {
+        "titolo": "Quale foto ha ingannato di più la rete?",
+        "classi": [
+         {
+          "testo": "Cani"
+         },
+         {
+          "testo": "Gatti"
+         }
+        ],
+        "esempio": "Per esempio: orso"
+       }
+      }
+     ]
+    },
+    {
+     "id": "immagine-nuova",
+     "titolo": "Non resta che provare un'immagine nuova",
+     "slide": "21",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-tm-prova.svg",
+          "descrizione": "Schema della prova: un orso, e la risposta cani 86%, gatti 14%",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "tipo": "barre",
+         "unita": "%",
+         "massimo": 100,
+         "voci": [
+          {
+           "nome": "Cani",
+           "valore": 86,
+           "forte": true
+          },
+          {
+           "nome": "Gatti",
+           "valore": 14
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "testo",
+         "testo": "Abbiamo mostrato un **orso** a una rete che conosce solo cani e gatti.",
+         "misura": "grande"
+        },
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "Deve scegliere tra le classi che conosce: «orso» non c'è, e non sa dire «non lo so»."
+          },
+          {
+           "testo": "La sua è una probabilità divisa in due: 86 + 14 = 100."
+          },
+          {
+           "testo": "Dice quanto è sicura, non quanto ha ragione."
+          }
+         ]
+        },
+        {
+         "tipo": "idea",
+         "testo": "Quale foto ha ingannato di più la vostra?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "accuratezza",
+     "titolo": "Accuratezza per periodo",
+     "slide": "22",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "grafico",
+         "titolo": "Accuratezza",
+         "massimo": 1,
+         "intervallo": 0.2,
+         "decimali": 2,
+         "descrizione": "La linea sale da 0,8 a 1 nei primi periodi, sia sulle foto di addestramento sia su quelle di prova.",
+         "serie": [
+          {
+           "nome": "Addestramento",
+           "punti": [
+            {
+             "x": 0,
+             "y": 0.78
+            },
+            {
+             "x": 1,
+             "y": 0.95
+            },
+            {
+             "x": 2,
+             "y": 0.99
+            },
+            {
+             "x": 3,
+             "y": 1
+            },
+            {
+             "x": 50,
+             "y": 1
+            }
+           ]
+          },
+          {
+           "nome": "Prova",
+           "punti": [
+            {
+             "x": 0,
+             "y": 0.84
+            },
+            {
+             "x": 0.6,
+             "y": 1
+            },
+            {
+             "x": 1.4,
+             "y": 0.95
+            },
+            {
+             "x": 2.4,
+             "y": 1
+            },
+            {
+             "x": 50,
+             "y": 1
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "testo",
+         "testo": "È la parte di risposte corrette sul totale.\n**70 giuste su 100 = 0,7**",
+         "misura": "grande"
+        },
+        {
+         "tipo": "testo",
+         "testo": "Se la previsione è perfetta, l'accuratezza vale 1. Altrimenti è minore di 1."
+        },
+        {
+         "tipo": "riquadro",
+         "titolo": "Come si legge",
+         "testo": "Da sinistra a destra passano i periodi. La linea blu riguarda le foto con cui la rete si addestra. Quella arancione le foto messe da parte per la prova.\nQui tutte e due arrivano a 1 dopo pochi periodi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "perdita",
+     "titolo": "Perdita per periodo",
+     "slide": "23",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "grafico",
+         "titolo": "Perdita",
+         "massimo": 0.4,
+         "intervallo": 0.1,
+         "decimali": 2,
+         "descrizione": "La linea scende da 0,4 quasi a zero. Sulle foto di prova si ferma un poco più in alto.",
+         "serie": [
+          {
+           "nome": "Addestramento",
+           "punti": [
+            {
+             "x": 0,
+             "y": 0.4
+            },
+            {
+             "x": 1,
+             "y": 0.16
+            },
+            {
+             "x": 2,
+             "y": 0.07
+            },
+            {
+             "x": 4,
+             "y": 0.03
+            },
+            {
+             "x": 7,
+             "y": 0.012
+            },
+            {
+             "x": 12,
+             "y": 0.005
+            },
+            {
+             "x": 50,
+             "y": 0.001
+            }
+           ]
+          },
+          {
+           "nome": "Prova",
+           "punti": [
+            {
+             "x": 0,
+             "y": 0.29
+            },
+            {
+             "x": 1,
+             "y": 0.06
+            },
+            {
+             "x": 1.8,
+             "y": 0.1
+            },
+            {
+             "x": 3,
+             "y": 0.04
+            },
+            {
+             "x": 5,
+             "y": 0.055
+            },
+            {
+             "x": 8,
+             "y": 0.035
+            },
+            {
+             "x": 14,
+             "y": 0.032
+            },
+            {
+             "x": 50,
+             "y": 0.024
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "testo",
+         "testo": "Dice quanto sono gravi gli errori: quanto manca al 100% sulla risposta giusta.",
+         "misura": "grande"
+        },
+        {
+         "tipo": "testo",
+         "testo": "Se tutto è perfetto, vale 0."
+        },
+        {
+         "tipo": "schede",
+         "colonne": 1,
+         "passaggi": false,
+         "voci": [
+          {
+           "titolo": "Modello A",
+           "testo": "Risponde bene, sicuro al **60%**. Mancano 40 punti."
+          },
+          {
+           "titolo": "Modello B",
+           "testo": "Risponde bene, sicuro al **90%**. Mancano 10 punti."
+          }
+         ]
+        },
+        {
+         "tipo": "idea",
+         "testo": "Stessa accuratezza, ma B ha una **perdita più bassa**."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Addestrare delle IA da usare in Scratch",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "scratch",
+     "titolo": "Addestrare delle IA da usare in Scratch",
+     "slide": "24-29",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "libera-ml4k.svg",
+          "descrizione": "Tre passaggi: gli esempi, il computer impara, il gioco in Scratch",
+          "adatta": "intera",
+          "libera": true
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "**Raccogli esempi** di cose da riconoscere."
+          },
+          {
+           "testo": "**Addestra** il computer con quegli esempi."
+          },
+          {
+           "testo": "**Crea un gioco** in Scratch che usa ciò che ha imparato."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "linguette",
+       "titolo": "Il menu del sito [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/)",
+       "voci": [
+        {
+         "titolo": "Circa",
+         "testo": "Informazioni varie sul sito, sulle sue pagine e sulle applicazioni."
+        },
+        {
+         "titolo": "Progetti",
+         "testo": "Da qui si crea un nuovo progetto, oppure si aprono quelli già sviluppati."
+        },
+        {
+         "titolo": "Fogli di lavoro",
+         "testo": "Schede che descrivono possibili attività da svolgere. Ci sono anche le guide per il docente."
+        },
+        {
+         "titolo": "Pretrained",
+         "testo": "Blocchi Scratch con IA già addestrate, da usare subito in Scratch."
+        },
+        {
+         "titolo": "Stories e Book",
+         "testo": "Altri documenti e materiali multimediali su apprendimento automatico e IA, pensati per i ragazzi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "progetto",
+     "titolo": "Addestramento, Impara e testa, Programma",
+     "slide": "30",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Addestramento",
+         "testo": "Creiamo un'etichetta per ogni cosa da riconoscere. Inseriamo input a sufficienza: immagini, disegni o foto con la webcam, almeno 10 per etichetta."
+        },
+        {
+         "titolo": "Impara e testa",
+         "testo": "Avviamo l'addestramento e aspettiamo la fine. Poi il test: un esempio nuovo. La rete risponde con un'etichetta e una percentuale."
+        },
+        {
+         "titolo": "Programma",
+         "testo": "Si apre Scratch, con dei blocchi in più: sono quelli della nostra rete. Danno l'etichetta riconosciuta e quanto la rete è sicura."
+        }
+       ]
+      },
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Cambia colore come lo sfondo",
+         "voci": [
+          {
+           "titolo": "Il camaleonte",
+           "testo": "Tre colori, dieci foto per ciascuno, un programma con un ciclo.",
+           "scheda": "camaleonte.pdf",
+           "nome": "Il camaleonte.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 120,
+           "computer": "Serve il via libera della scuola",
+           "link": {
+            "testo": "Apri il sito",
+            "indirizzo": "https://machinelearningforkids.co.uk/"
+           }
+          }
+         ]
+        },
+        {
+         "titolo": "Una partita contro il computer",
+         "voci": [
+          {
+           "titolo": "Sasso, carta, forbici",
+           "testo": "Tre gesti da riconoscere, un numero a caso, le condizioni «se».",
+           "scheda": "sasso-carta-forbici.pdf",
+           "nome": "Sasso, carta, forbici.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 120,
+           "computer": "Serve il via libera della scuola",
+           "link": {
+            "testo": "Apri il sito",
+            "indirizzo": "https://machinelearningforkids.co.uk/"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Rischi e cautele",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "rischio",
+     "titolo": "48 cani e 80 gatti: dove sta il rischio?",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "barre",
+         "unita": "",
+         "massimo": 80,
+         "voci": [
+          {
+           "nome": "Cani",
+           "valore": 48
+          },
+          {
+           "nome": "Gatti",
+           "valore": 80,
+           "forte": true
+          }
+         ]
+        },
+        {
+         "tipo": "testo",
+         "testo": "Una rete che risponde **sempre «gatto»** indovina 80 volte su 128: più di 6 su 10. E non ha imparato niente.",
+         "misura": "grande"
+        },
+        {
+         "tipo": "passi",
+         "titolo": "Prima di addestrare, tre domande",
+         "voci": [
+          {
+           "testo": "Quante foto per classe?"
+          },
+          {
+           "testo": "Quanto sono diverse tra loro?"
+          },
+          {
+           "testo": "**Chi manca?**"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "cento",
+         "titolo": "Accuratezza 91%, eppure…",
+         "voci": [
+          {
+           "nome": "malato riconosciuto",
+           "quanti": 1,
+           "colore": "giusto"
+          },
+          {
+           "nome": "malati non visti",
+           "quanti": 8,
+           "colore": "sbagliato"
+          },
+          {
+           "nome": "falso allarme",
+           "quanti": 1,
+           "colore": "arancio"
+          },
+          {
+           "nome": "sani riconosciuti",
+           "quanti": 90,
+           "colore": "neutro"
+          }
+         ],
+         "testo": "Un programma cerca una malattia in 100 persone. Risponde bene 91 volte, ma **non vede 8 malati su 9**. Il numero da solo non basta.",
+         "nota": "Esempio dal corso «Intelligenza Artificiale Tecnica», EFT Piemonte, 2022."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "successo",
+     "titolo": "È già successo",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "Lupi e neve",
+         "testo": "In un esperimento, una rete riconosceva i lupi dalla neve sullo sfondo.",
+         "fonti": [
+          {
+           "testo": "Ribeiro e altri, 2016",
+           "indirizzo": "https://arxiv.org/pdf/1602.04938"
+          }
+         ]
+        },
+        {
+         "cifra": "0,8% e 34,7%",
+         "testo": "Errori massimi nel riconoscere il genere dal volto: uomini di pelle chiara, donne di pelle scura.",
+         "fonti": [
+          {
+           "testo": "Gender Shades, MIT, 2018",
+           "indirizzo": "https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212"
+          }
+         ]
+        },
+        {
+         "cifra": "20 milioni di euro",
+         "testo": "La multa del Garante a Clearview AI, che raccoglieva volti dal web senza permesso.",
+         "fonti": [
+          {
+           "testo": "Garante privacy, 2022",
+           "indirizzo": "https://garanteprivacy.it/garante/doc.jsp?ID=9751323"
+          }
+         ]
+        },
+        {
+         "cifra": "Meno di 2 $ l'ora",
+         "testo": "La paga di chi, in Kenya, leggeva testi violenti per rendere più sicuro ChatGPT. L'azienda contesta le cifre.",
+         "fonti": [
+          {
+           "testo": "TIME, 2023",
+           "indirizzo": "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La macchina impara tutto quello che c'è nei dati: *anche gli errori e le ingiustizie.*"
+      }
+     ]
+    },
+    {
+     "id": "responsabile",
+     "titolo": "Chi risponde dell'errore?",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "sinistra": [
+        {
+         "tipo": "riquadro",
+         "titolo": "Un caso inventato",
+         "testo": "Una scuola compra un programma che segnala gli alunni a rischio di abbandono. È stato addestrato con i dati di altre scuole. Segnala soprattutto chi parla poco italiano."
+        },
+        {
+         "tipo": "passi",
+         "titolo": "In gruppo: leggere il caso e rispondere",
+         "voci": [
+          {
+           "testo": "Che cosa ha imparato davvero il programma?"
+          },
+          {
+           "testo": "Chi controlla prima di chiamare una famiglia?"
+          },
+          {
+           "testo": "Se sbaglia, chi ne risponde?"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "riquadro",
+         "titolo": "Vietato a scuola",
+         "testo": "Riconoscere le emozioni di alunni e docenti con l'IA (AI Act, art. 5).",
+         "tono": "attenzione"
+        },
+        {
+         "tipo": "riquadro",
+         "titolo": "Ad alto rischio",
+         "testo": "Decidere ammissioni, valutare gli apprendimenti, controllare gli alunni durante le prove (AI Act, allegato III).",
+         "tono": "forte"
+        },
+        {
+         "tipo": "riquadro",
+         "titolo": "Attenzione alla fiducia",
+         "testo": "Chi controlla una macchina che di solito ha ragione, dopo un po' smette di controllare."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "In classe e chiusura",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria, senza computer",
+         "voci": [
+          {
+           "titolo": "Il neurone umano",
+           "testo": "I tre amici con i gettoni.",
+           "scheda": "neurone-umano.pdf",
+           "nome": "Il neurone umano.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Disegni con 0 e 1",
+           "testo": "Pixel bianco 1, pixel nero 0.",
+           "scheda": "disegni-con-0-e-1.pdf",
+           "nome": "Disegni con 0 e 1.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "La rete umana",
+           "testo": "Tre strati, tre compagni.",
+           "scheda": "rete-umana.pdf",
+           "nome": "La rete umana.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 4ª e 5ª, 1ª secondaria",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Sì o no? Addestriamo la classe",
+           "testo": "La classe impara dagli esempi.",
+           "scheda": "si-o-no.pdf",
+           "nome": "Sì o no.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 40,
+           "computer": "Senza computer"
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria",
+         "voci": [
+          {
+           "titolo": "Il neurone di carta",
+           "testo": "I test della lezione, con penna e numeri.",
+           "scheda": "neurone-di-carta.pdf",
+           "nome": "Il neurone di carta.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 50,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Riconosci il numero",
+           "testo": "La rete di questo sito, senza account.",
+           "scheda": "riconosci-il-numero.pdf",
+           "nome": "Riconosci il numero.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 50,
+           "computer": "Senza account, decide la scuola",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-2-risposta"
+           }
+          },
+          {
+           "titolo": "Insegna al computer i tuoi disegni",
+           "testo": "Otto disegni e una rete vera.",
+           "scheda": "insegna-i-tuoi-disegni.pdf",
+           "nome": "Insegna al computer i tuoi disegni.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza account, decide la scuola",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-2-disegni"
+           }
+          },
+          {
+           "titolo": "Cani, gatti e l'intruso",
+           "testo": "Teachable Machine con foto preparate.",
+           "scheda": "cani-gatti-e-l-intruso.pdf",
+           "nome": "Cani, gatti e l'intruso.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 90,
+           "computer": "Serve il via libera della scuola",
+           "link": {
+            "testo": "Apri il sito",
+            "indirizzo": "https://teachablemachine.withgoogle.com/"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Sotto i 14 anni serve il consenso dei genitori. Decide la scuola. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "disegni",
+     "titolo": "Insegniamo alla rete i nostri disegni",
+     "facoltativa": true,
+     "tempo": 10,
+     "blocchi": [
+      {
+       "tipo": "insegnaDisegni",
+       "gruppi": [
+        {
+         "nome": "casa",
+         "pronto": "stella"
+        },
+        {
+         "nome": "pesce",
+         "pronto": "casa"
+        }
+       ],
+       "addestra": 3,
+       "voci": [
+        {
+         "titolo": "Due cose da disegnare",
+         "testo": "Semplici e diverse tra loro: per esempio una casa e un pesce. I nomi si possono cambiare."
+        },
+        {
+         "titolo": "Otto esempi per ciascuna",
+         "testo": "Disegnare, poi toccare «Aggiungi qui». Un po' diversi: grandi, piccoli, storti.\nOgni disegno diventa 256 pixel: bianco 1, nero 0."
+        },
+        {
+         "titolo": "La rete si addestra",
+         "testo": "Per 25 giri guarda i disegni, risponde, confronta con il nome giusto, corregge i pesi."
+        },
+        {
+         "titolo": "Prove nuove",
+         "testo": "Disegnare qualcosa che la rete non ha visto. Le due percentuali fanno 100: dicono *quanto è sicura*, non quanto ha ragione."
+        },
+        {
+         "titolo": "Mettiamola in difficoltà",
+         "testo": "Un albero, il disegno di un'altra persona, 3 esempi invece di 8. Che cosa risponde? Sa dire «non lo so»?"
+        }
+       ],
+       "nota": "I disegni restano in questa pagina: non vengono salvati né inviati. [Quick, Draw!](#docenti-1-quickdraw) fa il contrario: la rete è già addestrata e Google conserva i disegni."
+      }
+     ]
+    },
+    {
+     "id": "tre-cose",
+     "titolo": "Tre cose da portare a casa",
+     "blocchi": [
+      {
+       "tipo": "passi",
+       "grande": true,
+       "copri": true,
+       "voci": [
+        {
+         "testo": "**Addestrare vuol dire correggere.** Si sbaglia, si torna indietro, si cambiano pesi e bias."
+        },
+        {
+         "testo": "**La rete vale quanto i suoi dati.** Pochi, sbilanciati o tutti uguali: impara male."
+        },
+        {
+         "testo": "**Risponde sempre, con una percentuale.** Anche davanti a un orso. La decisione resta a una persona."
+        }
+       ]
+      },
+      {
+       "tipo": "domanda",
+       "testo": "Una rete riconosce i cani solo se stanno su un prato. Che cosa le serve?",
+       "risposte": [
+        {
+         "testo": "Foto di cani in luoghi diversi",
+         "giusta": true,
+         "perche": "Se lo sfondo cambia, non serve più a indovinare: la rete deve guardare l'animale."
+        },
+        {
+         "testo": "Un corso più lungo sulle stesse foto",
+         "perche": "Rivedere le stesse foto rinforza lo stesso errore."
+        },
+        {
+         "testo": "Più foto di cani sul prato",
+         "perche": "Aumentano gli esempi, ma il difetto resta: sono tutti sul prato."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Che cosa ha di nuovo il Perceptron del 1958 rispetto al neurone del 1943?",
+         "risposte": [
+          {
+           "testo": "Funziona con l'elettricità",
+           "perche": "Non è questa la novità: il modello del 1943 era una teoria matematica, senza una macchina."
+          },
+          {
+           "testo": "Ha molti strati",
+           "perche": "Gli strati arrivano dopo. Il Perceptron è un neurone solo."
+          },
+          {
+           "testo": "I suoi pesi si correggono in base agli errori",
+           "perche": "È il primo neurone artificiale addestrabile: impara dagli esempi.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Dopo il primo test il peso di Mario scende da 1 a 0,5. Che cosa significa?",
+         "risposte": [
+          {
+           "testo": "Mario non viene più ascoltato",
+           "perche": "Lo sarebbe solo con un peso uguale a zero."
+          },
+          {
+           "testo": "La sua opinione conta la metà di prima",
+           "perche": "Mario aveva indotto il neurone a sbagliare: ora pesa meno.",
+           "giusta": true
+          },
+          {
+           "testo": "Mario ha cambiato idea",
+           "perche": "L'opinione resta la stessa. Cambia quanto il neurone si fida."
+          }
+         ]
+        },
+        {
+         "testo": "Un programma divide i clienti di un negozio in gruppi che nessuno aveva definito prima. Che modo è?",
+         "risposte": [
+          {
+           "testo": "Non supervisionato",
+           "perche": "Cerca somiglianze da solo. I nomi dei gruppi li darà una persona.",
+           "giusta": true
+          },
+          {
+           "testo": "Supervisionato",
+           "perche": "Servirebbero esempi con il gruppo già scritto accanto."
+          },
+          {
+           "testo": "Per rinforzo",
+           "perche": "Non ci sono tentativi, premi o penalità."
+          }
+         ]
+        },
+        {
+         "testo": "Come si controlla se una rete ha imparato davvero?",
+         "risposte": [
+          {
+           "testo": "Si riprova con le foto di addestramento",
+           "perche": "Potrebbe averle solo memorizzate."
+          },
+          {
+           "testo": "Si guarda quanto è sicura della risposta",
+           "perche": "Una rete può essere molto sicura e sbagliare."
+          },
+          {
+           "testo": "Si usano foto nuove, messe da parte prima",
+           "perche": "Solo le foto mai viste dicono se ha trovato una regola che funziona.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Una rete riconosce i leopardi solo nella savana. Qual è il rimedio migliore?",
+         "risposte": [
+          {
+           "testo": "Aggiungere leopardi fotografati in luoghi diversi",
+           "perche": "Conta la varietà, non solo la quantità.",
+           "giusta": true
+          },
+          {
+           "testo": "Aggiungere altre 1.000 foto di leopardi nella savana",
+           "perche": "Più esempi con lo stesso difetto rinforzano il difetto."
+          },
+          {
+           "testo": "Addestrarla più a lungo sulle stesse foto",
+           "perche": "Imparerebbe ancora meglio la scorciatoia sbagliata."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video",
+     "titolo": "Video e attività online",
+     "slide": "12 e 17",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Video",
+         "voci": [
+          {
+           "titolo": "Un'intelligenza artificiale impara a giocare ad acchiapparella",
+           "indirizzo": "https://www.youtube.com/watch?v=hCmrMOzx5VA",
+           "nota": "AI Warehouse, in inglese. Apprendimento per rinforzo."
+          },
+          {
+           "titolo": "Nascondino: programmi che inventano strategie",
+           "indirizzo": "https://www.youtube.com/watch?v=Lu56xVlZ40M",
+           "nota": "Two Minute Papers, in inglese. Apprendimento per rinforzo."
+          },
+          {
+           "titolo": "Experiments with Google: raccolte di video",
+           "indirizzo": "https://www.youtube.com/@ExperimentswithGoogle/playlists",
+           "nota": "In inglese."
+          }
+         ]
+        },
+        {
+         "titolo": "Attività online",
+         "voci": [
+          {
+           "titolo": "Teachable Machine",
+           "indirizzo": "https://teachablemachine.withgoogle.com/",
+           "nota": "Addestrare una rete nel browser, senza account."
+          },
+          {
+           "titolo": "Machine Learning for Kids",
+           "indirizzo": "https://machinelearningforkids.co.uk/",
+           "nota": "Addestrare una rete e usarla in Scratch."
+          },
+          {
+           "titolo": "Dancing with AI",
+           "indirizzo": "https://dancingwithai.media.mit.edu/",
+           "nota": "MIT, in inglese. Movimento e apprendimento automatico."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "guida": "Da dove vengono i dati, le attività e le idee di questo sito.",
+ "sezioni": [
+  {
+   "titolo": "I materiali del corso",
+   "elenco": [
+    "**Lezione_1_Introduzione** e **Lezione_1_slide_revisionate**: ordine, titoli, esempi e domande della lezione 1.",
+    "**Lezione2_Addestramento** e **Lezione_2_slide_revisionate**: ordine, titoli, esempi e numeri della lezione 2.",
+    "**Lezione3_LLM** e **Lezione_3_slide_revisionate**: ordine, titoli, esempi e numeri della lezione 3. Il file **Dati Docenti Ruolo 22/23** viene dai dati aperti del Ministero dell'Istruzione e del Merito.",
+    "**Lezione_4_IA_generativa_multimediale**: ordine, titoli, esempi e numeri della lezione 4.",
+    "**Corso_AI_2025_Canovaccio**: confronto tra programmi tradizionali e machine learning, glossario.",
+    "Gli esercizi «Il camaleonte» e «Sasso, carta, forbici», con Machine Learning for Kids e Scratch."
+   ]
+  },
+  {
+   "titolo": "Le simulazioni: che cosa è vero e che cosa è semplificato",
+   "testo": "I conti si fanno dentro la pagina. Nessun disegno e nessuna risposta viene inviata.",
+   "elenco": [
+    "**Riconoscere il numero** è una vera rete neurale, piccola: 25 ingressi, due strati nascosti e 10 uscite. Si allena sul momento, sui dieci numeri disegnati, con qualche pixel rovinato.",
+    "**Parla con ELIZA:** le regole sono scritte per questo corso, sul modello di quelle del 1966. Non c'è nessuna rete e nessun dato: solo parole da cercare e frasi da rigirare.",
+    "**Filtro antispam:** i messaggi sono inventati e pochi. Il conto con gli esempi è un vero metodo di machine learning, usato da anni nella posta elettronica.",
+    "**Una semplice rete neurale:** i dodici pesi sono inventati, scelti piccoli per poter rifare i conti a mente. Il calcolo della probabilità invece è quello vero, con la funzione sigmoide.",
+    "**Tre amici:** i pesi corretti sono quelli delle slide, scelti a mano.",
+    "**Memorizzare o generalizzare:** la macchina confronta ogni punto con i vicini. Le posizioni sulla mappa sono inventate.",
+    "**Rete profonda e feature gerarchiche:** sono schemi. In una rete vera gli strati non sono così ordinati.",
+    "**Otto intelligenze:** che cosa sa fare una macchina è una sintesi, scritta a fine 2026. Cambierà.",
+    "**Una frase in token:** il vocabolario è quello vero di GPT-4o e GPT-5, e i pezzi sono gli stessi del programma ufficiale. Il controllo è stato fatto su più di 4.000 testi.",
+    "**La parola dopo** («La Terra è…», «Il sole sorge a…»): i voti e le percentuali sono quelli delle slide. Sono un esempio, non un calcolo.",
+    "**Il piccolo scrittore** è un vero modello di linguaggio, ma piccolissimo: conta le parole di «Pinocchio», circa 50.000. Non è una rete neurale.",
+    "**La stessa richiesta, un pezzo alla volta:** le risposte le ha scritte Claude a dicembre 2026. Sono fisse: la pagina non interroga nessun modello.",
+    "**La piccola rete che disegna** e **Come impara: rovinare e riparare** usano una vera rete, addestrata da Claude per questo corso: circa mezz'ora di calcolo su 229.599 disegni fatti a mano. I calcoli si fanno nella pagina. Abbiamo confrontato 160 suoi disegni con tutti quelli studiati: nessuno è una copia.",
+    "**Dentro una filigrana invisibile:** il segno nella foto e il conto per ritrovarlo sono veri. Il metodo è nostro e molto semplice: SynthID, di Google, è un'altra cosa.",
+    "**Anatomia di un prompt per immagini:** le domande che restano alla macchina sono un esempio, scritto a mano.",
+    "**Vera o creata con l'IA?** Le tre immagini «create» sono dell'autore del corso, fatte con l'IA per la lezione 1. Gli errori che si vedono sono quelli tipici dell'IA."
+   ]
+  },
+  {
+   "titolo": "Lezione 1: storia, numeri e rischi",
+   "elenco": [
+    "Il test di Turing superato da un programma: [Jones e Bergen, 2025](https://arxiv.org/abs/2503.23674).",
+    "Le macchine che giocano: [Deep Blue, IBM](https://www.ibm.com/history/deep-blue).",
+    "Quanti usano l'IA: [Istat, 2026](https://www.orizzontescuola.it/intelligenza-artificiale-litalia-e-penultima-in-europa-solo-il-199-degli-adulti-usa-questi-strumenti/); tra i docenti, [INDIRE e Tecnica della Scuola, 2026](https://www.tecnicadellascuola.it/ia-a-scuola-luso-tra-i-docenti-sale-dal-574-al-69-presentata-lindagine-indire-tecnica-della-scuola-a-didacta-abruzzo-2026).",
+    "Il regolamento europeo: [la definizione di sistema di IA](https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-3); [le nuove date](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX%3A32026R1744).",
+    "Le risposte sbagliate sulle notizie: [EBU e BBC, 2025](https://www.ebu.ch/Report/MIS-BBC/NI_AI_2025.pdf). Le sentenze inventate: [AGI, 2025](https://www.agi.it/cronaca/news/2025-03-28/giudici-avvocatti-uso-improprio-chatgpt-30654198/) e [Diritto.it](https://www.diritto.it/intelligenza-artificiale-atti-difensivi-allucinazio/).",
+    "Il chatbot che fa da amico: [Garante privacy, 2025](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10132048). Le immagini false di minori: [ANSA, 2026](https://www.ansa.it/sito/notizie/cronaca/2026/10/01/falsi-nudi-con-lintelligenza-artificiale-denunciato-minore-a-rimini_ea42f320-d793-46cf-b966-970d26030436.html); la legge: [art. 612-quater del codice penale](https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-iii/art612quater.html).",
+    "Perché un chatbot cambia idea se insistiamo: [Sharma e altri, 2023](https://arxiv.org/abs/2310.13548). Perché non bisogna parlarne come di una persona: [Raspberry Pi Foundation, 2023](https://www.raspberrypi.org/blog/ai-education-anthropomorphism/).",
+    "Super IA, le due opinioni: [Hinton, intervista del Nobel, 2024](https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/); [LeCun con Lex Fridman, 2024](https://lexfridman.com/yann-lecun-3-transcript/). Il premio Turing a entrambi: [ACM, 2019](https://www.acm.org/media-center/2019/march/turing-award-2018).",
+    "Google Labs, a dicembre 2026: [la vetrina](https://labs.google/), [età e regole](https://labs.google/fx/en/faq), [la chiusura di Whisk](https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html). Gli esperimenti cambiano spesso: ricontrollare prima di ogni corso.",
+    "ELIZA e chi la usava: [IEEE Spectrum](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot)."
+   ]
+  },
+  {
+   "titolo": "Lezione 2: storia e numeri",
+   "elenco": [
+    "Il primo modello di neurone: [McCulloch e Pitts, 1943](https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity).",
+    "Perceptron, 1958: [Cornell Chronicle](https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-soon); numeri del Mark I: [Wikipedia](https://en.wikipedia.org/wiki/Perceptron).",
+    "GPT-3, i suoi 175 miliardi di pesi e i dati di addestramento: [Brown e altri, 2020](https://arxiv.org/abs/2005.14165).",
+    "Le GPU usate da OpenAI: [Microsoft, 2020](https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/).",
+    "Come la risposta di una rete diventa una probabilità: [Google, corso sul machine learning](https://developers.google.com/machine-learning/crash-course/neural-networks/multi-class?hl=it).",
+    "Perché la sicurezza di una rete non va presa alla lettera: [Guo e altri, 2017](https://arxiv.org/abs/1706.04599).",
+    "Le cinque fasi dell'addestramento: [eWeek](https://www.eweek.com/artificial-intelligence/how-to-train-an-ai-model/)."
+   ]
+  },
+  {
+   "titolo": "Lezione 2: rischi ed etica",
+   "elenco": [
+    "Lupi, husky e neve: [Ribeiro, Singh, Guestrin, 2016](https://arxiv.org/pdf/1602.04938).",
+    "Errori nel riconoscere i volti: [Gender Shades, MIT News, 2018](https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212).",
+    "Clearview AI: [Garante per la protezione dei dati personali, 2022](https://garanteprivacy.it/garante/doc.jsp?ID=9751323).",
+    "Chi etichetta i dati: [TIME, 2023](https://time.com/6247678/openai-chatgpt-kenya-workers/).",
+    "Accuratezza 91%: corso «Intelligenza Artificiale Tecnica», EFT Piemonte (Piccione, Valentini, Basteris), 2022, CC BY-NC-SA."
+   ]
+  },
+  {
+   "titolo": "Lezione 3: storia, strumenti e numeri",
+   "elenco": [
+    "La storia di ChatGPT: [IE Insights, 2023](https://www.ie.edu/insights/articles/from-debut-to-disruption-a-year-with-chatgpt/), l'articolo indicato nelle slide.",
+    "Il Transformer: [Vaswani e altri, 2017](https://arxiv.org/abs/1706.03762). GPT-6 nella versione gratuita: [OpenAI, 2026](https://help.openai.com/en/articles/9624314-gpt-6-and-other-models-in-chatgpt).",
+    "I primi 100 milioni di utenti: [Visual Capitalist, 2023](https://www.visualcapitalist.com/threads-100-million-users). Nelle slide c'è anche Netflix: qui manca, perché la fonte non lo riporta.",
+    "o1 e i suoi risultati nelle prove: [OpenAI, 2024](https://openai.com/it-IT/index/learning-to-reason-with-llms/).",
+    "I piani, letti a dicembre 2026: [Claude](https://claude.com/pricing), [Gemini](https://support.google.com/gemini/answer/16275805), [ChatGPT e la pubblicità](https://openai.com/it-IT/index/chatgpt-ads-expands-across-europe/).",
+    "Le età minime, lette a dicembre 2026: [ChatGPT](https://openai.com/it-IT/policies/eu-terms-of-use/), [Gemini](https://support.google.com/accounts/answer/1350409?hl=it), [Copilot](https://support.microsoft.com/en-gb/microsoft-copilot/microsoft-copilot-young-people), [Claude](https://support.claude.com/en/articles/15171100), [Perplexity](https://perplexity.ai/hub/legal/terms-of-service).",
+    "Che cosa è cambiato: [Whisk ha chiuso](https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html); [NotebookLM si chiama Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?hl=en).",
+    "Il campanile di San Marco: [Il Post, 2022](https://www.ilpost.it/2022/07/14/crollo-campanile-san-marco-venezia/)."
+   ]
+  },
+  {
+   "titolo": "Lezione 3: rischi ed etica",
+   "elenco": [
+    "Perché gli LLM inventano: [OpenAI, 2025](https://openai.com/index/why-language-models-hallucinate/). Il ChatGPT troppo compiacente: [OpenAI, 2025](https://openai.com/index/expanding-on-sycophancy/).",
+    "I libri che non esistevano: [CBS News, 2025](https://www.cbsnews.com/chicago/news/summer-reading-ai-generated-titles-chicago-sun-times). Lo sconto di Air Canada: [CBS News, 2024](https://www.cbsnews.com/news/aircanada-chatbot-discount-customer).",
+    "Studenti di matematica con e senza chatbot: [PNAS, 2025](https://econpapers.repec.org/RePEc:nas:journl:v:122:y:2025:p:e2422633122).",
+    "I programmi che dicono di riconoscere i testi dell'IA: [OpenAI, 2023](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text); [Stanford, 2023](https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers).",
+    "L'energia di una richiesta: [Google, 2025](https://arxiv.org/html/2508.15734v1). È il dato dell'azienda, sui propri servizi."
+   ]
+  },
+  {
+   "titolo": "Lezione 3: le schede per gli alunni",
+   "elenco": [
+    "«Vero o verosimile?» e «Caccia all'allucinazione»: ogni risposta ha la sua fonte, nella pagina per il docente.",
+    "«Confronta gli LLM»: le regole del VAR vengono dall'IFAB, [protocollo](https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/) e [novità dell'anno](https://theifab.com/law-changes/latest/).",
+    "I testi delle schede sono originali. Gli errori di «Caccia all'allucinazione» sono voluti e dichiarati."
+   ]
+  },
+  {
+   "titolo": "Lezione 4: strumenti e numeri",
+   "elenco": [
+    "Un generatore vero: [Stable Diffusion](https://github.com/CompVis/stable-diffusion), [la sua scheda tecnica](https://huggingface.co/apple/coreml-stable-diffusion-v1-4), [la raccolta di immagini LAION-5B](https://arxiv.org/abs/2210.08402v1).",
+    "Che cosa ha chiuso: [DALL·E a maggio 2026](https://dev.to/genra_ai/dall-e-is-dead-openai-retires-its-image-models-on-may-12-heres-what-replaces-them-5e43), [Sora ad aprile 2026](https://dupple.com/learn/best-ai-video-generators). OpenAI non dice se il suo programma nuovo è un modello di diffusione: [The Next Web, 2026](https://thenextweb.com/news/openai-chatgpt-images-2-0-reasoning-image-generation).",
+    "Immagini, letto a dicembre 2026: [ChatGPT](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), [Gemini](https://support.google.com/gemini/answer/16275805), [Midjourney](https://dupple.com/learn/is-midjourney-free), [Adobe Firefly](https://helpx.adobe.com/firefly/faq.html). Claude fa schemi e grafici: [Neowin, 2026](https://www.neowin.net/news/claude-just-got-one-step-closer-to-image-generation-with-this-new-feature/).",
+    "Musica e voce, letto a dicembre 2026: [Suno](https://suno.com/blog/suno-updates-tos), [Udio](https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform), [ElevenLabs: età](https://elevenlabs.io/de/terms-of-use), [minuti gratuiti](https://dupple.com/learn/is-elevenlabs-free), [copia di una voce](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning).",
+    "Video, letto a dicembre 2026: [i programmi a confronto](https://tech-insider.org/best-ai-video-generator-2026/), [Gemini Omni](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/), [i crediti gratuiti di Flow](https://support.google.com/flow/answer/16526234).",
+    "Le altre età minime, 13 anni: [Suno](https://help.suno.com/en/articles/9720001), [Runway](https://runway.com/terms-of-use), [Kling](https://kling.ai/docs/user-policy).",
+    "L'energia di un'immagine e di un video: [MIT Technology Review, 2025](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/)."
+   ]
+  },
+  {
+   "titolo": "Lezione 4: rischi, diritti, deepfake",
+   "elenco": [
+    "Quante donne nelle immagini dei mestieri: [lo studio del 2026](https://arxiv.org/pdf/2609.18007). Di chi è un'immagine: [Legge 132/2025, un commento](https://www.diritto.it/opere-generate-con-ai-diritto-autore/). La causa del New York Times: [Axios, 2026](https://axios.com/2026/09/08/nyt-openai-microsoft-copyright-lawsuit).",
+    "Le vittime dei deepfake: [UNICEF, 2026](https://www.unicef.org/press-releases/deepfake-abuse-is-abuse). Il costo di un deepfake: [IBM, 2025](https://ibm.com/think/insights/new-wave-deepfake-cybercrime), che però non dice da dove viene il numero.",
+    "I tre casi: [Fanpage, 2023](https://www.fanpage.it/roma/cinque-13enni-e-una-prof-di-latina-nude-sul-web-le-foto-false-create-con-lapp-bikinioff/), [Open, 2025](https://www.open.online/2025/01/21/roma-studente-crea-immagini-porno-con-le-foto-delle-alunne-e-della-prof-e-viene-sospeso-i-compagni-non-e-abbastanza), [il Resto del Carlino, 2026](https://www.ilrestodelcarlino.it/ferrara/cronaca/svestono-compagna-intelligenza-artificiale-foto-chat-amici-pwc2buog). La truffa con la voce del ministro: [AGI, 2025](https://www.agi.it/cronaca/news/2025-02-09/truffe-nome-crosetto-pronto-esposto-ministro-29934036/).",
+    "La legge: [articolo 612-quater](https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-iii/art612quater.html), [le età e il caso di Brescia](https://www.diritto.it/deepfake-sessuali-cyberbullismo-cosa-prevede-legge/), [le regole europee](https://digital-strategy.ec.europa.eu/it/factpages/quick-facts-transparency-rules-ai-systems).",
+    "Che cosa fare a scuola: [il dovere di segnalare](https://www.orizzontescuola.it/cyberbullismo-docenti-devono-denunciare-come-procedere/), [il modulo del Garante](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10282322), [dai 14 anni da soli](https://www.orizzontescuola.it/revenge-porn-e-cyberbullismo-dai-14-anni-gli-studenti-possono-agire-da-soli-guida-pratica-alluso-del-modulo-di-segnalazione-online-con-spid/), [il 114](https://www.famiglia.governo.it/media/13vpfgqp/avviso-selezione-gestore-114-2026-2028-signed.pdf), [il 19696](https://www.orizzontescuola.it/telefono-azzurro-linee-di-ascolto-sempre-attive-a-natale-per-bambini-e-adolescenti/), [la Polizia Postale](https://www.money.it/come-denunciare-polizia-postale-anche-online).",
+    "Filigrane ed etichette: [SynthID, Google](https://deepmind.google/blog/identifying-ai-generated-images-with-synthid/), [OpenAI, 2026](https://openai.com/index/advancing-content-provenance), [C2PA](https://contentauthenticity.org/blog/the-state-of-content-authenticity-in-2026).",
+    "Quanto siamo bravi a riconoscere le immagini dell'IA: [Microsoft, 2025](https://arxiv.org/html/2507.18640v1)."
+   ]
+  },
+  {
+   "titolo": "Lezione 4: le schede per gli alunni",
+   "elenco": [
+    "«Dal rumore al disegno»: i quattro disegni sono veri, fatti a mano per «Quick, Draw!» (Google, CC BY 4.0). Il rumore lo abbiamo aggiunto noi.",
+    "«Chi manca nelle immagini?»: come i bambini disegnano chi fa scienza, dal 1966 al 2016, [David Miller, Scientific American](https://www.scientificamerican.com/blog/voices/kids-draw-female-scientists-more-often-than-they-did-decades-ago/).",
+    "«La filigrana segreta»: i numeri sono inventati, il conto è vero. «Che cosa faccio se…»: i sei casi sono inventati."
+   ]
+  },
+  {
+   "titolo": "Altri corsi usati come ispirazione",
+   "elenco": [
+    "[IA per gli insegnanti: un libro aperto](https://aiopentext.itd.cnr.it/intelligenzaartificiale), Colin de la Higuera e Jotsna Iyer, edizione italiana del CNR, CC BY 4.0.",
+    "[AI4T](https://inrialearninglab.github.io/ai4t-embed//it/module-3-how-does-AI-work/3-2-lets-play-with-the-data/3-2-5a-play-with-the-machine-neurons.it.pdf), corso europeo per docenti, Inria, CC BY 4.0.",
+    "[AI Unplugged](https://computingeducation.de/aiunplugged-en.pdf), Annabel Lindner e Stefan Seegerer, CC BY-NC 3.0: da qui vengono «La rete umana» e «Persona o macchina?».",
+    "[AI Ethics Curriculum](https://thecenter.mit.edu/wp-content/uploads/2020/07/MIT-AI-Ethics-Education-Curriculum.pdf), Blakeley H. Payne, MIT Media Lab, CC BY-NC: da qui viene l'idea della tombola.",
+    "[LLMs Unplugged](https://www.llmsunplugged.org), Ben Swift, Australian National University, CC BY-NC-SA 4.0: da qui viene l'idea di «Un modello di carta».",
+    "[Il dizionario dell'intelligenza artificiale](https://www.intelligenzaartificialeitalia.net/post/il-dizionario-dell-intelligenza-artificiale-i-termini-che-devi-conoscere), Intelligenza Artificiale Italia: il glossario indicato nelle slide.",
+    "[Machine Learning for Kids](https://machinelearningforkids.co.uk/), Dale Lane: progetto «Chameleon», schede CC BY-NC-SA 4.0.",
+    "[Code.org](https://code.org/ai): l'idea delle situazioni quotidiane da attribuire ai tre modi di imparare.",
+    "[Teachable Machine](https://teachablemachine.withgoogle.com/) e [Quick, Draw!](https://quickdraw.withgoogle.com/), Google."
+   ]
+  },
+  {
+   "titolo": "Immagini: autori e licenze",
+   "testo": "Qui ci sono solo immagini con una licenza libera, create dall'autore del corso con l'IA o disegnate per il corso. Le foto sono state soltanto rimpicciolite.",
+   "tabella": {
+    "colonne": [
+     "Immagine",
+     "Dove si vede",
+     "Da dove viene"
+    ],
+    "righe": [
+     [
+      "Un disegno dell'occhio rosso di HAL 9000, dal film «2001: Odissea nello spazio»",
+      "[Lezione 1, Che cosa NON è un'Intelligenza Artificiale](#docenti-1-non-e)",
+      "[Cryteria, CC BY 3.0](https://commons.wikimedia.org/wiki/File:HAL9000.svg)"
+     ],
+     [
+      "Il logo di Google",
+      "[Lezione 1, Che cosa NON è un'Intelligenza Artificiale](#docenti-1-non-e)",
+      "Marchio di Google. Disegno da [Gil Barbara, CC0](https://github.com/gilbarbara/logos)"
+     ],
+     [
+      "Alan Turing a Princeton, nel 1936",
+      "[Lezione 1, Possibili definizioni di IA](#docenti-1-definizioni)",
+      "[Università di Princeton, 1936, pubblico dominio](https://commons.wikimedia.org/wiki/File:Alan_Turing_%281912-1954%29_in_1936_at_Princeton_University.jpg)"
+     ],
+     [
+      "Marvin Minsky a BergamoScienza, nel 2006",
+      "[Lezione 1, Possibili definizioni di IA](#docenti-1-definizioni)",
+      "[David Orban, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Marvin_Minsky_%28cropped%29.jpg)"
+     ],
+     [
+      "Disegni degli esempi di IA debole: Deep Blue, consigli, GPT, attenzione",
+      "[Lezione 1, Classificazione in base alle capacità: IA debole (ANI)](#docenti-1-ani)",
+      "Disegnati per il corso"
+     ],
+     [
+      "Nove quadratini, uno solo è colorato: sa fare una cosa sola",
+      "[Lezione 1, Classificazione in base alle capacità: IA forte e super IA](#docenti-1-agi-asi)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Nove quadratini, tutti colorati: saprebbe fare tutto, come una persona",
+      "[Lezione 1, Classificazione in base alle capacità: IA forte e super IA](#docenti-1-agi-asi)",
+      "Disegnato per il corso"
+     ],
+     [
+      "I nove quadratini di una persona e altri intorno: saprebbe fare di più",
+      "[Lezione 1, Classificazione in base alle capacità: IA forte e super IA](#docenti-1-agi-asi)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Geoffrey Hinton parla a Stoccolma, nella settimana del premio Nobel 2024",
+      "[Lezione 1, Super IA: opinioni divergenti](#docenti-1-opinioni)",
+      "[Arthur Petron, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Geoffrey_E._Hinton,_2024_Nobel_Prize_Laureate_in_Physics_%28cropped1%29.jpg)"
+     ],
+     [
+      "Yann LeCun parla a una conferenza, nel 2018",
+      "[Lezione 1, Super IA: opinioni divergenti](#docenti-1-opinioni)",
+      "[Jérémy Barande, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2018_%28cropped%29.jpg)"
+     ],
+     [
+      "Una mano tiene uno smartphone con il simbolo di un assistente vocale",
+      "[Lezione 1, Alcuni campi d'applicazione (1/2)](#docenti-1-campi-1)",
+      "Creata con l'IA dall'autore del corso"
+     ],
+     [
+      "Un altoparlante intelligente con uno schermo",
+      "[Lezione 1, Alcuni campi d'applicazione (1/2)](#docenti-1-campi-1)",
+      "Creata con l'IA dall'autore del corso"
+     ],
+     [
+      "Un'automobile in città, con dei cerchi luminosi intorno: sono i sensori",
+      "[Lezione 1, Alcuni campi d'applicazione (1/2)](#docenti-1-campi-1)",
+      "Creata con l'IA dall'autore del corso"
+     ],
+     [
+      "Un robot a forma di cane in una strada di città",
+      "[Lezione 1, Alcuni campi d'applicazione (2/2)](#docenti-1-campi-2)",
+      "Creata con l'IA dall'autore del corso"
+     ],
+     [
+      "Una mano tiene un telefono, accanto alla scritta ChatGPT",
+      "[Lezione 1, Alcuni campi d'applicazione (2/2)](#docenti-1-campi-2)",
+      "[Jernej Furman, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Businessman_using_Smart_Phone_with_ChatGPT_%2852917074749%29.jpg)"
+     ],
+     [
+      "Tanti disegni fatti a mano dai giocatori di «Quick, Draw!»",
+      "[Lezione 1, Quick, Draw! Una rete indovina i nostri disegni](#docenti-1-quickdraw)",
+      "[Google, CC BY 4.0](https://github.com/googlecreativelab/quickdraw-dataset)"
+     ],
+     [
+      "Deep Blue: un computer di IBM come quello che batté Kasparov nel 1997",
+      "[Lezione 1, In chiusura](#docenti-1-kasparov)",
+      "[James the photographer, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg)"
+     ],
+     [
+      "Una rete neurale: tre pallini di ingresso, tre colonne di pallini nascosti, un pallino di uscita",
+      "[Lezione 2, Cosa si intende per addestramento?](#docenti-2-addestramento)",
+      "Disegnata per il corso"
+     ],
+     [
+      "A sinistra un neurone con dendriti, nucleo e assone. A destra il percettrone, con ingressi, pesi, somma, funzione e uscita",
+      "[Lezione 2, Cosa si intende per addestramento?](#docenti-2-addestramento)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Un neurone artificiale: ingressi, pesi, bias, somma, funzione e uscita",
+      "[Lezione 2, Cosa si intende per addestramento?](#docenti-2-addestramento)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Un cane con le macchie di un leopardo e un collare rosso",
+      "[Lezione 2, Una semplice rete neurale](#docenti-2-rete)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Un neurone: i dendriti, il corpo della cellula con il nucleo, il lungo assone",
+      "[Lezione 2, Dal neurone biologico al Perceptron](#docenti-2-perceptron)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Due ingressi che valgono 1, due pesi fissi che valgono 1. La somma è 2, la soglia è 2: risponde sì",
+      "[Lezione 2, Dal neurone biologico al Perceptron](#docenti-2-perceptron)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Un uomo al lavoro sul Mark I Perceptron, la macchina di Rosenblatt",
+      "[Lezione 2, Dal neurone biologico al Perceptron](#docenti-2-perceptron)",
+      "[U.S. Navy, 1960, pubblico dominio](https://commons.wikimedia.org/wiki/File:330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg)"
+     ],
+     [
+      "Un cane con le macchie di un leopardo, con due cuccioli senza macchie",
+      "[Lezione 2, Un esempio per capire il concetto di addestramento](#docenti-2-amici)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Schema di Teachable Machine: due classi, poi addestramento, poi anteprima",
+      "[Lezione 2, Teachable Machine: le classi](#docenti-2-classi)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Schema delle impostazioni avanzate: periodi 50, dimensione del batch 16, tasso di apprendimento 0,001",
+      "[Lezione 2, Periodi, batch, tasso di apprendimento](#docenti-2-periodi)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Schema della prova: un orso, e la risposta cani 86%, gatti 14%",
+      "[Lezione 2, Non resta che provare un'immagine nuova](#docenti-2-immagine-nuova)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Tre passaggi: gli esempi, il computer impara, il gioco in Scratch",
+      "[Lezione 2, Addestrare delle IA da usare in Scratch](#docenti-2-scratch)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Un cavallo marrone che cammina, su sfondo bianco",
+      "[Lezione 3, IA tradizionale](#docenti-3-tradizionale)",
+      "Pixabay: si può usare anche in pubblico"
+     ],
+     [
+      "Al centro un cerchio con scritto IA, collegato a cinque simboli: audio, video, codice, testo, dati",
+      "[Lezione 3, IA generativa: che cosa crea](#docenti-3-che-cosa-crea)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Schema di una chat: a sinistra applicazioni e chat passate, in alto il modello, al centro la casella per scrivere",
+      "[Lezione 3, ChatGPT: la schermata](#docenti-3-schermata)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Uno stile più un oggetto, uguale un'immagine nuova",
+      "[Lezione 3, PROMPT: solo testo?](#docenti-3-solo-testo)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Vedo un'immagine: con quali parole è stata chiesta?",
+      "[Lezione 3, PROMPT: prova a indovinare il prompt](#docenti-3-indovina)",
+      "Disegnato per il corso"
+     ],
+     [
+      "Quattro disegni di un gatto, dal rumore al disegno finito",
+      "[Lezione 4, Come fa l'IA a generare un'immagine?](#docenti-4-diffusione)",
+      "Creati dalla piccola rete del corso: si possono usare anche in pubblico"
+     ],
+     [
+      "Un altoparlante intelligente con uno schermo pieno di scritte",
+      "[Lezione 4, Esercizio: vera o creata con l'IA?](#docenti-4-vera-o-ia)",
+      "Creata con l'IA dall'autore del corso"
+     ],
+     [
+      "Quadratini: quanta energia per un'immagine e quanta per un video",
+      "[Lezione 4, Quanto consuma?](#docenti-4-energia)",
+      "Disegnati per il corso"
+     ]
+    ]
+   }
+  },
+  {
+   "titolo": "Grafica, programmi e testi",
+   "elenco": [
+    "I colori riprendono le slide del corso, basate su un modello Slidesgo.",
+    "Il sito è costruito con programmi gratuiti e aperti: React, Tailwind CSS, Lucide, Radix UI, cmdk, MiniSearch, Puck. Le animazioni usano GSAP, gratuito ma non aperto. Le licenze sono nella cartella del sito, file motore/sito.LICENZE.txt.",
+    "Il vocabolario dei token viene da [tiktoken](https://github.com/openai/tiktoken), di OpenAI, licenza MIT. «Le avventure di Pinocchio» (1883) è libero da diritti: edizione digitale [ELTeC-ita](https://github.com/COST-ELTeC/ELTeC-ita), CC BY 4.0.",
+    "I disegni con cui è stata addestrata la piccola rete della lezione 4 vengono da [Quick, Draw!](https://github.com/googlecreativelab/quickdraw-dataset), di Google, CC BY 4.0.",
+    "Il sito è stato realizzato con l'aiuto dell'intelligenza artificiale (Claude; per lo studio della grafica anche Subframe) a partire dai materiali del corso. Un corso sull'IA deve dirlo.",
+    "Le immagini create con l'IA (mano con il telefono, altoparlante, robot, automobile) sono dell'autore del corso. Il cavallo viene da [Pixabay](https://pixabay.com/). I disegni degli esempi e il gatto che nasce dal rumore sono fatti per il corso."
+   ]
+  },
+  {
+   "titolo": "Questo sito e i dati",
+   "elenco": [
+    "Il sito non chiede un account, non raccoglie dati e non segue chi lo usa.",
+    "Sul computer di chi lo apre restano solo tre cose: lo sfondo scelto, l'ultima pagina e le spunte. Le risposte ai quiz spariscono quando si chiude.",
+    "La copia per docenti e studenti è ospitata da GitHub Pages. GitHub [registra l'indirizzo IP](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) di chi la visita, per motivi di sicurezza.",
+    "I link portano a siti di altri (YouTube, Google e così via): lì valgono le loro regole."
+   ]
+  }
+ ]
+}

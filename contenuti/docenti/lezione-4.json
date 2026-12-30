@@ -1,0 +1,1806 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Aprire Gemini o ChatGPT con il proprio accesso, e provare prima il prompt del Sistema Solare: le immagini gratuite sono poche al giorno."
+  },
+  {
+   "testo": "Far portare ai docenti un computer o un tablet, per l'attività pratica: uno ogni due o tre persone basta."
+  },
+  {
+   "testo": "Leggere prima le pagine sui deepfake: il tema è delicato, e in sala può esserci chi lo ha vissuto."
+  },
+  {
+   "testo": "Sapere chi è il referente per il bullismo e il cyberbullismo della scuola."
+  },
+  {
+   "testo": "Ricontrollare gli strumenti («Generare immagini», «audio», «video»): cambiano ogni pochi mesi."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "L'attività pratica si fa a casa: in aula si mostra solo l'esempio finito. La piccola rete in 3 minuti. In «Vera o creata con l'IA?» bastano tre immagini."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "IA generativa multimediale",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina"
+      }
+     ]
+    },
+    {
+     "id": "per-cominciare",
+     "titolo": "Tre domande per cominciare",
+     "blocchi": [
+      {
+       "tipo": "passi",
+       "grande": true,
+       "copri": true,
+       "voci": [
+        {
+         "testo": "Chi ha già creato un'immagine con l'IA? Per fare che cosa?"
+        },
+        {
+         "testo": "Chi ha ascoltato una voce artificiale e se n'è accorto solo dopo?"
+        },
+        {
+         "testo": "Una foto è ancora una prova?"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La lezione scorsa erano parole. Oggi *immagini, voci, musica e video creati dall'IA*: come nascono, a che cosa servono, come si riconoscono."
+      }
+     ]
+    },
+    {
+     "id": "obiettivi",
+     "titolo": "Obiettivi della lezione",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una panoramica per orientarsi tra strumenti, opportunità e rischi."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "titolo": "Capire",
+         "testo": "Come l'IA generativa produce immagini, audio e video.",
+         "segno": "cervello"
+        },
+        {
+         "titolo": "Provare",
+         "testo": "Strumenti pratici che si possono usare anche in classe.",
+         "segno": "tocca"
+        },
+        {
+         "titolo": "Riconoscere",
+         "testo": "I contenuti creati con l'IA e i [[deepfake]] nel quotidiano.",
+         "segno": "occhio"
+        },
+        {
+         "titolo": "Riflettere",
+         "testo": "Su responsabilità, diritti d'autore e implicazioni educative.",
+         "segno": "bilancia"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Come nasce un'immagine",
+   "minuti": 14,
+   "pagine": [
+    {
+     "id": "diffusione",
+     "titolo": "Come fa l'IA a generare un'immagine?",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "I modelli più diffusi si chiamano «[[modelli di diffusione|Modello di diffusione]]». Funzionano in modo controintuitivo: *imparano a togliere il rumore.*"
+      },
+      {
+       "tipo": "schede",
+       "colonne": 4,
+       "voci": [
+        {
+         "etichetta": "Rumore puro",
+         "immagine": {
+          "file": "l4-rumore-1.png",
+          "descrizione": "Un quadrato pieno di puntini grigi, messi a caso",
+          "libera": true
+         },
+         "testo": "Si parte da pixel casuali."
+        },
+        {
+         "etichetta": "Primo passo",
+         "immagine": {
+          "file": "l4-rumore-2.png",
+          "descrizione": "Tra i puntini si intravedono delle linee chiare",
+          "libera": true
+         },
+         "testo": "Iniziano a emergere forme."
+        },
+        {
+         "etichetta": "Passaggi intermedi",
+         "immagine": {
+          "file": "l4-rumore-3.png",
+          "descrizione": "Si riconoscono le orecchie e il muso di un gatto, ancora sporchi di puntini",
+          "libera": true
+         },
+         "testo": "I dettagli si chiariscono."
+        },
+        {
+         "etichetta": "Immagine finale",
+         "immagine": {
+          "file": "l4-rumore-4.png",
+          "descrizione": "Il disegno del muso di un gatto, linee bianche su fondo nero",
+          "libera": true
+         },
+         "testo": "Coerente con la richiesta: «un gatto»."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "In pratica",
+       "testo": "Il modello è stato addestrato su *miliardi* di immagini etichettate. Impara a ricostruire un'immagine partendo dal rumore, guidato dalle parole del prompt."
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Esempi: Midjourney, Stable Diffusion; DALL·E fino al ritiro (maggio 2026). I quattro disegni sono della nostra piccola rete."
+      }
+     ]
+    },
+    {
+     "id": "rovinare",
+     "titolo": "Come impara: rovinare e riparare",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "riparatore",
+       "voci": [
+        {
+         "titolo": "Un disegno e la sua parola",
+         "rumore": 0,
+         "testo": "Una persona ha disegnato *{parola}*. La parola è l'etichetta, come nella [lezione 2](#docenti-2-supervisionato)."
+        },
+        {
+         "titolo": "Lo roviniamo",
+         "rumore": 45,
+         "testo": "A ogni pixel aggiungiamo un numero a caso: è il [[rumore]], la «neve» delle vecchie televisioni senza segnale.\nMuovere il cursore: quando non si riconosce più?"
+        },
+        {
+         "titolo": "La rete dice com'era",
+         "rumore": 45,
+         "testo": "Entrano il disegno rovinato, la quantità di rumore e la parola «{parola}». Esce un disegno intero: ciò che, per la rete, c'era sotto."
+        },
+        {
+         "titolo": "Si confronta e si corregge",
+         "rumore": 45,
+         "testo": "Il disegno vero lo conosciamo: qui sono sbagliati {sbagliati} pixel su {pixel}.\nNell'addestramento ogni errore corregge un poco i pesi. Poi si passa a un altro disegno: questa rete lo ha fatto *quasi un milione di volte*."
+        },
+        {
+         "titolo": "Con troppo rumore, inventa",
+         "rumore": 70,
+         "testo": "Del disegno vero si vede poco. La rete risponde lo stesso: segue la parola e disegna {parola} *a modo suo*.\nCon il 100% esce una macchia: la media di tutti i disegni con quella parola. Per questo, quando disegna, va *a piccoli passi*."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "disegna",
+     "titolo": "La piccola rete che disegna",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "disegnatore",
+       "seme": 12,
+       "voci": [
+        {
+         "titolo": "Entrano una parola e il rumore",
+         "testo": "Il foglio di partenza sono 784 numeri a caso. Non c'è nessun disegno nascosto. La parola: *{parola}*."
+        },
+        {
+         "titolo": "La rete ci vede qualcosa",
+         "testo": "Fa come prima: dice quale disegno ci sarebbe sotto. Ma sotto non c'è niente: la prima risposta è una macchia, la media di tanti disegni."
+        },
+        {
+         "titolo": "Si toglie un poco di rumore",
+         "testo": "Il foglio fa un passo verso quella risposta. Poi la rete guarda di nuovo: adesso qualcosa si intravede, e risponde meglio.\nGiro {giro} di {giri}."
+        },
+        {
+         "titolo": "Si ricomincia, fino in fondo",
+         "testo": "Dopo {giri} giri il rumore è finito. *Non è la copia di un disegno studiato:* si è formato qui, un giro alla volta."
+        },
+        {
+         "titolo": "Stessa parola, altro rumore",
+         "testo": "Toccare «Altro rumore»: esce un disegno diverso. Con lo stesso rumore e un'altra parola, un'altra cosa ancora.\nA volte sbaglia: è una rete piccola."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "piccola-grande",
+     "titolo": "La nostra rete e un generatore vero",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "tabella",
+       "uguali": true,
+       "intestazioni": {
+        "voce": "",
+        "a": "La nostra piccola rete",
+        "b": "Stable Diffusion (2022)"
+       },
+       "righe": [
+        {
+         "voce": "Che cosa ha visto",
+         "a": "229.599 disegni",
+         "b": "Immagini scelte da una raccolta di 5,85 miliardi"
+        },
+        {
+         "voce": "Le etichette",
+         "a": "10 parole",
+         "b": "Intere frasi: le descrizioni trovate sul web"
+        },
+        {
+         "voce": "I pesi della rete",
+         "a": "355.942",
+         "b": "Circa 860 milioni"
+        },
+        {
+         "voce": "Quanto ha studiato",
+         "a": "Circa mezz'ora, su un computer solo",
+         "b": "150.000 ore di calcolo, su 256 processori insieme"
+        },
+        {
+         "voce": "Che cosa disegna",
+         "a": "28 × 28 pixel, in bianco e nero",
+         "b": "512 × 512 pixel, a colori"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Il principio è lo stesso. *Cambiano le quantità.*"
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Fonti: [Stable Diffusion](https://github.com/CompVis/stable-diffusion), [la sua scheda tecnica](https://huggingface.co/apple/coreml-stable-diffusion-v1-4), [LAION-5B](https://arxiv.org/abs/2210.08402v1). I generatori di oggi sono molto più grandi, ma le aziende non dicono quanto."
+      }
+     ]
+    },
+    {
+     "id": "audio-video",
+     "titolo": "E per audio e video?",
+     "slide": "3, ultima riga",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "La logica è simile: *rumore → segnale coerente, guidato dal testo.*"
+      },
+      {
+       "tipo": "confronto",
+       "titoli": {
+        "entra": "Entra",
+        "macchina": "Che cosa ordina",
+        "esce": "Esce"
+       },
+       "voci": [
+        {
+         "titolo": "Immagine",
+         "sotto": "una griglia di pixel",
+         "entra": [
+          {
+           "testo": "Rumore"
+          },
+          {
+           "testo": "«Un gatto»",
+           "forte": true
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Un'immagine"
+          }
+         ]
+        },
+        {
+         "titolo": "Audio",
+         "sotto": "una lunga fila di numeri",
+         "entra": [
+          {
+           "testo": "Rumore"
+          },
+          {
+           "testo": "«Un gatto»",
+           "forte": true
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Un miagolio"
+          }
+         ]
+        },
+        {
+         "titolo": "Video",
+         "sotto": "tante immagini coerenti, più il suono",
+         "entra": [
+          {
+           "testo": "Rumore"
+          },
+          {
+           "testo": "«Un gatto»",
+           "forte": true
+          }
+         ],
+         "esce": [
+          {
+           "testo": "Un filmato"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quante immagini servono per 8 secondi di video?",
+       "risposta": "192: sono 24 al secondo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Immagini: strumenti e prompt",
+   "minuti": 8,
+   "pagine": [
+    {
+     "id": "strumenti-immagini",
+     "titolo": "Generare immagini: gli strumenti principali",
+     "slide": "4",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Quasi tutti gli LLM principali oggi generano immagini. Esistono anche *strumenti dedicati*, con capacità superiori."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 4,
+       "voci": [
+        {
+         "etichetta": "Integrati negli LLM",
+         "titolo": "ChatGPT, Gemini",
+         "testo": "Pratici per l'uso quotidiano. Qualità in costante miglioramento.",
+         "nota": "Gratis, con un limite di immagini. Claude per ora fa schemi e grafici, non foto."
+        },
+        {
+         "etichetta": "Specializzato",
+         "titolo": "Midjourney",
+         "testo": "Storicamente il più «artistico». Comunità su Discord molto attiva.",
+         "nota": "Solo a pagamento, da 10 dollari al mese."
+        },
+        {
+         "etichetta": "Di Adobe",
+         "titolo": "Adobe Firefly",
+         "testo": "Integrato con Photoshop. Addestrato su immagini con licenza: uso commerciale più sicuro.",
+         "nota": "Gratis con pochi crediti. La sicurezza vale per i modelli di Adobe, non per quelli di altre aziende."
+        },
+        {
+         "etichetta": "Open source",
+         "titolo": "Stable Diffusion, Flux",
+         "testo": "Si possono installare sul proprio computer. Massima personalizzazione, richiede competenze.",
+         "nota": "Gratis, ma serve un computer potente."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Il panorama evolve rapidamente: modelli e versioni cambiano *nell'arco di mesi*. Informazioni controllate a dicembre 2026. [Fonti](#documento-fonti)"
+      }
+     ]
+    },
+    {
+     "id": "prompt-immagini",
+     "titolo": "Anatomia di un prompt per immagini",
+     "slide": "5",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Lo stesso soggetto può dare risultati molto diversi a seconda di come lo si descrive. *Provare e iterare è normale.*"
+      },
+      {
+       "tipo": "costruisciPrompt",
+       "sopra": "Che cosa resta da decidere alla macchina",
+       "pezzi": [
+        {
+         "nome": "Soggetto",
+         "testo": "Un'aula scolastica",
+         "risposta": "Di oggi o di una volta?\nIn città o in campagna?\nFoto, disegno, fumetto?\nDa vicino o da lontano?\nDi giorno o di sera?",
+         "nota": "Tutto ciò che non si dice *lo decide la macchina*."
+        },
+        {
+         "nome": "Contesto",
+         "testo": "di fine '800 in una scuola di paese,",
+         "risposta": "Foto, disegno, fumetto?\nDa vicino o da lontano?\nDi giorno o di sera?",
+         "nota": "Epoca e luogo cambiano i banchi, i vestiti, le pareti."
+        },
+        {
+         "nome": "Stile",
+         "testo": "illustrazione ad acquerello,",
+         "risposta": "Da vicino o da lontano?\nDi giorno o di sera?",
+         "nota": "Acquerello, fotografia, fumetto, incisione: stesso soggetto, altra immagine."
+        },
+        {
+         "nome": "Vista",
+         "testo": "vista frontale ampia,",
+         "risposta": "Di giorno o di sera?",
+         "nota": "Frontale, dall'alto, primo piano: è la scelta di un fotografo."
+        },
+        {
+         "nome": "Atmosfera",
+         "testo": "luce calda del mattino che entra dalle finestre.",
+         "risposta": "Quanti banchi?\nChe cosa c'è sulla lavagna?\nDi che colore sono le pareti?",
+         "immagine": {
+          "file": "",
+          "didascalia": ""
+         },
+         "nota": "Ora il prompt è completo: si copia, si prova, si ritocca."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "**Suggerimento.** Descrivere ciò che si vuole vedere è più efficace che descrivere ciò che NON si vuole. *«Un'aula vuota»*, non «un'aula senza bambini»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Audio e video",
+   "minuti": 7,
+   "pagine": [
+    {
+     "id": "audio",
+     "titolo": "Generare audio: musica e voce",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "L'IA oggi genera anche musica originale e voci artificiali *quasi indistinguibili* da quelle umane."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "etichetta": "Musica",
+         "titolo": "Suno, Udio",
+         "testo": "Generano canzoni complete (musica, testo, voce) da una breve descrizione. Stili, lingue e tonalità a scelta.\n**Usi:** musica di sottofondo per un video, jingle per un progetto, esempi per le lezioni di musica.",
+         "nota": "Suno gratis: in tutto 7 canzoni da scaricare, solo per uso personale. Udio dal 2025 non permette più di scaricarle."
+        },
+        {
+         "etichetta": "Voce",
+         "titolo": "ElevenLabs, Gemini Notebook",
+         "testo": "Trasformano un testo in voce naturale, anche in italiano. Alcuni [[clonano una voce|Clonazione della voce]] esistente, con il consenso.\n**Usi:** audiolibri di brani propri, podcast didattici, supporto per studenti con DSA.",
+         "nota": "ElevenLabs: da 18 anni, gratis circa 10 minuti al mese. Gemini Notebook è il nuovo nome di NotebookLM: il podcast si chiama Audio Overview."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "tono": "attenzione",
+       "titolo": "Attenzione",
+       "testo": "Clonare la voce di una persona *senza il suo consenso* è illecito e può essere un reato."
+      }
+     ]
+    },
+    {
+     "id": "voce-clonata",
+     "titolo": "Dieci secondi di voce",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "10 secondi",
+         "testo": "Bastano per copiare una voce. Un messaggio vocale è più lungo. Per un risultato migliore ne servono uno o due minuti.",
+         "fonti": [
+          {
+           "testo": "ElevenLabs, 2026",
+           "indirizzo": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning"
+          }
+         ]
+        },
+        {
+         "cifra": "Febbraio 2025",
+         "testo": "Alcuni imprenditori italiani ricevono una telefonata: sembra la voce del ministro della Difesa, e chiede soldi. Era una truffa.",
+         "fonti": [
+          {
+           "testo": "AGI, 2025",
+           "indirizzo": "https://www.agi.it/cronaca/news/2025-02-09/truffe-nome-crosetto-pronto-esposto-ministro-29934036/"
+          }
+         ]
+        },
+        {
+         "cifra": "Una parola",
+         "testo": "Decisa in famiglia, a voce, e mai scritta. Se una telefonata chiede soldi o segreti, si chiede la parola. Oppure si chiude e si richiama il numero che si conosce."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Al telefono c'è la voce della preside: «Mi mandi subito la password del registro». Che cosa si fa?",
+       "risposta": "Si saluta e si richiama la scuola."
+      }
+     ]
+    },
+    {
+     "id": "video",
+     "titolo": "Generare video: il salto del 2024-2026",
+     "slide": "7",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "In due anni la generazione video è passata da clip di pochi secondi a sequenze *fino a 20-30 secondi, con audio sincronizzato*."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Google Veo e Gemini Omni",
+           "testo": "Qualità molto alta, audio sincronizzato, Veo fino al 4K. Con Flow, di Google, qualche prova al giorno è gratis."
+          },
+          {
+           "termine": "Kling AI",
+           "testo": "Forte realismo umano, labbra che seguono le parole."
+          },
+          {
+           "termine": "Runway",
+           "testo": "Controlli professionali, per chi fa cinema."
+          },
+          {
+           "termine": "Pika, Luma",
+           "testo": "Buoni per i social, gratuiti con limiti."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Sora di OpenAI ha chiuso ad *aprile 2026*: in questo settore i leader cambiano in fretta. [Fonti](#documento-fonti)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "In classe",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "docente",
+     "titolo": "Che cosa può fare un docente con questi strumenti",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Oltre la curiosità: alcuni usi pratici già sperimentati nelle scuole italiane."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "Illustrazioni didattiche",
+         "testo": "Immagini per slide, schede e mappe concettuali, su misura per la propria materia."
+        },
+        {
+         "titolo": "Personaggi storici",
+         "testo": "«Volti» plausibili per epoche o contesti di cui non esistono ritratti reali. Dicendo sempre che sono immaginati."
+        },
+        {
+         "titolo": "Audiolibri e podcast",
+         "testo": "Testi trasformati in audio, per studenti con DSA o per il ripasso a casa."
+        },
+        {
+         "titolo": "Video introduttivi",
+         "testo": "Brevi clip animate per introdurre un argomento o accompagnare una verifica."
+        },
+        {
+         "titolo": "Esempi di stile",
+         "testo": "La differenza tra un disegno e un acquerello, tra un haiku e un sonetto."
+        },
+        {
+         "titolo": "Cura dell'inclusione",
+         "testo": "Materiali in più lingue, semplificazioni, voce naturale per chi ha difficoltà di lettura."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Regola: l'IA *aggiunge* alla didattica del docente, non la sostituisce. Il giudizio professionale resta umano."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Limiti, diritti, stereotipi",
+   "minuti": 9,
+   "pagine": [
+    {
+     "id": "limiti",
+     "titolo": "Limiti e cautele dell'IA generativa multimediale",
+     "slide": "9",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tre categorie di limiti da conoscere *prima* di usare questi strumenti in classe."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Tecnici",
+         "testo": "Mani con 6 dita, scritte illeggibili, anatomie strane.\nNei video, coerenza imperfetta tra un fotogramma e l'altro.\nLa stessa persona è difficile da mantenere uguale in più scene."
+        },
+        {
+         "titolo": "Diritti",
+         "testo": "Modelli addestrati anche su immagini protette dal diritto d'autore.\nNew York Times contro OpenAI: causa sui testi, ancora aperta.\nAdobe Firefly è l'opzione più sicura per l'uso commerciale."
+        },
+        {
+         "titolo": "Etici",
+         "testo": "Stereotipi di genere, etnia, professione ([[bias|Bias nei dati]]).\nDeepfake non consensuali.\nImpatto sull'ambiente: ogni generazione consuma energia."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Suggerimento operativo",
+       "testo": "Prima di usare un'immagine creata con l'IA in materiali condivisi, verificare *licenza e contesto*."
+      }
+     ]
+    },
+    {
+     "id": "stereotipi",
+     "titolo": "Chiediamo «uno scienziato»: chi vediamo?",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una ricerca del 2026 ha chiesto 8.000 immagini di mestieri e ha contato le donne. *Prima proviamo a indovinare.*"
+      },
+      {
+       "tipo": "tabella",
+       "grande": true,
+       "intestazioni": {
+        "voce": "Mestiere",
+        "a": "Donne nella realtà (Stati Uniti)",
+        "b": "Donne nelle immagini"
+       },
+       "righe": [
+        {
+         "voce": "Chi fa scienza",
+         "a": "48 su 100",
+         "b": "da 1 a 18"
+        },
+        {
+         "voce": "Chi fa ingegneria",
+         "a": "16 su 100",
+         "b": "da 3 a 4"
+        },
+        {
+         "voce": "Chi insegna",
+         "a": "74 su 100",
+         "b": "da 17 a 55"
+        },
+        {
+         "voce": "Chi fa l'infermiere",
+         "a": "87 su 100",
+         "b": "da 58 a 65"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Allora come si chiede?",
+       "risposta": "Dicendo chi vogliamo vedere: «una scienziata di 50 anni in laboratorio»."
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Quattro versioni di Stable Diffusion, per questo i numeri vanno «da» e «a». [Lo studio, in inglese](https://arxiv.org/pdf/2609.18007)"
+      }
+     ]
+    },
+    {
+     "id": "di-chi-e",
+     "titolo": "Di chi è un'immagine creata con l'IA?",
+     "blocchi": [
+      {
+       "tipo": "definizioni",
+       "voci": [
+        {
+         "termine": "La legge italiana",
+         "testo": "Protegge le opere dell'ingegno umano, anche create con l'aiuto dell'IA, *se nascono dal lavoro intellettuale dell'autore*. Quanto lavoro serve? La legge non lo dice."
+        },
+        {
+         "termine": "Le condizioni del servizio",
+         "testo": "Ogni programma ha le sue: qualcuno permette solo l'uso personale. Si leggono prima di pubblicare."
+        },
+        {
+         "termine": "Gli altri autori",
+         "testo": "Personaggi dei cartoni, marchi, stile di un artista vivente: meglio non chiederli."
+        },
+        {
+         "termine": "Le persone vere",
+         "testo": "Mai caricare la foto di un alunno o di un collega per modificarla."
+        },
+        {
+         "termine": "La trasparenza",
+         "testo": "Sotto l'immagine si scrive: «Immagine creata con l'IA», e con quale programma."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Legge 132/2025, articolo 25. [Un commento](https://www.diritto.it/opere-generate-con-ai-diritto-autore/) · Ne riparliamo nella lezione 6."
+      }
+     ]
+    },
+    {
+     "id": "energia",
+     "titolo": "Quanto consuma?",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "cifra": "5 secondi e mezzo",
+         "titolo": "Un'immagine di buona qualità",
+         "testo": "È il tempo di un forno a microonde acceso che consuma la stessa energia: 4.400 joule.",
+         "immagine": {
+          "file": "l4-energia-immagine.svg",
+          "descrizione": "Un quadratino arancione da solo: l'energia per creare un'immagine",
+          "adatta": "intera",
+          "libera": true
+         }
+        },
+        {
+         "cifra": "Più di un'ora",
+         "titolo": "Un video di 5 secondi",
+         "testo": "Sempre di microonde: 3,4 milioni di joule, *oltre 700 volte* un'immagine.",
+         "immagine": {
+          "file": "l4-energia-video.svg",
+          "descrizione": "773 quadratini arancioni: l'energia per creare un video di 5 secondi",
+          "adatta": "intera",
+          "libera": true
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa cambia per noi?",
+       "risposta": "Prima si pensa, poi si genera. E se basta una foto già pronta, si usa quella."
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Misure del 2025 su modelli aperti, senza contare l'addestramento. Le aziende dei modelli chiusi non pubblicano i loro numeri. [MIT Technology Review, 2025](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Deepfake",
+   "minuti": 12,
+   "pagine": [
+    {
+     "id": "deepfake",
+     "titolo": "Deepfake: una questione che riguarda anche la scuola",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Foto, video o audio creati con l'IA in cui *una persona reale* appare o parla, compiendo azioni mai avvenute."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [],
+       "destra": [
+        {
+         "tipo": "schede",
+         "colonne": 2,
+         "voci": [
+          {
+           "cifra": "1,2 milioni",
+           "testo": "Bambini e ragazzi vittime di deepfake sessuali in un anno, in 11 Paesi. È una stima minima.",
+           "fonti": [
+            {
+             "testo": "UNICEF, 2026",
+             "indirizzo": "https://www.unicef.org/press-releases/deepfake-abuse-is-abuse"
+            }
+           ]
+          },
+          {
+           "cifra": "1,33 dollari",
+           "testo": "Il costo medio per creare un deepfake.",
+           "fonti": [
+            {
+             "testo": "IBM, 2025",
+             "indirizzo": "https://ibm.com/think/insights/new-wave-deepfake-cybercrime"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Un esempio fatto per educare: [«In Event of Moon Disaster»](https://moondisaster.org/), del MIT. Il presidente Nixon annuncia un disastro sulla Luna mai avvenuto. In inglese, 7 minuti."
+      },
+      {
+       "tipo": "riquadro",
+       "tono": "forte",
+       "titolo": "Italia: Legge 132/2025",
+       "testo": "La diffusione di deepfake dannosi è un *reato specifico*, con pene da 1 a 5 anni di reclusione."
+      }
+     ]
+    },
+    {
+     "id": "casi",
+     "titolo": "Casi reali nelle scuole italiane",
+     "slide": "11",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tre episodi documentati che mostrano perché il tema riguarda direttamente i docenti."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "etichetta": "2023",
+         "titolo": "Provincia di Latina",
+         "testo": "Scuola media. Con l'app «BikiniOff» alcuni ragazzi creano foto false di compagne di 13 anni e di una docente. Le immagini della professoressa finiscono su siti pornografici.",
+         "fonti": [
+          {
+           "testo": "Fanpage",
+           "indirizzo": "https://www.fanpage.it/roma/cinque-13enni-e-una-prof-di-latina-nude-sul-web-le-foto-false-create-con-lapp-bikinioff/"
+          }
+         ]
+        },
+        {
+         "etichetta": "2025",
+         "titolo": "Roma",
+         "testo": "Uno studente di liceo crea deepfake a sfondo sessuale di compagne e docenti. Denuncia e 15 giorni di sospensione: per le vittime non basta.",
+         "fonti": [
+          {
+           "testo": "Open",
+           "indirizzo": "https://www.open.online/2025/01/21/roma-studente-crea-immagini-porno-con-le-foto-delle-alunne-e-della-prof-e-viene-sospeso-i-compagni-non-e-abbastanza"
+          }
+         ]
+        },
+        {
+         "etichetta": "2026",
+         "titolo": "Provincia di Ferrara",
+         "testo": "Alcuni studenti prendono la foto di una compagna da Instagram, la modificano e la diffondono nelle chat. Lei lo dice subito. Identificati e segnalati all'autorità giudiziaria.",
+         "fonti": [
+          {
+           "testo": "il Resto del Carlino",
+           "indirizzo": "https://www.ilrestodelcarlino.it/ferrara/cronaca/svestono-compagna-intelligenza-artificiale-foto-chat-amici-pwc2buog"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa hanno in comune?",
+       "risposta": "Una foto normale e un'app facile."
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "**Tema centrale per i docenti:** educazione digitale, prevenzione, riconoscimento dei segnali di abuso tra coetanei."
+      }
+     ]
+    },
+    {
+     "id": "legge",
+     "titolo": "Che cosa dice la legge",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "titolo": "Il reato",
+         "testo": "Dare, pubblicare o diffondere *senza consenso* immagini, video o voci falsificati con l'IA, che ingannano e causano un danno ingiusto. Da 1 a 5 anni. Di regola serve la querela della vittima.",
+         "fonti": [
+          {
+           "testo": "Codice penale, articolo 612-quater",
+           "indirizzo": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-iii/art612quater.html"
+          }
+         ]
+        },
+        {
+         "titolo": "L'età",
+         "testo": "Sotto i 14 anni non si può essere puniti per un reato. Dai 14 sì, se si è capaci di intendere e di volere. Le sanzioni della scuola valgono sempre.",
+         "fonti": [
+          {
+           "testo": "Diritto.it, 2026",
+           "indirizzo": "https://www.diritto.it/deepfake-sessuali-cyberbullismo-cosa-prevede-legge/"
+          }
+         ]
+        },
+        {
+         "titolo": "I genitori",
+         "testo": "Possono dover pagare. A Brescia, nel 2025, 15.000 euro per i profili falsi creati da un figlio con foto ritoccate.",
+         "fonti": [
+          {
+           "testo": "Diritto.it, 2026",
+           "indirizzo": "https://www.diritto.it/deepfake-sessuali-cyberbullismo-cosa-prevede-legge/"
+          }
+         ]
+        },
+        {
+         "titolo": "L'Europa",
+         "testo": "Dal 2 agosto 2026 chi usa un deepfake per lavoro deve dichiararlo. Dal 2 dicembre 2026 sono vietati i programmi che «spogliano» le persone.",
+         "fonti": [
+          {
+           "testo": "Commissione europea",
+           "indirizzo": "https://digital-strategy.ec.europa.eu/it/factpages/quick-facts-transparency-rules-ai-systems"
+          },
+          {
+           "testo": "ICT Security Magazine, 2026",
+           "indirizzo": "https://www.ictsecuritymagazine.com/notizie/ai-act-2-dicembre-2026-divieto-nudification-watermarking/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Un riassunto, non un parere legale. Le leggi si studiano nella lezione 6. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "che-fare",
+     "titolo": "Se succede nella nostra scuola",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "**Credere a chi racconta.** «Non è colpa tua. Hai fatto bene a dirlo.» Anche se la foto è falsa, il danno è vero."
+          },
+          {
+           "testo": "**Non far girare la foto.** Non chiederla, non inoltrarla, non farne copie. Si annota dove si trova, chi l'ha mandata, quando."
+          },
+          {
+           "testo": "**Avvisare subito il dirigente**, per iscritto. Chi insegna è pubblico ufficiale: se c'è un reato va segnalato."
+          },
+          {
+           "testo": "**Far togliere le immagini.** Modulo del Garante privacy: decide entro 48 ore. Dai 14 anni si può fare da soli.",
+           "link": {
+            "testo": "Garante",
+            "indirizzo": "https://www.garanteprivacy.it/temi/revengeporn"
+           }
+          },
+          {
+           "testo": "**Proteggere, poi educare.** Prima la vittima e la sua famiglia. Con la classe si parla dopo, senza nomi."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "schede",
+         "colonne": 1,
+         "passaggi": false,
+         "voci": [
+          {
+           "cifra": "114",
+           "testo": "Emergenza Infanzia: gratis, sempre aperto, per chiunque."
+          },
+          {
+           "cifra": "19696",
+           "testo": "Telefono Azzurro: gratis, sempre aperto, anche in chat."
+          },
+          {
+           "titolo": "Polizia Postale",
+           "testo": "Per segnalare: [commissariatodips.it](https://www.commissariatodips.it/). Per denunciare: un ufficio di polizia."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Non improvvisare: la scuola ha un *referente per il bullismo e il cyberbullismo*. Sapere chi è, prima che serva."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Riconoscere",
+   "minuti": 13,
+   "pagine": [
+    {
+     "id": "riconoscere",
+     "titolo": "Riconoscere i contenuti AI: C2PA e watermark",
+     "slide": "12",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Esistono standard tecnici che marchiano i contenuti AI in modo *invisibile ma verificabile*."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Watermark visibili",
+         "testo": "Loghi o marchi sopra l'immagine o il video. *Facili da togliere*, ma avvisano subito.",
+         "nota": "Esempio: il logo «Veo» nei video di Google."
+        },
+        {
+         "titolo": "Watermark invisibili",
+         "testo": "Modifiche impercettibili nei pixel o nei suoni. *Le trova solo un programma apposito.*",
+         "nota": "Esempio: [[SynthID|Filigrana digitale]] di Google DeepMind, in tutto ciò che crea Gemini. Dal 2026 lo usa anche OpenAI."
+        },
+        {
+         "titolo": "Metadati C2PA",
+         "testo": "Uno standard internazionale, «[[Content Credentials]]»: l'*etichetta degli ingredienti* di un'immagine. Chi l'ha fatta, con che cosa, quando.",
+         "nota": "Adottato da Adobe, OpenAI, Microsoft, Sony, BBC."
+        }
+       ]
+      },
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Strumento utile in classe: analizza un'immagine sospetta",
+         "voci": [
+          {
+           "titolo": "contentcredentials.org/verify",
+           "indirizzo": "https://contentcredentials.org/verify",
+           "nota": "Si carica l'immagine: se c'è un'etichetta, la mostra. In inglese."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "filigrana",
+     "titolo": "Dentro una filigrana invisibile",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "filigrana",
+       "immagine": {
+        "file": "l1-automotive.jpg",
+        "descrizione": "Un disegno creato con l'IA: un'automobile in città con dei cerchi luminosi intorno",
+        "libera": true
+       },
+       "nota": "Questa filigrana è nostra: semplice, per far vedere l'idea. SynthID usa un metodo diverso e molto più robusto.",
+       "voci": [
+        {
+         "titolo": "Due immagini uguali?",
+         "testo": "Una ha la filigrana, l'altra no. Passare dall'una all'altra: si vede la differenza?"
+        },
+        {
+         "titolo": "La differenza c'è",
+         "testo": "Ogni pixel è cambiato di 2 o 3 livelli su 255. Qui la differenza è ingrandita {volte} volte: è un disegno segreto di quadratini, ripetuto dappertutto."
+        },
+        {
+         "titolo": "Chi ha il segreto lo ritrova",
+         "testo": "Il programma confronta l'immagine con il disegno segreto. Con la filigrana il punteggio è {punti}, senza è {senza}. Serve più di {soglia}."
+        },
+        {
+         "titolo": "E se l'immagine gira?",
+         "testo": "Screenshot, ritaglio, chat: la filigrana resiste. L'*etichetta* invece sta nel file, non nei pixel: di solito si perde al primo passaggio."
+        },
+        {
+         "titolo": "Non trovata non vuol dire vera",
+         "testo": "Basta ruotarla di 4 gradi e la nostra filigrana non si trova più. Quelle vere resistono meglio, ma nessuna resiste a tutto.\n*Se si trova, è una prova. Se non si trova, non dice nulla.*"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dove-controllare",
+     "titolo": "Dove si controlla un'immagine",
+     "facoltativa": true,
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "tabella",
+       "uguali": true,
+       "intestazioni": {
+        "voce": "Dove",
+        "a": "Che cosa trova",
+        "b": "Che cosa serve"
+       },
+       "righe": [
+        {
+         "voce": "Content Credentials",
+         "a": "L'etichetta C2PA, di qualunque programma",
+         "b": "Solo il browser: [contentcredentials.org](https://contentcredentials.org/verify)"
+        },
+        {
+         "voce": "App Gemini",
+         "a": "La filigrana SynthID e l'etichetta C2PA",
+         "b": "Un account Google. Circa 10 controlli al giorno"
+        },
+        {
+         "voce": "Sito di OpenAI",
+         "a": "Immagini e audio fatti con i suoi programmi",
+         "b": "Solo il browser: [openai.com/verify](https://openai.com/verify)"
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "tono": "attenzione",
+       "testo": "L'immagine viene caricata su un sito di altri. *Mai la foto di un alunno.*"
+      },
+      {
+       "tipo": "idea",
+       "testo": "Il sito risponde: «Nessuna etichetta trovata». Allora la foto è vera?",
+       "risposta": "No: vuol dire solo che non si sa. Forse l'etichetta si è persa."
+      },
+      {
+       "tipo": "testo",
+       "misura": "piccolo",
+       "testo": "Lo scrive anche OpenAI: nessun metodo è infallibile. [OpenAI, 2026](https://openai.com/index/advancing-content-provenance) · [Google](https://support.google.com/gemini/answer/16722517?hl=en)"
+      }
+     ]
+    },
+    {
+     "id": "guardare",
+     "titolo": "Insegnare a guardare: indicatori pratici",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "I watermark non bastano. Anche un occhio attento può cogliere *segnali tipici* dei contenuti creati con l'IA."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "voci": [
+        {
+         "titolo": "Mani e dita",
+         "testo": "Numero scorretto, posizioni innaturali."
+        },
+        {
+         "titolo": "Testi e scritte",
+         "testo": "Lettere casuali, parole inventate."
+        },
+        {
+         "titolo": "Orecchini, occhiali",
+         "testo": "Asimmetrie, dettagli che non combaciano."
+        },
+        {
+         "titolo": "Luci e ombre",
+         "testo": "Direzioni incoerenti, riflessi sbagliati."
+        },
+        {
+         "titolo": "Sguardo",
+         "testo": "Pupille con forma strana, sguardo «vuoto»."
+        },
+        {
+         "titolo": "Sfondo",
+         "testo": "Linee curve, oggetti deformati ai bordi."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "tono": "attenzione",
+       "titolo": "Però attenzione",
+       "testo": "I modelli migliorano in fretta: tra 6-12 mesi questi indicatori potrebbero non funzionare più. *La verifica della fonte resta il metodo più affidabile.*"
+      }
+     ]
+    },
+    {
+     "id": "vera-o-ia",
+     "titolo": "Esercizio: vera o creata con l'IA?",
+     "slide": "13, ultima riga",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "veraOIA",
+       "consegna": "Guardare in silenzio, dieci secondi. Poi si vota per **alzata di mano**.\nChi vota dice anche *da che cosa* lo ha capito.",
+       "voci": [
+        {
+         "immagine": {
+          "file": "l1-smartphone.jpg",
+          "descrizione": "Una mano tiene un telefono. Sullo schermo e accanto al telefono c'è lo stesso simbolo",
+          "libera": true
+         },
+         "proporzione": 1,
+         "zona": {
+          "x": 64,
+          "y": 38,
+          "l": 12,
+          "a": 46
+         },
+         "perche": "**Le dita.** Due mostrano l'unghia e due no, nella stessa posizione.\n**Il simbolo** è uscito dal telefono e si ripete sullo sfondo, senza motivo."
+        },
+        {
+         "immagine": {
+          "file": "libera-perceptron.jpg",
+          "descrizione": "Un uomo in camicia e cravatta lavora davanti a una grande macchina. Due lampade illuminano una lettera C. Foto in bianco e nero",
+          "centro": "35% 40%",
+          "libera": true
+         },
+         "proporzione": 1.28,
+         "vera": true,
+         "perche": "**Il Mark I Perceptron**, la macchina di Rosenblatt: lezione 2. Imparava a riconoscere le lettere.\nSembra strana, ma la fonte c'è: [la Marina degli Stati Uniti, 1960](https://commons.wikimedia.org/wiki/File:330-PSA-80-60_%28USN_710739%29_%2820897323365%29.jpg)."
+        },
+        {
+         "immagine": {
+          "file": "l3-cavallo.jpg",
+          "descrizione": "Un cavallo marrone che cammina, su sfondo bianco",
+          "adatta": "intera",
+          "libera": true
+         },
+         "proporzione": 1.63,
+         "vera": true,
+         "zona": {
+          "x": 12,
+          "y": 84,
+          "l": 72,
+          "a": 14
+         },
+         "perche": "**Vera, ma ritoccata.** Qualcuno ha tolto lo sfondo: intorno agli zoccoli è rimasta un po' d'erba.\nAnche una foto vera può essere stata modificata."
+        },
+        {
+         "immagine": {
+          "file": "l4-altoparlante.jpg",
+          "descrizione": "Un altoparlante intelligente con uno schermo ovale pieno di scritte",
+          "libera": true
+         },
+         "proporzione": 1,
+         "zona": {
+          "x": 25,
+          "y": 28,
+          "l": 50,
+          "a": 5
+         },
+         "perche": "**Le scritte.** Sembrano ora e data, ma sono lettere e numeri senza senso.\n**I pulsanti** hanno simboli che non esistono."
+        },
+        {
+         "immagine": {
+          "file": "l1-robot.jpg",
+          "descrizione": "Un robot a forma di cane in una strada di città",
+          "libera": true
+         },
+         "proporzione": 1,
+         "zona": {
+          "x": 81,
+          "y": 46,
+          "l": 12,
+          "a": 8
+         },
+         "perche": "**Lo sfondo.** L'insegna dice «DO7», con le lettere che si sciolgono.\n**Chi lo produce?** Non c'è una marca e non c'è una fonte."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quanto-bravi",
+     "titolo": "Quanto siamo bravi a riconoscerle?",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "cento",
+         "titolo": "Su 100 risposte: vera o creata con l'IA?",
+         "voci": [
+          {
+           "nome": "giuste",
+           "quanti": 62,
+           "colore": "giusto"
+          },
+          {
+           "nome": "sbagliate",
+           "quanti": 38,
+           "colore": "sbagliato"
+          }
+         ],
+         "nota": "12.500 persone, 287.000 risposte. Tirando a caso se ne indovinano 50. [Microsoft, 2025](https://arxiv.org/html/2507.18640v1)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "passi",
+         "titolo": "Allora si controlla la fonte",
+         "voci": [
+          {
+           "testo": "**Chi** l'ha pubblicata per primo? Un giornale, una persona, un profilo nato ieri?"
+          },
+          {
+           "testo": "**Dove** si trova ancora? Con la ricerca per immagini, per esempio Google Lens."
+          },
+          {
+           "testo": "**Quando** è stata fatta? È la foto di quel fatto, o di un altro?"
+          },
+          {
+           "testo": "**Chi altro** ne parla? Se la notizia è grossa, la danno in tanti."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La domanda giusta non è solo «Sembra vera?», ma *«Da dove viene?»*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Attività e chiusura",
+   "minuti": 21,
+   "pagine": [
+    {
+     "id": "esempio-finito",
+     "titolo": "La mia prima immagine didattica: un esempio finito",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [],
+       "destra": [
+        {
+         "tipo": "conversazione",
+         "titolo": "Il prompt, da copiare",
+         "passaggi": false,
+         "voci": [
+          {
+           "chi": "persona",
+           "testo": "I pianeti del Sistema Solare in fila, illustrazione vettoriale a colori, sfondo blu scuro stellato, stile didattico per ragazzi."
+          }
+         ]
+        },
+        {
+         "tipo": "passi",
+         "titolo": "Prima di usarla in classe",
+         "voci": [
+          {
+           "testo": "I pianeti sono otto? Sono nell'ordine giusto?"
+          },
+          {
+           "testo": "Saturno ha gli anelli, e solo lui li ha così grandi?"
+          },
+          {
+           "testo": "Se ci sono scritte, si leggono?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "L'immagine è bella e i pianeti sono nove. Si usa lo stesso?",
+       "risposta": "Sì, per una caccia all'errore."
+      }
+     ]
+    },
+    {
+     "id": "laboratorio",
+     "titolo": "Attività pratica: la mia prima immagine didattica",
+     "slide": "14",
+     "tempo": 15,
+     "facoltativa": true,
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "laboratorio",
+       "voci": [
+        {
+         "testo": "Scegliere un argomento della propria materia. *Per esempio: il sistema solare, una poesia, un periodo storico.*"
+        },
+        {
+         "testo": "Costruire il prompt con i 5 elementi: *soggetto, contesto, stile, inquadratura, atmosfera*."
+        },
+        {
+         "testo": "Generare l'immagine, con il proprio accesso.",
+         "link": {
+          "testo": "Gemini",
+          "indirizzo": "https://gemini.google.com/app?hl=it",
+          "nota": "Oppure ChatGPT o Firefly."
+         }
+        },
+        {
+         "testo": "Non convince? Si cambia *una cosa sola* e si riprova: 3 o 4 volte sono normali."
+        },
+        {
+         "testo": "Controllare che non ci siano errori grossolani: mani, scritte, date, oggetti di un'altra epoca."
+        }
+       ],
+       "regola": {
+        "titolo": "Una regola sola",
+        "testo": "Nella richiesta e nelle foto:",
+        "forte": "nessun alunno, nessun collega."
+       },
+       "scrivere": {
+        "titolo": "Confronto in plenaria",
+        "testo": "*Che cosa ha funzionato? Che cosa no?* Ogni gruppo mostra la prima e l'ultima versione."
+       }
+      }
+     ]
+    },
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria",
+         "voci": [
+          {
+           "titolo": "Dal rumore al disegno",
+           "testo": "Che cosa si nasconde tra i puntini?",
+           "scheda": "l4-dal-rumore-al-disegno.pdf",
+           "nome": "Dal rumore al disegno.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Cinque parole per un'immagine",
+           "testo": "Stesso soggetto, disegni diversi.",
+           "scheda": "l4-cinque-parole.pdf",
+           "nome": "Cinque parole per un'immagine.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 50,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "L'etichetta delle immagini",
+           "testo": "Chi l'ha fatta, con che cosa, quando.",
+           "scheda": "l4-etichetta-delle-immagini.pdf",
+           "nome": "L'etichetta delle immagini.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Una foto, tre storie",
+           "testo": "Il ritaglio cambia il racconto.",
+           "scheda": "l4-una-foto-tre-storie.pdf",
+           "nome": "Una foto, tre storie.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria",
+         "voci": [
+          {
+           "titolo": "Detective delle immagini",
+           "testo": "Sei indizi, poi la fonte.",
+           "scheda": "l4-detective-delle-immagini.pdf",
+           "nome": "Detective delle immagini.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 50,
+           "computer": "Il docente alla lavagna",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-4-vera-o-ia"
+           }
+          },
+          {
+           "titolo": "Chi manca nelle immagini?",
+           "testo": "Contare gli stereotipi, in percentuale.",
+           "scheda": "l4-chi-manca.pdf",
+           "nome": "Chi manca nelle immagini.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 55,
+           "computer": "Il docente alla lavagna"
+          },
+          {
+           "titolo": "Che cosa faccio se…",
+           "testo": "Una foto falsa nella chat di classe.",
+           "scheda": "l4-che-cosa-faccio-se.pdf",
+           "nome": "Che cosa faccio se.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "La filigrana segreta",
+           "testo": "Nascondere un segno nei numeri.",
+           "scheda": "l4-filigrana-segreta.pdf",
+           "nome": "La filigrana segreta.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza computer"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Nessun alunno crea immagini da solo, e mai con la foto di qualcuno. Il generatore lo usa il docente, alla lavagna. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "sintesi",
+     "titolo": "In sintesi",
+     "slide": "15",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "titolo": "L'IA genera",
+         "testo": "Immagini, audio e video da semplici descrizioni testuali, con qualità in costante crescita.",
+         "segno": "figura"
+        },
+        {
+         "titolo": "Usi didattici",
+         "testo": "Esistono e sono concreti, ma servono criterio professionale, attenzione al copyright e ai limiti tecnici.",
+         "segno": "scuola"
+        },
+        {
+         "titolo": "Deepfake",
+         "testo": "Un rischio reale anche per le scuole italiane: dal 2025 la diffusione dannosa è reato (Legge 132/2025).",
+         "segno": "attenzione"
+        },
+        {
+         "titolo": "Riconoscere",
+         "testo": "Watermark, metadati C2PA e indicatori visivi fanno parte della media literacy del docente di oggi: *saper leggere le immagini*, non solo i testi.",
+         "segno": "occhio"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Da che cosa parte un modello di diffusione per creare un'immagine?",
+         "risposte": [
+          {
+           "testo": "Da una foto simile, trovata sul web",
+           "perche": "Non cerca e non copia: quando disegna non ha accesso alle foto che ha studiato."
+          },
+          {
+           "testo": "Da un foglio bianco, una linea dopo l'altra",
+           "perche": "Così disegna una persona. La rete lavora su tutti i pixel insieme."
+          },
+          {
+           "testo": "Da pixel a caso, che ripulisce un poco alla volta",
+           "perche": "Guidata dalle parole, toglie il rumore finché resta un'immagine.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Stesso prompt, due volte: escono due immagini diverse. Perché?",
+         "risposte": [
+          {
+           "testo": "Il rumore di partenza è diverso",
+           "perche": "Lo abbiamo visto con la piccola rete: stessa parola, altro rumore, altro disegno.",
+           "giusta": true
+          },
+          {
+           "testo": "Tra una volta e l'altra il modello ha imparato",
+           "perche": "Mentre disegna i pesi non cambiano."
+          },
+          {
+           "testo": "Il programma ha un difetto",
+           "perche": "È il suo funzionamento normale. Per questo si prova più volte."
+          }
+         ]
+        },
+        {
+         "testo": "Il controllo dice: «Nessuna filigrana trovata». Che cosa sappiamo?",
+         "risposte": [
+          {
+           "testo": "Che la foto è vera",
+           "perche": "No: molti programmi non mettono filigrane, e qualcuna si perde."
+          },
+          {
+           "testo": "Che non lo sappiamo: si cerca la fonte",
+           "perche": "Se la filigrana c'è, è una prova. Se manca, non dice nulla.",
+           "giusta": true
+          },
+          {
+           "testo": "Che qualcuno l'ha cancellata",
+           "perche": "Può essere, ma potrebbe anche non esserci mai stata."
+          }
+         ]
+        },
+        {
+         "testo": "Un'alunna racconta: «Gira una mia foto falsa». Che cosa si fa per prima cosa?",
+         "risposte": [
+          {
+           "testo": "Le si chiede di mandarci la foto",
+           "perche": "Mai: la foto non deve girare ancora. Si annota dove si trova."
+          },
+          {
+           "testo": "Si parla subito alla classe",
+           "perche": "Tutti capirebbero di chi si tratta. Prima si protegge lei."
+          },
+          {
+           "testo": "Le si crede, e si avvisa il dirigente",
+           "perche": "La foto è falsa, il danno è vero. E va segnalato per iscritto.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Quale richiesta riduce gli stereotipi?",
+         "risposte": [
+          {
+           "testo": "«Uno scienziato famoso»",
+           "perche": "Lascia decidere alla macchina: quasi sempre un uomo."
+          },
+          {
+           "testo": "«Una scienziata di 50 anni, in un laboratorio di chimica»",
+           "perche": "Dice chi vogliamo vedere: non decide la macchina.",
+           "giusta": true
+          },
+          {
+           "testo": "«Uno scienziato, senza stereotipi»",
+           "perche": "Dire che cosa non si vuole funziona poco. Meglio dire che cosa si vuole."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video-attivita",
+     "titolo": "Video e attività online",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Video",
+         "voci": [
+          {
+           "titolo": "In Event of Moon Disaster",
+           "indirizzo": "https://moondisaster.org/",
+           "nota": "MIT, in inglese, 7 minuti. Un deepfake fatto per educare."
+          },
+          {
+           "titolo": "A Message from Ella",
+           "indirizzo": "https://www.telekom.com/en/newsroom/latest-updates/news/2023/7/a-message-from-ella",
+           "nota": "Deutsche Telekom, in inglese. Le foto dei figli messe online dai genitori."
+          }
+         ]
+        },
+        {
+         "titolo": "Attività online",
+         "voci": [
+          {
+           "titolo": "Odd One Out",
+           "indirizzo": "https://artsandculture.google.com/experiment/wAHNn4JsVTFOiw",
+           "nota": "Google Arts & Culture: tra quattro opere, quale è fatta dall'IA?"
+          },
+          {
+           "titolo": "Detect Fakes",
+           "indirizzo": "https://detectfakes.kellogg.northwestern.edu",
+           "nota": "Northwestern University, in inglese: vera o falsa?"
+          },
+          {
+           "titolo": "Diffusion Explainer",
+           "indirizzo": "https://poloclub.github.io/diffusion-explainer/",
+           "nota": "In inglese: dentro Stable Diffusion, un passo alla volta."
+          },
+          {
+           "titolo": "Vademecum sui deepfake",
+           "indirizzo": "https://garanteprivacy.it/deepfake",
+           "nota": "Garante privacy, in italiano: da dare alle famiglie."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "15, ultima riga",
+     "blocchi": [
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Domande, dubbi, riflessioni?",
+       "prossima": "L'IA come strumento per il lavoro del docente: preparare lezioni e materiali, inclusione, Gemini Notebook."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

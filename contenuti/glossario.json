@@ -1,0 +1,495 @@
+{
+ "voci": [
+  {
+   "termine": "Accuratezza",
+   "anche": [
+    "accuracy"
+   ],
+   "testo": "La parte di risposte giuste sul totale.",
+   "esempio": "70 giuste su 100: accuratezza 0,7.",
+   "attenzione": "Può ingannare: se 9 foto su 10 sono gatti, basta rispondere sempre «gatto» per avere 0,9.",
+   "lezioni": [
+    2
+   ]
+  },
+  {
+   "termine": "Addestramento",
+   "testo": "La fase in cui il programma prova, sbaglia e corregge i propri numeri, guardando molti esempi.",
+   "esempio": "Tremila foto di animali, ognuna con il nome giusto.",
+   "attenzione": "Finito l'addestramento, i numeri restano fermi finché qualcuno non lo ripete."
+  },
+  {
+   "termine": "Agente",
+   "anche": [
+    "agenti"
+   ],
+   "testo": "Un programma che usa un LLM per fare da solo più passaggi: cercare, aprire pagine, compilare, inviare.",
+   "esempio": "Cercare un treno e preparare la prenotazione.",
+   "attenzione": "Più cose fa da solo, più va controllato prima di dire di sì.",
+   "lezioni": [
+    3
+   ]
+  },
+  {
+   "termine": "AI Act",
+   "anche": [
+    "regolamento europeo"
+   ],
+   "testo": "Il regolamento europeo sull'intelligenza artificiale, (UE) 2024/1689. Divide gli usi in livelli di rischio.",
+   "esempio": "A scuola: vietato leggere le emozioni, obblighi severi per chi valuta con un programma.",
+   "attenzione": "Si applica a tappe: il rischio alto da dicembre 2027."
+  },
+  {
+   "termine": "Algoritmo",
+   "testo": "Sequenza finita di istruzioni elementari, eseguibili da un computer, per risolvere un problema o produrre un risultato.",
+   "esempio": "Una ricetta. Oppure la divisione in colonna.",
+   "attenzione": "Non vuol dire «intelligenza artificiale»: anche la lavatrice segue un algoritmo."
+  },
+  {
+   "termine": "Allucinazione",
+   "testo": "Errore tipico degli LLM: informazioni plausibili ma false, con fatti, fonti o citazioni inventati.",
+   "esempio": "Un libro mai scritto, con autore, titolo e numero di pagina.",
+   "attenzione": "Il programma non mente: non sa che cosa è vero."
+  },
+  {
+   "termine": "Apprendimento non supervisionato",
+   "anche": [
+    "non supervisionato"
+   ],
+   "testo": "Il programma cerca somiglianze in dati senza etichette.",
+   "esempio": "Dividere delle canzoni in gruppi simili.",
+   "attenzione": "Che cosa vogliono dire i gruppi lo decide una persona."
+  },
+  {
+   "termine": "Apprendimento per rinforzo",
+   "anche": [
+    "rinforzo"
+   ],
+   "testo": "Il programma prova, riceve premi o penalità e tiene ciò che porta più punti.",
+   "esempio": "Imparare a giocare a nascondino in un videogioco.",
+   "attenzione": "Cerca i punti, non lo scopo: può trovare scorciatoie assurde.",
+   "nonDaSole": [
+    "rinforzo"
+   ]
+  },
+  {
+   "termine": "Apprendimento supervisionato",
+   "anche": [
+    "supervisionato"
+   ],
+   "testo": "Il programma impara da esempi che hanno già la risposta giusta.",
+   "esempio": "Foto con scritto «cane» o «gatto».",
+   "attenzione": "Preparare gli esempi richiede molto lavoro umano."
+  },
+  {
+   "termine": "Batch",
+   "anche": [
+    "lotto"
+   ],
+   "testo": "Il gruppetto di esempi dopo il quale la rete corregge i suoi pesi.",
+   "esempio": "48 foto a gruppi di 16: tre correzioni per ogni periodo.",
+   "nonDaSole": [
+    "lotto"
+   ]
+  },
+  {
+   "termine": "Bias del neurone",
+   "anche": [
+    "bias"
+   ],
+   "testo": "Il punto di partenza di un neurone: un numero che si aggiunge alla somma, prima di guardare i dati.",
+   "esempio": "«Credo che sia un cane», ancora prima di vedere la foto.",
+   "attenzione": "Non è il pregiudizio nei dati: stesso nome, cose diverse.",
+   "lezioni": [
+    2
+   ]
+  },
+  {
+   "termine": "Bias nei dati",
+   "anche": [
+    "pregiudizio"
+   ],
+   "testo": "Un errore che si ripete sempre nella stessa direzione, spesso contro lo stesso gruppo di persone.",
+   "esempio": "Un programma che riconosce peggio i volti con la pelle scura.",
+   "attenzione": "Nella lezione 2 «bias» è anche il numero di partenza di un neurone. Stessa parola, due significati."
+  },
+  {
+   "termine": "Chatbot",
+   "testo": "Un programma con cui si conversa, scrivendo o parlando.",
+   "esempio": "ChatGPT, Claude, Gemini, Copilot. Il primo fu ELIZA, nel 1966.",
+   "attenzione": "Risponde come una persona, ma non lo è."
+  },
+  {
+   "termine": "Clonazione della voce",
+   "anche": [
+    "voce clonata",
+    "clonano una voce",
+    "voice cloning"
+   ],
+   "testo": "Copiare la voce di una persona con un programma, partendo da una registrazione breve.",
+   "esempio": "Dieci secondi di un messaggio vocale possono bastare.",
+   "attenzione": "Senza il consenso della persona è illecito e può essere un reato."
+  },
+  {
+   "termine": "Compiacenza",
+   "anche": [
+    "sycophancy",
+    "adulazione"
+   ],
+   "testo": "La tendenza di un chatbot a dare ragione a chi scrive.",
+   "esempio": "«Hai ragione, correggo», anche quando la prima risposta era giusta.",
+   "attenzione": "Se cambia idea perché insistiamo, non vuol dire che avevamo ragione."
+  },
+  {
+   "termine": "Content Credentials",
+   "anche": [
+    "C2PA"
+   ],
+   "testo": "L'etichetta digitale di un'immagine: chi l'ha fatta, con quale programma, quando, che cosa è stato cambiato. Segue uno standard che si chiama C2PA.",
+   "esempio": "Si legge sul sito contentcredentials.org/verify.",
+   "attenzione": "Sta nel file, non nei pixel: uno screenshot o una chat di solito la cancellano."
+  },
+  {
+   "termine": "Data limite",
+   "anche": [
+    "knowledge cutoff"
+   ],
+   "testo": "La data degli ultimi testi usati per l'addestramento. Di ciò che è successo dopo, da solo, il modello non sa nulla.",
+   "esempio": "Una regola del calcio cambiata il mese scorso.",
+   "attenzione": "Con la ricerca web può leggere anche le notizie di oggi: va chiesto, e poi controllato."
+  },
+  {
+   "termine": "Dataset",
+   "anche": [
+    "dati di addestramento"
+   ],
+   "testo": "La raccolta di esempi con cui si addestra un programma: foto, testi, suoni, numeri.",
+   "esempio": "Le foto di cani e gatti della lezione 2.",
+   "attenzione": "Se negli esempi manca qualcuno, il programma sbaglierà proprio con lui."
+  },
+  {
+   "termine": "Deep learning",
+   "sigla": "DL",
+   "anche": [
+    "apprendimento profondo"
+   ],
+   "testo": "Una parte del machine learning, basata su reti neurali profonde, cioè con molti strati. Imita, in modo semplificato, l'organizzazione dei neuroni nel cervello.",
+   "esempio": "Riconoscere un volto, trascrivere una voce, tradurre.",
+   "attenzione": "«Profondo» indica il numero degli strati, non la profondità del ragionamento."
+  },
+  {
+   "termine": "Deepfake",
+   "testo": "Immagine, voce o video artificiale che sembra vero e riguarda persone, luoghi o fatti reali.",
+   "esempio": "Il video di un cantante che dice una cosa mai detta.",
+   "attenzione": "Diffonderne uno che danneggia una persona è un reato."
+  },
+  {
+   "termine": "Etichetta",
+   "anche": [
+    "etichette",
+    "classe",
+    "classi"
+   ],
+   "testo": "La risposta giusta scritta accanto a un esempio. Le etichette le mette una persona.",
+   "esempio": "«Cane» accanto alla foto di un cane.",
+   "attenzione": "Se le etichette sono sbagliate, la rete impara gli errori.",
+   "lezioni": [
+    2
+   ],
+   "nonDaSole": [
+    "classe",
+    "classi"
+   ]
+  },
+  {
+   "termine": "Feature",
+   "anche": [
+    "caratteristica",
+    "caratteristiche"
+   ],
+   "testo": "Una caratteristica che la rete impara a riconoscere da sola: una linea, un occhio, un volto.",
+   "esempio": "I primi strati vedono linee. Gli ultimi vedono volti.",
+   "attenzione": "Può imparare anche quella sbagliata, come la neve dietro a un lupo.",
+   "nonDaSole": [
+    "caratteristica",
+    "caratteristiche"
+   ]
+  },
+  {
+   "termine": "Filigrana digitale",
+   "anche": [
+    "watermark",
+    "filigrana",
+    "SynthID"
+   ],
+   "testo": "Un segno messo in un'immagine, in un suono o in un video per dire da dove viene. Può essere visibile o nascosto nei pixel.",
+   "esempio": "SynthID, di Google: non si vede, ma un programma la trova.",
+   "attenzione": "Se non si trova, non vuol dire che l'immagine è vera."
+  },
+  {
+   "termine": "Fine-tuning",
+   "anche": [
+    "messa a punto"
+   ],
+   "testo": "La seconda fase dell'addestramento di un LLM: studia esempi di qualità, scritti da persone, e impara a seguire le istruzioni.",
+   "esempio": "Una domanda con la sua risposta ideale, migliaia di volte.",
+   "attenzione": "Chi scrive gli esempi decide che cosa è una buona risposta."
+  },
+  {
+   "termine": "Finestra di contesto",
+   "anche": [
+    "context window",
+    "limite di contesto"
+   ],
+   "testo": "Quanti token un LLM può tenere presenti nello stesso momento: domande, documenti e risposte.",
+   "esempio": "In una chat molto lunga le prime richieste vengono dimenticate.",
+   "attenzione": "Argomento nuovo, conversazione nuova."
+  },
+  {
+   "termine": "Funzione di attivazione",
+   "anche": [
+    "funzione",
+    "sigmoide"
+   ],
+   "testo": "La regola che trasforma la somma di un neurone nella sua risposta: sì o no, oppure un numero tra 0 e 1.",
+   "esempio": "Se la somma supera 0 la risposta è «cane».",
+   "attenzione": "Senza questa regola, molti strati varrebbero come uno solo.",
+   "nonDaSole": [
+    "funzione"
+   ]
+  },
+  {
+   "termine": "GPU",
+   "anche": [
+    "scheda grafica",
+    "schede grafiche"
+   ],
+   "testo": "Un processore nato per i videogiochi, che fa moltissimi conti nello stesso momento. Oggi serve ad addestrare le reti.",
+   "esempio": "GPT-3 è stato addestrato con migliaia di GPU.",
+   "attenzione": "Consumano molta energia."
+  },
+  {
+   "termine": "IA generativa",
+   "testo": "Sistemi capaci di produrre contenuti nuovi (testo, immagini, audio, video) a partire da una richiesta.",
+   "esempio": "Una poesia, un disegno o una canzone nati da una frase.",
+   "attenzione": "«Nuovo» non vuol dire originale: nasce da ciò che il programma ha già visto."
+  },
+  {
+   "termine": "LLM",
+   "anche": [
+    "large language model",
+    "modello linguistico"
+   ],
+   "testo": "Large Language Model: rete neurale di grandi dimensioni, addestrata su enormi quantità di testo per elaborare e generare il linguaggio.",
+   "esempio": "GPT, Claude, Gemini.",
+   "attenzione": "ChatGPT è il programma che usiamo. GPT è il modello che ci sta dentro."
+  },
+  {
+   "termine": "Machine learning",
+   "sigla": "ML",
+   "anche": [
+    "apprendimento automatico"
+   ],
+   "testo": "Apprendimento automatico: tecniche con cui un sistema apprende dai dati, anziché seguire regole scritte da un programmatore.",
+   "esempio": "Il filtro antispam che migliora quando segnaliamo un messaggio.",
+   "attenzione": "«Apprende» è un modo di dire. In realtà corregge dei numeri."
+  },
+  {
+   "termine": "Metadati",
+   "testo": "Informazioni nascoste dentro un file: data, apparecchio, programma, a volte il luogo.",
+   "esempio": "La foto di un telefono può dire dove è stata scattata.",
+   "attenzione": "Si possono togliere o cambiare. Prima di pubblicare una foto conviene controllarli."
+  },
+  {
+   "termine": "Modello",
+   "anche": [
+    "modello addestrato"
+   ],
+   "testo": "Il risultato dell'addestramento: i numeri che il programma usa per rispondere.",
+   "esempio": "Il file che si scarica da Teachable Machine alla fine della lezione 2.",
+   "attenzione": "Non è un archivio di foto o di testi, anche se a volte ne ricorda dei pezzi.",
+   "automatico": false
+  },
+  {
+   "termine": "Modello che ragiona",
+   "anche": [
+    "ragionamento a passi",
+    "reasoning"
+   ],
+   "testo": "Un LLM che prima di rispondere scrive una specie di brutta copia: divide il problema, prova, si corregge.",
+   "esempio": "o1 di OpenAI, nel 2024.",
+   "attenzione": "Sbaglia meno, ma consuma di più. E può sbagliare lo stesso."
+  },
+  {
+   "termine": "Modello di diffusione",
+   "anche": [
+    "modelli di diffusione",
+    "diffusione"
+   ],
+   "testo": "Una rete che ha imparato a togliere il rumore. Per creare un'immagine parte da pixel a caso e li ripulisce un poco alla volta, guidata dalle parole.",
+   "esempio": "La piccola rete che disegna, nella lezione 4.",
+   "attenzione": "Non cerca una foto in un archivio. Però può imitare da vicino ciò che ha visto tante volte.",
+   "nonDaSole": [
+    "diffusione"
+   ]
+  },
+  {
+   "termine": "Multimodale",
+   "testo": "Che lavora con più tipi di dati insieme: testo, immagini, voce, video.",
+   "esempio": "Si fotografa un grafico e si chiede di spiegarlo.",
+   "attenzione": "In una foto ci sono spesso volti, nomi e indirizzi. Guardarla bene prima di inviarla."
+  },
+  {
+   "termine": "Neurone artificiale",
+   "anche": [
+    "percettrone",
+    "perceptron",
+    "neurone"
+   ],
+   "testo": "Un piccolo calcolo: moltiplica ogni numero che riceve per un peso, somma tutto, aggiunge il bias e trasforma il risultato in una risposta.",
+   "esempio": "I tre amici della lezione 2: tre opinioni, tre pesi, una decisione.",
+   "attenzione": "Il Perceptron del 1958 è il primo che impara. Quello vero, nel cervello, è molto più complicato."
+  },
+  {
+   "termine": "Overfitting",
+   "anche": [
+    "sovradattamento"
+   ],
+   "testo": "La rete ha imparato a memoria gli esempi: con quelli già visti è perfetta, con quelli nuovi sbaglia.",
+   "esempio": "Lo studente che impara le risposte e non il metodo.",
+   "attenzione": "Si scopre solo provando la rete con dati mai visti."
+  },
+  {
+   "termine": "Perdita",
+   "anche": [
+    "loss"
+   ],
+   "testo": "Quanto sono gravi gli errori: più la rete è lontana dalla risposta giusta, più la perdita è alta.",
+   "esempio": "Zero vuol dire nessun errore.",
+   "attenzione": "Due reti con la stessa accuratezza possono avere perdite diverse.",
+   "lezioni": [
+    2
+   ]
+  },
+  {
+   "termine": "Periodo",
+   "anche": [
+    "epoca",
+    "periodi",
+    "epoche",
+    "epoch"
+   ],
+   "testo": "Un passaggio completo della rete su tutti gli esempi.",
+   "esempio": "50 periodi: la rete rivede tutte le foto 50 volte.",
+   "attenzione": "Più periodi non bastano, se le foto sono poche o tutte uguali.",
+   "lezioni": [
+    2
+   ]
+  },
+  {
+   "termine": "Peso",
+   "anche": [
+    "pesi"
+   ],
+   "testo": "Il numero che dice quanto conta un'informazione. Addestrare una rete vuol dire correggere i suoi pesi.",
+   "esempio": "La credibilità di un amico: se mi inganna, la prossima volta conta meno.",
+   "attenzione": "Un peso negativo spinge verso la risposta opposta."
+  },
+  {
+   "termine": "Pre-training",
+   "anche": [
+    "pre-addestramento"
+   ],
+   "testo": "La prima fase dell'addestramento di un LLM: legge enormi quantità di testo e impara a prevedere il token dopo.",
+   "esempio": "La soluzione è già nel testo: basta coprire una parola e provare a indovinarla.",
+   "attenzione": "Legge di tutto, anche errori e pregiudizi."
+  },
+  {
+   "termine": "Prompt",
+   "testo": "L'istruzione che l'utente scrive all'IA. La qualità della risposta dipende molto da come è formulata.",
+   "esempio": "«Scrivi dieci domande sul ciclo dell'acqua, per una classe quarta».",
+   "attenzione": "Mai nomi, voti o notizie private degli alunni."
+  },
+  {
+   "termine": "Prompt engineering",
+   "anche": [
+    "progettare i prompt"
+   ],
+   "testo": "Il lavoro di scrivere richieste chiare a un'IA: si prova, si guarda la risposta, si corregge.",
+   "esempio": "Aggiungere per chi è il testo, quanto deve essere lungo, in che forma serve.",
+   "attenzione": "Una richiesta scritta bene non garantisce una risposta vera."
+  },
+  {
+   "termine": "Rete neurale",
+   "sigla": "NN",
+   "anche": [
+    "reti neurali",
+    "reti neurali artificiali",
+    "neural network"
+   ],
+   "testo": "Modelli matematici composti da neuroni artificiali interconnessi. Sono la base di tutto il deep learning.",
+   "esempio": "La rete che riconosce i numeri nella lezione 2.",
+   "attenzione": "Del cervello hanno solo il nome e l'idea di partenza."
+  },
+  {
+   "termine": "RLHF",
+   "anche": [
+    "rifinitura con giudizi umani"
+   ],
+   "testo": "Un modo di rifinire i chatbot: le persone giudicano le risposte e il programma impara a preferire quelle gradite.",
+   "esempio": "Per questo ChatGPT, Claude e Gemini rispondono in modo gentile.",
+   "attenzione": "Una risposta gradita non è sempre una risposta vera."
+  },
+  {
+   "termine": "Rumore",
+   "testo": "Numeri a caso aggiunti a un'immagine o a un suono, che lo rovinano.",
+   "esempio": "La «neve» delle vecchie televisioni senza segnale.",
+   "lezioni": [
+    4
+   ]
+  },
+  {
+   "termine": "Sistema di IA",
+   "testo": "Per la legge europea, un sistema che riceve dei dati e ne deduce previsioni, contenuti, raccomandazioni o decisioni.",
+   "esempio": "Un chatbot. Un programma che riconosce le piante.",
+   "attenzione": "Se segue solo regole scritte da persone, per la legge non è IA."
+  },
+  {
+   "termine": "Strato",
+   "anche": [
+    "strati",
+    "strato nascosto"
+   ],
+   "testo": "Un gruppo di neuroni che lavorano nello stesso momento. I risultati di uno strato entrano in quello dopo.",
+   "esempio": "Ingresso, strati nascosti, uscita.",
+   "attenzione": "«Nascosto» vuol dire solo che sta in mezzo, non che è segreto."
+  },
+  {
+   "termine": "Tasso di apprendimento",
+   "anche": [
+    "learning rate"
+   ],
+   "testo": "Quanto è grande ogni correzione dei pesi.",
+   "esempio": "0,001: passi piccoli, ma sicuri.",
+   "attenzione": "Se è troppo alto la rete salta da un errore all'altro."
+  },
+  {
+   "termine": "Token",
+   "anche": [
+    "gettone"
+   ],
+   "testo": "Il pezzetto di testo con cui lavora un LLM: una parola, una parte di parola, un segno.",
+   "esempio": "Nel vocabolario di GPT-5 «Intelligenza» è fatta di tre pezzi: «Int», «elligen» e «za».",
+   "attenzione": "Lavorando a pezzetti, può sbagliare a contare le lettere di una parola.",
+   "nonDaSole": [
+    "gettone"
+   ]
+  },
+  {
+   "termine": "Transformer",
+   "testo": "Il tipo di rete neurale usato dagli LLM: guarda le parole di una frase tutte insieme, e non una dopo l'altra.",
+   "esempio": "È la «T» di GPT.",
+   "attenzione": "È nato nel 2017 per tradurre: scrivere testi è venuto dopo."
+  }
+ ]
+}
