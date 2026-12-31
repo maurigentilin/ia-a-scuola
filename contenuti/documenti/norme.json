@@ -1,6 +1,6 @@
 {
  "guida": "Che cosa controllare prima di usare l'intelligenza artificiale con gli alunni.",
- "avviso": "**Non è un parere legale.** È un promemoria per il docente, controllato il 29 dicembre 2026. Le norme cambiano spesso: la decisione spetta alla scuola, sentito il responsabile della protezione dei dati.",
+ "avviso": "**Non è un parere legale.** È un promemoria per il docente, controllato il 30 dicembre 2026. Le norme cambiano spesso: la decisione spetta alla scuola, sentito il responsabile della protezione dei dati.",
  "sezioni": [
   {
    "titolo": "Sei punti fermi",
@@ -35,7 +35,7 @@
       },
       {
        "testo": "Linee guida del Ministero, DM 166/2025",
-       "indirizzo": "https://cdn10.webmaster360.it/2025/09/extra_documents/c7WbzNzVR3irMLPDblQp5foYxbfj8RaQpfxqEvBr.pdf"
+       "indirizzo": "https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448"
       }
      ]
     },
@@ -92,12 +92,12 @@
      [
       "Via libera: attività senza computer",
       "Niente di particolare.",
-      "**Lezione 1.** IA o non IA?; Il robot ubbidiente; Persona o macchina?; Otto modi di essere intelligenti; La tombola dell'IA; Regole o esempi?; Quattro livelli di rischio.\n**Lezione 2.** Sì o no?; Il neurone umano; Disegni con 0 e 1; La rete umana; Il neurone di carta.\n**Lezione 3.** Parole a pezzetti; La parola che manca; Detta il disegno; Vero o verosimile?; Un modello di carta; Caccia all'allucinazione.\n**Lezione 4.** Dal rumore al disegno; Cinque parole per un'immagine; L'etichetta delle immagini; Una foto, tre storie; Che cosa faccio se…; La filigrana segreta."
+      "**Lezione 1.** IA o non IA?; Il robot ubbidiente; Persona o macchina?; Otto modi di essere intelligenti; La tombola dell'IA; Regole o esempi?; Quattro livelli di rischio.\n**Lezione 2.** Sì o no?; Il neurone umano; Disegni con 0 e 1; La rete umana; Il neurone di carta.\n**Lezione 3.** Parole a pezzetti; La parola che manca; Detta il disegno; Vero o verosimile?; Un modello di carta; Caccia all'allucinazione.\n**Lezione 4.** Dal rumore al disegno; Cinque parole per un'immagine; L'etichetta delle immagini; Una foto, tre storie; Che cosa faccio se…; La filigrana segreta.\n**Lezione 5.** L'ape e i cinque errori; Frazioni equivalenti, tre versioni; Il patto della classe; Racconta come l'hai fatto.\n**Lezione 6.** Il sacchetto delle biglie; Il semaforo dei dati; Il panino più buono del mondo; La matrice etica; Processo al rilevatore.\n**Lezione 7.** Chi consuma di più?; Il mestiere a pezzi; Notizie dal 2035; Il vertice; Lettera al sé del 2030."
      ],
      [
       "Via libera: il docente alla lavagna, con il proprio accesso",
       "Nessun dato degli alunni. È una scelta didattica, da condividere con i colleghi della classe.\nÈ l'opinione di alcuni esperti, non una norma scritta: [uno](https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-quando-serve-il-consenso-dei-genitori-attenzione-agli-studenti-con-meno-di-14-anni-il-punto-di-de-martino/), [due](https://www.maestroalberto.it/2026/12/08/ai-privacy-alunni-scuola-primaria/).",
-      "Tutte le simulazioni del sito.\n**Lezione 1.** Parla con ELIZA; Presto, disegna!; Stress test.\n**Lezione 2.** Teachable Machine mostrato dal docente.\n**Lezione 3.** Il cantiere del prompt; Confronta gli LLM.\n**Lezione 4.** Detective delle immagini; Chi manca nelle immagini?"
+      "Tutte le simulazioni del sito.\n**Lezione 1.** Parla con ELIZA; Presto, disegna!; Stress test.\n**Lezione 2.** Teachable Machine mostrato dal docente.\n**Lezione 3.** Il cantiere del prompt; Confronta gli LLM.\n**Lezione 4.** Detective delle immagini; Chi manca nelle immagini?\n**Lezione 5.** La parola che apre il libro."
      ],
      [
       "Con prudenza: gli alunni, su un programma senza account e senza dati",
@@ -134,10 +134,15 @@
    "titolo": "I documenti",
    "elenco": [
     "[Legge 23 settembre 2025, n. 132](https://www.normattiva.it/eli/id/2025/09/25/25G00143): disposizioni sull'intelligenza artificiale.",
+    "[Decreto legislativo 179/2026](https://anp.it/ia-nelle-scuole-le-indicazioni-del-d-lgs-179-2026/), in vigore dal 23 ottobre 2026: l'articolo 38 riguarda la formazione dei docenti sull'intelligenza artificiale. Spiegato dall'ANP.",
     "[DM 215 del 6 novembre 2026](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf): uso dell'intelligenza artificiale a scuola. Testo pubblicato da Orizzonte Scuola.",
     "[Parere del Garante sul decreto](https://www.orizzontescuola.it/intelligenza-artificiale-nelle-scuole-via-libera-del-garante-privacy-al-decreto-mim-accessi-pseudonimizzati-per-gli-studenti-e-nuove-regole-per-i-docenti/): notizia e sintesi.",
-    "[Linee guida del Ministero](https://cdn10.webmaster360.it/2025/09/extra_documents/c7WbzNzVR3irMLPDblQp5foYxbfj8RaQpfxqEvBr.pdf): allegate al DM 166 del 9 agosto 2025.",
-    "[Regolamento europeo sull'intelligenza artificiale](https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-5): consultabile articolo per articolo."
+    "[Linee guida del Ministero](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448): allegate al DM 166 del 9 agosto 2025.",
+    "[Regolamento europeo sull'intelligenza artificiale](https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-5): consultabile articolo per articolo.",
+    "[Regolamento europeo sulla protezione dei dati (GDPR)](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679): il testo in italiano.",
+    "[«La scuola a prova di privacy»](https://www.diritto.it/scuola-a-prova-di-privacy-nuovo-vademecum-garante/): il vademecum del Garante, spiegato da Diritto.it.",
+    "[Alfabetizzazione all'IA: il quadro della Commissione europea e dell'OCSE](https://ailiteracyframework.org/pdfs/framework_pdf/AILF_it.pdf), giugno 2026: 19 competenze per primaria e secondaria. È una guida, non un obbligo.",
+    "[DM 328 del 22 dicembre 2022](https://www.orizzontescuola.it/riforma-orientamento-moduli-formativi-di-30-ore-articolazione-e-differenze-secondaria-primo-e-secondo-grado/): le linee guida per l'orientamento, almeno 30 ore all'anno anche nella secondaria di primo grado."
    ]
   }
  ]

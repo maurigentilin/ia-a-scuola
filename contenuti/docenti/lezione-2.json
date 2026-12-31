@@ -740,31 +740,67 @@
         {
          "anno": "1943",
          "titolo": "McCulloch e Pitts",
+         "immagine": {
+          "file": "l1-neuroni.jpg",
+          "descrizione": "Cellule nervose vere, colorate e viste al microscopio",
+          "libera": true,
+          "crediti": "NICHD, CC BY 2.0"
+         },
          "testo": "Primo modello matematico di neurone"
         },
         {
          "anno": "1958",
          "titolo": "Perceptron",
+         "immagine": {
+          "file": "l2-valvole.jpg",
+          "descrizione": "Tre valvole di vetro",
+          "libera": true,
+          "crediti": "p.Gordon, CC BY 2.0"
+         },
          "testo": "Rosenblatt: il primo neurone addestrabile"
         },
         {
          "anno": "1969",
          "titolo": "AI Winter",
+         "immagine": {
+          "file": "l2-nevicata.jpg",
+          "descrizione": "Automobili ferme in una strada coperta di neve",
+          "libera": true,
+          "crediti": "Gary Bembridge, CC BY 2.0"
+         },
          "testo": "Minsky e Papert mostrano i limiti del Perceptron"
         },
         {
          "anno": "1986",
          "titolo": "Backpropagation",
+         "immagine": {
+          "file": "l2-lavagna-formule.jpg",
+          "descrizione": "Una lavagna piena di formule",
+          "libera": true,
+          "crediti": "Clayton Shonkwiler, CC BY 2.0"
+         },
          "testo": "Rumelhart, Hinton, Williams: si addestrano reti con più strati"
         },
         {
          "anno": "2012",
          "titolo": "AlexNet",
+         "immagine": {
+          "file": "l2-chip.jpg",
+          "descrizione": "Una scheda elettronica con molti chip",
+          "libera": true,
+          "crediti": "bfishadow, CC BY 2.0"
+         },
          "testo": "Il deep learning vince la gara ImageNet: GPU e grandi dataset"
         },
         {
          "anno": "2017",
          "titolo": "Transformer e LLM",
+         "immagine": {
+          "file": "l2-libri-parete.jpg",
+          "descrizione": "Un muro fatto di migliaia di libri",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
          "testo": "Google, OpenAI, Anthropic, Meta: l'era degli LLM"
         }
        ]
@@ -819,20 +855,39 @@
        "voci": [
         {
          "titolo": "Supervisionato",
+         "immagine": {
+          "file": "l5-maestra.jpg",
+          "descrizione": "Un'insegnante nella sua classe",
+          "libera": true,
+          "crediti": "City of Vancouver Archives, CC BY 2.0"
+         },
          "testo": "**Impara da esempi etichettati**\nUn «professore» fornisce gli esempi con la risposta corretta.",
          "nota": "Es.: cane o leopardo, riconoscimento dei volti, diagnosi da immagini mediche."
         },
         {
          "titolo": "Non supervisionato",
+         "immagine": {
+          "file": "l2-biglie-diverse.jpg",
+          "descrizione": "Sei biglie di vetro, una diversa dall'altra",
+          "libera": true,
+          "crediti": "Kate Ter Haar, CC BY 2.0"
+         },
          "testo": "**Trova regolarità nei dati grezzi**\nNessuna etichetta. Il modello scopre da solo gruppi, strutture o anomalie.",
          "nota": "Es.: gruppi di clienti simili, rilevamento di frodi, compressione dei dati."
         },
         {
          "titolo": "Per rinforzo",
+         "immagine": {
+          "file": "l2-cane.jpg",
+          "descrizione": "Un cane seduto guarda la persona che lo addestra",
+          "libera": true,
+          "crediti": "airwaves1, CC BY 2.0"
+         },
          "testo": "**Impara per tentativi e ricompense**\nL'IA agisce, riceve premi o penalità e cerca la strategia che porta più punti.",
          "nota": "Es.: AlphaGo, robot che camminano, rifinitura di ChatGPT, Claude e Gemini ([[RLHF]])."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "testo",
@@ -1063,33 +1118,70 @@
        "voci": [
         {
          "titolo": "Studente «memorizzatore»",
+         "immagine": {
+          "file": "l2-pappagalli.jpg",
+          "descrizione": "Due pappagalli rossi",
+          "libera": true,
+          "crediti": "Lauren Mitchell, CC BY 2.0"
+         },
          "testo": "Impara a memoria gli esercizi: prende 10 sui compiti già visti, ma fallisce sui problemi nuovi. È l'**[[overfitting]]**."
         },
         {
          "titolo": "Studente «che capisce»",
+         "immagine": {
+          "file": "l2-cubo.jpg",
+          "descrizione": "Un cubo di Rubik con i colori mescolati",
+          "libera": true,
+          "crediti": "Gundars, CC BY 2.0"
+         },
          "testo": "Applica il metodo a problemi mai visti. Una rete ben addestrata fa lo stesso: **generalizza**."
         }
-       ]
-      },
+       ],
+       "grandi": true
+      }
+     ]
+    },
+    {
+     "id": "tre-parti",
+     "titolo": "La soluzione: dividere i dati in tre parti",
+     "slide": "revisionata",
+     "blocchi": [
       {
        "tipo": "divisione",
-       "titolo": "La soluzione: dividere i dati in tre parti",
        "unita": "%",
        "voci": [
         {
          "nome": "Training",
          "valore": 70,
-         "testo": "Per addestrare la rete: qui si aggiornano i pesi."
+         "immagine": {
+          "file": "l2-libro-esercizi.jpg",
+          "descrizione": "Un libro di esercizi aperto, con una penna rossa sopra",
+          "libera": true,
+          "crediti": "UBC Learning Commons, CC BY 2.0"
+         },
+         "testo": "Per addestrare la rete: qui si aggiornano i pesi.\n*Come gli esercizi sul libro.*"
         },
         {
          "nome": "Validation",
          "valore": 15,
-         "testo": "Per regolare le impostazioni, per esempio il learning rate."
+         "immagine": {
+          "file": "l2-mixer.jpg",
+          "descrizione": "I cursori di un mixer per il suono",
+          "libera": true,
+          "crediti": "Albert_AA, CC BY 2.0"
+         },
+         "testo": "Per regolare le impostazioni, per esempio il learning rate.\n*Come una simulazione della verifica.*"
         },
         {
          "nome": "Test",
          "valore": 15,
-         "testo": "Per valutare la rete su dati mai visti prima."
+         "immagine": {
+          "file": "l2-esame.jpg",
+          "descrizione": "Centinaia di studenti scrivono a un esame, nel 1961",
+          "libera": true,
+          "crediti": "Playford Library Service, CC BY 2.0"
+         },
+         "testo": "Per valutare la rete su dati mai visti prima.\n*Come la verifica vera, con problemi nuovi.*"
         }
        ],
        "nota": "Le percentuali sono indicative: cambiano con la quantità di dati disponibili."
@@ -1157,28 +1249,44 @@
        "testo": "Le idee viste oggi sono le stesse che fanno funzionare gli [[LLM]]. Cambia la scala, enormemente. Anche la loro risposta è una probabilità: **quale parola viene dopo?**"
       },
       {
-       "tipo": "tabella",
-       "grande": true,
-       "intestazioni": {
-        "voce": "",
-        "a": "Perceptron (1958)",
-        "b": "GPT-3 (2020)"
-       },
-       "righe": [
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
         {
-         "voce": "Parametri (pesi)",
-         "a": "al massimo 4.096",
-         "b": "175 miliardi"
-        },
+         "tipo": "tabella",
+         "intestazioni": {
+          "voce": "",
+          "a": "Perceptron (1958)",
+          "b": "GPT-3 (2020)"
+         },
+         "righe": [
+          {
+           "voce": "Parametri (pesi)",
+           "a": "al massimo 4.096",
+           "b": "175 miliardi"
+          },
+          {
+           "voce": "Dati di addestramento",
+           "a": "50 prove con schede perforate",
+           "b": "300 miliardi di token"
+          },
+          {
+           "voce": "Hardware",
+           "a": "un IBM 704: 5 tonnellate",
+           "b": "migliaia di GPU"
+          }
+         ]
+        }
+       ],
+       "destra": [
         {
-         "voce": "Dati di addestramento",
-         "a": "50 prove con schede perforate",
-         "b": "300 miliardi di token"
-        },
-        {
-         "voce": "Hardware",
-         "a": "un IBM 704: 5 tonnellate",
-         "b": "migliaia di GPU"
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l2-server.jpg",
+          "descrizione": "Armadi pieni di computer in un data center",
+          "libera": true,
+          "crediti": "Ministerio TIC Colombia, CC BY 2.0"
+         }
         }
        ]
       },
@@ -1953,6 +2061,12 @@
        "voci": [
         {
          "cifra": "Lupi e neve",
+         "immagine": {
+          "file": "l2-lupo.jpg",
+          "descrizione": "Un lupo nero sulla neve",
+          "libera": true,
+          "crediti": "U.S. Fish and Wildlife Service Headquarters, CC BY 2.0"
+         },
          "testo": "In un esperimento, una rete riconosceva i lupi dalla neve sullo sfondo.",
          "fonti": [
           {
@@ -1963,6 +2077,12 @@
         },
         {
          "cifra": "0,8% e 34,7%",
+         "immagine": {
+          "file": "l2-specchio.jpg",
+          "descrizione": "Uno specchio appeso a una parete di legno",
+          "libera": true,
+          "crediti": "Paris on Ponce & Le Maison Rouge, CC BY 2.0"
+         },
          "testo": "Errori massimi nel riconoscere il genere dal volto: uomini di pelle chiara, donne di pelle scura.",
          "fonti": [
           {
@@ -1973,6 +2093,12 @@
         },
         {
          "cifra": "20 milioni di euro",
+         "immagine": {
+          "file": "l6-telecamera.jpg",
+          "descrizione": "Una telecamera di sorveglianza",
+          "libera": true,
+          "crediti": "Ervins Strauhmanis, CC BY 2.0"
+         },
          "testo": "La multa del Garante a Clearview AI, che raccoglieva volti dal web senza permesso.",
          "fonti": [
           {
@@ -1983,6 +2109,12 @@
         },
         {
          "cifra": "Meno di 2 $ l'ora",
+         "immagine": {
+          "file": "l6-tastiera.jpg",
+          "descrizione": "La tastiera di un computer",
+          "libera": true,
+          "crediti": "Peter Harrison, CC BY 2.0"
+         },
          "testo": "La paga di chi, in Kenya, leggeva testi violenti per rendere più sicuro ChatGPT. L'azienda contesta le cifre.",
          "fonti": [
           {
@@ -1991,7 +2123,8 @@
           }
          ]
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",

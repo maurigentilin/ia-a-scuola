@@ -34,6 +34,7 @@
    "spiega": "Si usa un sito di altri. Leggere le sue regole prima di farlo aprire agli alunni."
   }
  },
+ "crediti": "Foto: {autori}",
  "pannello": {
   "apri": "Pagina {n} di {tot}. Apri l'elenco delle pagine",
   "titolo": "{tot} pagine",
@@ -502,5 +503,127 @@
   "torna": "Torna agli strumenti",
   "attesa": "Un momento…",
   "errore": "Gli strumenti non si sono aperti. Ricaricare la pagina; se non basta, controllare che nella cartella motore ci siano gestione.js ed editor.js."
+ },
+ "trovaNelTesto": {
+  "leggi": "Si legge tutto",
+  "numero": "Trovato {n}",
+  "conta": "Trovati {n} di {tot}",
+  "consegna": "Toccare i pezzi che non vanno. «Avanti» ne mostra uno alla volta.",
+  "vista": "Quale testo",
+  "prima": "Prima",
+  "dopo": "Testo corretto",
+  "vaBene": "Questo pezzo va bene."
+ },
+ "domandeLibro": {
+  "domanda": "Scrivere una domanda sul libro",
+  "cerca": "Cerca",
+  "altre": "Altre domande",
+  "pezzi": "Il libro diviso in {n} pezzi: ogni quadratino è un pezzo",
+  "primi": "I primi tre pezzi",
+  "cercate": "Parole cercate: {parole}",
+  "capitolo": "cap. {n}",
+  "niente": "Nel libro non c'è niente su questo.",
+  "nienteDopo": "Un assistente fatto bene qui si ferma e lo dice. Non inventa.",
+  "carico": "Apro il libro…",
+  "manca": "Il libro non si apre: controllare il nome del file.",
+  "libro": "Cerca solo in «{titolo}» ({autore}, {anno})."
+ },
+ "leggibilita": {
+  "versioni": "Versioni del testo",
+  "mio": "Il mio testo",
+  "scrivi": "Scrivere o incollare qui un testo",
+  "su": "su 100",
+  "zone": [
+   "Difficile anche con il diploma",
+   "Difficile con la licenza media",
+   "Difficile con la licenza elementare",
+   "Facile già con la licenza elementare"
+  ],
+  "conto": "{frasi}. In media {perFrase} parole per frase e {perParola} lettere per parola.",
+  "unaFrase": "1 frase",
+  "frasi": "{n} frasi"
+ },
+ "formaTesto": {
+  "carattere": "Carattere",
+  "grazie": "Con le grazie",
+  "senza": "Senza grazie",
+  "misura": "Misura delle lettere",
+  "punti": "{n}",
+  "lettere": "Spazio fra le lettere",
+  "nessuno": "nessuno",
+  "righe": "Spazio fra le righe"
+ },
+ "rilevatore": {
+  "presi": "scritti dall'IA e scoperti",
+  "sfuggiti": "scritti dall'IA e non scoperti",
+  "accusati": "scritti dall'alunno, ma accusati",
+  "altri": "scritti dall'alunno, nessuna accusa",
+  "esito": "Accusati: {accuse}. **{innocenti} di loro non hanno copiato.**",
+  "nessuno": "Nessuno è accusato.",
+  "ia": "Temi scritti dall'IA",
+  "scopre": "Ne riconosce",
+  "accusa": "Falsi allarmi",
+  "su100": "{n} su 100"
+ },
+ "contoTempo": {
+  "aMano": "A mano",
+  "conIa": "Con l'IA",
+  "richiesta": "La richiesta",
+  "tentativi": "Leggere e riprovare",
+  "controllo": "Il controllo",
+  "volte": "Tentativi",
+  "ogni": "Ogni tentativo",
+  "min": "{n} min",
+  "risparmi": "**Risparmi {n} minuti.**",
+  "perdi": "**Perdi {n} minuti.**",
+  "pari": "**Alla pari.**",
+  "fino": "Conviene fino al tentativo numero {n}.",
+  "mai": "Con questi numeri non conviene mai."
+ },
+ "barattolo": {
+  "dentro": "{blu} blu, {rosa} rosa",
+  "sulBarattolo": "Sulle sue biglie: **{n} giuste su 100**",
+  "blu": "Blu nuove riconosciute",
+  "rosa": "Rosa nuove riconosciute",
+  "su100": "{n} su 100",
+  "diceBlu": "dice «blu»",
+  "diceRosa": "dice «rosa»",
+  "quante": "Biglie blu nel barattolo",
+  "altre": "Altre biglie",
+  "unita": "su 100"
+ },
+ "soglia": {
+  "sguardo": "Che cosa si conta",
+  "nomi": {
+   "innocenti": "Segnalati a torto",
+   "sfuggiti": "Sfuggiti",
+   "segnalati": "Affidabilità"
+  },
+  "spiega": {
+   "innocenti": "Persone che poi **non hanno commesso altri reati**. Su 100, quante erano state segnalate?",
+   "sfuggiti": "Persone che poi **hanno commesso un altro reato**. Su 100, quante non erano state segnalate?",
+   "segnalati": "Persone **segnalate**. Su 100, quante hanno poi commesso un altro reato?"
+  },
+  "su100": "su 100",
+  "soglia": "Si è segnalati a rischio",
+  "sogliaDi": "{nome}: a rischio",
+  "daIn": "da {n} in su"
+ },
+ "dialogo": {
+  "domanda": "Che cosa rispondete?",
+  "numero": "{n} di {tot}",
+  "tutte": "Le situazioni"
+ },
+ "energia": {
+  "tutto": "In tutto",
+  "costo": "circa {n} € in bolletta",
+  "come": "È come…",
+  "persone": "Persone",
+  "centesimo": "meno di un centesimo in bolletta",
+  "quasi": "quasi 0"
+ },
+ "scenari": {
+  "su10": "{n}/10",
+  "scuola": "E la scuola?"
  }
 }

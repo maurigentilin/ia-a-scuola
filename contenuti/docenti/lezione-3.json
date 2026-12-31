@@ -34,7 +34,13 @@
      "slide": "1",
      "blocchi": [
       {
-       "tipo": "copertina"
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l3-macchina-scrivere.jpg",
+        "descrizione": "Una vecchia macchina per scrivere con un foglio bianco",
+        "libera": true,
+        "crediti": "Nico Kaiser, CC BY 2.0"
+       }
       }
      ]
     },
@@ -43,18 +49,35 @@
      "titolo": "Tre domande per cominciare",
      "blocchi": [
       {
-       "tipo": "passi",
-       "grande": true,
-       "copri": true,
-       "voci": [
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
         {
-         "testo": "Chi ha già usato ChatGPT, o un programma simile?"
-        },
+         "tipo": "passi",
+         "grande": true,
+         "copri": true,
+         "voci": [
+          {
+           "testo": "Chi ha già usato ChatGPT, o un programma simile?"
+          },
+          {
+           "testo": "Per fare che cosa?"
+          },
+          {
+           "testo": "Vi ha mai dato una risposta sbagliata? Come ve ne siete accorti?"
+          }
+         ]
+        }
+       ],
+       "destra": [
         {
-         "testo": "Per fare che cosa?"
-        },
-        {
-         "testo": "Vi ha mai dato una risposta sbagliata? Come ve ne siete accorti?"
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l3-mani-legno.jpg",
+          "descrizione": "Cinque mani di legno, ognuna con un gesto diverso",
+          "libera": true,
+          "crediti": "Nan Palmero, CC BY 2.0"
+         }
         }
        ]
       },
@@ -590,22 +613,41 @@
         {
          "etichetta": "Fase 1",
          "titolo": "Pre-training",
+         "immagine": {
+          "file": "l2-libri-parete.jpg",
+          "descrizione": "Un muro fatto di migliaia di libri",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
          "testo": "**Autosupervisionato.** Legge enormi quantità di testo (libri, web, codice) e impara a prevedere il token dopo. La soluzione è già scritta nel testo.",
          "nota": "Mesi. Migliaia di processori (GPU). Milioni di dollari."
         },
         {
          "etichetta": "Fase 2",
          "titolo": "Fine-tuning",
+         "immagine": {
+          "file": "l3-violino.jpg",
+          "descrizione": "Un violino con il suo archetto",
+          "libera": true,
+          "crediti": "born1945, CC BY 2.0"
+         },
          "testo": "**Supervisionato.** Studia esempi di alta qualità, scritti da persone esperte: domanda e risposta ideale. Impara a seguire le istruzioni.",
          "nota": "Giorni. Migliaia di esempi scelti con cura."
         },
         {
          "etichetta": "Fase 3",
          "titolo": "RLHF",
+         "immagine": {
+          "file": "l3-urne.jpg",
+          "descrizione": "Decine di urne elettorali di plastica",
+          "libera": true,
+          "crediti": "Eric James Sarmiento, CC BY 2.0"
+         },
          "testo": "**Per rinforzo, con giudizi umani.** Le persone confrontano due risposte e indicano la migliore. Il modello impara a essere utile, onesto e innocuo.",
          "nota": "Settimane. È la fase che rende diversi ChatGPT, Claude e Gemini."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "testo",
@@ -655,39 +697,88 @@
      "blocchi": [
       {
        "tipo": "schede",
-       "colonne": 3,
        "voci": [
         {
          "titolo": "Data limite",
+         "immagine": {
+          "file": "l3-calendario.jpg",
+          "descrizione": "Un calendario con un giorno segnato in rosso",
+          "libera": true,
+          "crediti": "myfreeweb, CC BY 2.0"
+         },
          "testo": "Conosce solo i fatti precedenti alla fine dell'addestramento. In inglese: *knowledge cutoff*.",
          "domanda": "Per le notizie: ricerca web."
         },
         {
          "titolo": "Finestra di contesto",
+         "immagine": {
+          "file": "l3-oblo.jpg",
+          "descrizione": "Le nuvole viste dall'oblò di un aereo",
+          "libera": true,
+          "crediti": "Erik (HASH) Hersman, CC BY 2.0"
+         },
          "testo": "Un numero massimo di token per conversazione. Oltre, le parti più vecchie escono dalla memoria.",
          "domanda": "Tema nuovo, conversazione nuova."
         },
         {
          "titolo": "Allucinazioni",
+         "immagine": {
+          "file": "l5-finestra-dipinta.jpg",
+          "descrizione": "Una finestra con un paesaggio: è tutto dipinto sul muro",
+          "libera": true,
+          "crediti": "Stephane Mignon, CC BY 2.0"
+         },
          "testo": "Risposte plausibili ma false: date, fonti, citazioni inventate. Di più sugli argomenti di nicchia.",
          "domanda": "Controllare, sempre."
-        },
+        }
+       ],
+       "grandi": true
+      }
+     ]
+    },
+    {
+     "id": "altri-limiti",
+     "titolo": "Come funziona un LLM (4/4): altri limiti strutturali",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
         {
          "titolo": "Pregiudizi",
+         "immagine": {
+          "file": "l3-altalena.jpg",
+          "descrizione": "Un cartello stradale: due bambini su un'altalena in bilico",
+          "libera": true,
+          "crediti": "rachaelvoorhees, CC BY 2.0"
+         },
          "testo": "Eredita gli stereotipi dei testi che ha letto: genere, etnia, cultura. In inglese: *bias*.",
          "domanda": "Chiedersi: chi manca in questa risposta?"
         },
         {
          "titolo": "Ragionamento fragile",
+         "immagine": {
+          "file": "l3-domino.jpg",
+          "descrizione": "Tessere del domino in fila, una appoggiata all'altra",
+          "libera": true,
+          "crediti": "Joel Bechtolt, CC BY 2.0"
+         },
          "testo": "Calcoli complessi, logica in più passaggi, problemi originali.",
          "domanda": "Chiedere i passaggi. Per i conti, far scrivere un programma."
         },
         {
          "titolo": "Nessuna esperienza reale",
+         "immagine": {
+          "file": "l3-pesci.jpg",
+          "descrizione": "Due pesci rossi in un acquario",
+          "libera": true,
+          "crediti": "sayot, CC BY 2.0"
+         },
          "testo": "Non ha vissuto, visto o sentito nulla: conosce il mondo attraverso i testi.",
          "domanda": "Il buon senso lo mettiamo noi."
         }
-       ]
+       ],
+       "grandi": true
       }
      ]
     },
@@ -1249,23 +1340,42 @@
        "voci": [
         {
          "titolo": "Chiarezza",
+         "segno": "matita",
+         "immagine": {
+          "file": "l3-occhiali.jpg",
+          "descrizione": "Un paio di occhiali sopra un foglio",
+          "libera": true,
+          "crediti": "Ryo FUKAsawa, CC BY 2.0"
+         },
          "testo": "Frasi precise e univoche.",
-         "esempio": "«Prepara 5 esercizi sulle frazioni equivalenti.»",
-         "segno": "matita"
+         "domanda": "«Prepara 5 esercizi sulle frazioni equivalenti.»"
         },
         {
          "titolo": "Contesto",
+         "segno": "studenti",
+         "immagine": {
+          "file": "l7-carta-bussola.jpg",
+          "descrizione": "Due persone studiano una carta geografica, con una bussola appoggiata sopra",
+          "libera": true,
+          "crediti": "virtualtitus, CC BY 2.0"
+         },
          "testo": "Le informazioni necessarie.",
-         "esempio": "«Sono per una classe quinta, che le studia da una settimana.»",
-         "segno": "studenti"
+         "domanda": "«Sono per una classe quinta, che le studia da una settimana.»"
         },
         {
          "titolo": "Obiettivo",
+         "segno": "istruzioni",
+         "immagine": {
+          "file": "l3-bersaglio.jpg",
+          "descrizione": "Freccette al centro di un bersaglio",
+          "libera": true,
+          "crediti": "Lindsey Turner, CC BY 2.0"
+         },
          "testo": "Il risultato atteso.",
-         "esempio": "«Mettili in una tabella: esercizio, soluzione, difficoltà da 1 a 3.»",
-         "segno": "istruzioni"
+         "domanda": "«Mettili in una tabella: esercizio, soluzione, difficoltà da 1 a 3.»"
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "testo",
@@ -1289,25 +1399,50 @@
        "voci": [
         {
          "titolo": "Contesto e struttura",
+         "immagine": {
+          "file": "l3-schedario.jpg",
+          "descrizione": "I cassetti con le etichette di un vecchio schedario",
+          "libera": true,
+          "crediti": "David Fulmer, CC BY 2.0"
+         },
          "testo": "Dividere istruzioni e contenuto in parti riconoscibili.",
          "nota": "«**Istruzioni:** riassumi in 5 righe. **Contesto:** classe prima media. **Testo:** …»"
         },
         {
          "titolo": "Tono e stile",
+         "immagine": {
+          "file": "l3-maschere.jpg",
+          "descrizione": "Maschere di carnevale, tutte diverse",
+          "libera": true,
+          "crediti": "Lee & Chantelle McArthur, CC BY 2.0"
+         },
          "testo": "Dire se serve un tono formale, tecnico, narrativo. E quanto deve essere semplice.",
          "nota": "«Spiega come se fossi un principiante.»"
         },
         {
          "titolo": "Un passaggio alla volta",
+         "immagine": {
+          "file": "l3-scalinata.jpg",
+          "descrizione": "Una scalinata di pietra nel bosco",
+          "libera": true,
+          "crediti": "ftzdomino, CC BY 2.0"
+         },
          "testo": "Dividere un compito complesso in una catena di richieste.",
          "nota": "«Estrai le informazioni.» Poi: «Fai un riassunto.» Poi: «Mettilo in una tabella.»"
         },
         {
          "titolo": "Esempi",
+         "immagine": {
+          "file": "l3-stampini.jpg",
+          "descrizione": "Un disegno di uccelli e i biscotti fatti con lo stesso stampino",
+          "libera": true,
+          "crediti": "fdecomite, CC BY 2.0"
+         },
          "testo": "Se serve un formato preciso, mostrarlo con uno o due esempi.",
          "nota": "«Scrivi altre 5 schede come questa: *Verbo: correre. Tempo: futuro. Frase: Domani correrò.*»"
         }
-       ]
+       ],
+       "fianco": true
       }
      ]
     },
@@ -1322,25 +1457,50 @@
        "voci": [
         {
          "titolo": "Limiti",
+         "immagine": {
+          "file": "l3-metro.jpg",
+          "descrizione": "Un metro da muratore",
+          "libera": true,
+          "crediti": "Michael Pedersen, CC BY 2.0"
+         },
          "testo": "Dare un massimo di parole o di frasi, quando lo spazio conta.",
          "nota": "«Massimo 40 parole.»"
         },
         {
          "titolo": "Prove",
+         "immagine": {
+          "file": "l3-vernici.jpg",
+          "descrizione": "Uno scaffale pieno di barattoli di vernice",
+          "libera": true,
+          "crediti": "Tim Sheerman-Chase, CC BY 2.0"
+         },
          "testo": "Non fermarsi alla prima versione: cambiare l'ordine, aggiungere o togliere dettagli, confrontare.",
          "nota": "«Dammi tre versioni diverse.»"
         },
         {
          "titolo": "Errori",
+         "immagine": {
+          "file": "l3-matita-gomma.jpg",
+          "descrizione": "Una matita con la gomma",
+          "libera": true,
+          "crediti": "isox4, CC BY 2.0"
+         },
          "testo": "Se la risposta è incompleta o sbagliata, chiedere una verifica in un secondo prompt.",
          "nota": "«Ricontrolla i calcoli uno per uno e correggi gli errori.»"
         },
         {
          "titolo": "Conversazione",
+         "immagine": {
+          "file": "l3-koala.jpg",
+          "descrizione": "Due koala, uno di fronte all'altro",
+          "libera": true,
+          "crediti": "goodsophism, CC BY 2.0"
+         },
          "testo": "Non serve ricominciare da zero: si continua, con una domanda o una correzione.",
          "nota": "«Riscrivilo in 50 parole al massimo.»"
         }
-       ]
+       ],
+       "fianco": true
       },
       {
        "tipo": "idea",
@@ -1855,45 +2015,94 @@
     },
     {
      "id": "non-conviene",
-     "titolo": "Quando NON conviene usare un LLM",
+     "titolo": "Quando NON conviene usare un LLM (1/2)",
      "slide": "revisionata",
      "blocchi": [
       {
        "tipo": "schede",
-       "colonne": 3,
        "voci": [
         {
          "titolo": "Dati personali",
-         "testo": "Mai password, dati medici, documenti riservati, nomi di alunni. Anche in modalità privata possono restare registrati.",
-         "segno": "lucchetto"
+         "segno": "lucchetto",
+         "immagine": {
+          "file": "l5-lucchetto.jpg",
+          "descrizione": "Un lucchetto chiuso",
+          "libera": true,
+          "crediti": "allispossible.org.uk, CC BY 2.0"
+         },
+         "testo": "Mai password, dati medici, documenti riservati, nomi di alunni. Anche in modalità privata possono restare registrati."
         },
         {
          "titolo": "Compiti al posto tuo",
-         "testo": "Far scrivere il tema alla macchina vuol dire non imparare. Usala come *tutor*, non come sostituto.",
-         "segno": "matita"
+         "segno": "matita",
+         "immagine": {
+          "file": "l5-compito.jpg",
+          "descrizione": "Un compito di matematica scritto a mano",
+          "libera": true,
+          "crediti": "Jayel Aheram, CC BY 2.0"
+         },
+         "testo": "Far scrivere il tema alla macchina vuol dire non imparare. Usala come *tutor*, non come sostituto."
         },
         {
          "titolo": "Decisioni gravi",
-         "testo": "Salute, soldi, diritti: può sbagliare. Servono professionisti e fonti ufficiali.",
-         "segno": "bilancia"
-        },
+         "segno": "bilancia",
+         "immagine": {
+          "file": "l7-radiografia.jpg",
+          "descrizione": "Una radiografia",
+          "libera": true,
+          "crediti": "Rahim Packir Saibo, CC BY 2.0"
+         },
+         "testo": "Salute, soldi, diritti: può sbagliare. Servono professionisti e fonti ufficiali."
+        }
+       ],
+       "grandi": true
+      }
+     ]
+    },
+    {
+     "id": "non-conviene-seguito",
+     "titolo": "Quando NON conviene usare un LLM (2/2)",
+     "slide": "revisionata",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
         {
          "titolo": "Bisogni emotivi profondi",
+         "segno": "cuore",
+         "immagine": {
+          "file": "l3-mani.jpg",
+          "descrizione": "La mano di un bambino in quella di un adulto",
+          "libera": true,
+          "crediti": "Jen DeVere Warner, CC BY 2.0"
+         },
          "testo": "Non prova emozioni. In un momento di crisi si cercano persone vere: famiglia, amici, professionisti.",
-         "nota": "Telefono Azzurro, per bambini e ragazzi: 19696.",
-         "segno": "cuore"
+         "nota": "Telefono Azzurro, per bambini e ragazzi: 19696."
         },
         {
          "titolo": "Espressione personale",
-         "testo": "Una lettera, un diario, un ricordo hanno valore proprio perché sono tuoi.",
-         "segno": "posta"
+         "segno": "posta",
+         "immagine": {
+          "file": "l7-penne.jpg",
+          "descrizione": "Due penne stilografiche su un foglio",
+          "libera": true,
+          "crediti": "Charles Barilleaux, CC BY 2.0"
+         },
+         "testo": "Una lettera, un diario, un ricordo hanno valore proprio perché sono tuoi."
         },
         {
          "titolo": "Impatto sull'ambiente",
-         "testo": "Ogni richiesta consuma energia e acqua. Per una curiosità banale basta un dizionario, o un sito noto.",
-         "segno": "pianta"
+         "segno": "pianta",
+         "immagine": {
+          "file": "l7-tralicci.jpg",
+          "descrizione": "I tralicci dell'alta tensione",
+          "libera": true,
+          "crediti": "Chad Cooper, CC BY 2.0"
+         },
+         "testo": "Ogni richiesta consuma energia e acqua. Per una curiosità banale basta un dizionario, o un sito noto."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "testo",
@@ -1911,6 +2120,12 @@
        "voci": [
         {
          "cifra": "10 libri su 15",
+         "immagine": {
+          "file": "l3-romanzi.jpg",
+          "descrizione": "Una pila di romanzi",
+          "libera": true,
+          "crediti": "maureenlafleche, CC BY 2.0"
+         },
          "testo": "In una lista di letture estive, pubblicata da un giornale di Chicago, dieci titoli *non esistevano*. L'aveva scritta l'IA e nessuno l'aveva controllata.",
          "fonti": [
           {
@@ -1921,6 +2136,12 @@
         },
         {
          "cifra": "812 dollari",
+         "immagine": {
+          "file": "l3-partenze.jpg",
+          "descrizione": "Il tabellone delle partenze in un aeroporto",
+          "libera": true,
+          "crediti": "Rob Pongsajapan, CC BY 2.0"
+         },
          "testo": "Canadesi. Li ha pagati Air Canada: il suo chatbot aveva promesso uno sconto inesistente. L'azienda sosteneva che il chatbot risponde di sé. Il tribunale le ha dato torto.",
          "fonti": [
           {
@@ -1931,6 +2152,12 @@
         },
         {
          "cifra": "+48% e −17%",
+         "immagine": {
+          "file": "l5-calcolatrice.jpg",
+          "descrizione": "Una calcolatrice",
+          "libera": true,
+          "crediti": "Horia Varlan, CC BY 2.0"
+         },
          "testo": "Quasi mille studenti: con il chatbot risolvono più esercizi di matematica. All'esame, senza, vanno *peggio* di chi non l'ha mai usato. Con un tutor che dà indizi, il danno quasi sparisce.",
          "fonti": [
           {
@@ -1939,7 +2166,8 @@
           }
          ]
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -1961,6 +2189,12 @@
        "voci": [
         {
          "cifra": "26 su 100",
+         "immagine": {
+          "file": "l5-lente.jpg",
+          "descrizione": "Una lente d'ingrandimento",
+          "libera": true,
+          "crediti": "Siri Hardeland, CC BY 2.0"
+         },
          "testo": "I testi della macchina che il programma di OpenAI riusciva a riconoscere. Gli altri passavano.",
          "fonti": [
           {
@@ -1971,6 +2205,12 @@
         },
         {
          "cifra": "9 su 100",
+         "immagine": {
+          "file": "l3-aula-vuota.jpg",
+          "descrizione": "Un'aula vuota, con i banchi in fila",
+          "libera": true,
+          "crediti": "MIKI Yoshihito, CC BY 2.0"
+         },
          "testo": "I testi di persone vere accusati per errore dallo stesso programma. OpenAI lo ha chiuso dopo sei mesi.",
          "fonti": [
           {
@@ -1981,6 +2221,12 @@
         },
         {
          "cifra": "61 su 100",
+         "immagine": {
+          "file": "l5-dizionari.jpg",
+          "descrizione": "Alcuni dizionari",
+          "libera": true,
+          "crediti": "Tim Green, CC BY 2.0"
+         },
          "testo": "I temi in inglese di studenti stranieri giudicati «scritti dall'IA» da sette programmi. Usano parole semplici: per il programma è un indizio.",
          "fonti": [
           {
@@ -1989,7 +2235,8 @@
           }
          ]
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -2200,29 +2447,66 @@
        "voci": [
         {
          "titolo": "IA generativa",
+         "immagine": {
+          "file": "l6-vasaio.jpg",
+          "descrizione": "Le mani di un vasaio su un vaso d'argilla",
+          "libera": true,
+          "crediti": "Walt Stoneburner, CC BY 2.0"
+         },
          "testo": "Inverte il flusso: entra un testo, esce un contenuto nuovo. Testo, immagini, audio, video."
         },
         {
          "titolo": "Token",
+         "immagine": {
+          "file": "l3-tessere.jpg",
+          "descrizione": "Lettere dello Scarabeo sul tabellone",
+          "libera": true,
+          "crediti": "Derbeth, CC BY 2.0"
+         },
          "testo": "Gli LLM lavorano su frammenti di testo, non su parole intere. Da qui derivano limiti e costi."
         },
         {
          "titolo": "Predizione",
+         "immagine": {
+          "file": "l7-barometro.jpg",
+          "descrizione": "Il quadrante di un vecchio barometro",
+          "libera": true,
+          "crediti": "Mark Morgan, CC BY 2.0"
+         },
          "testo": "L'LLM calcola il prossimo token più probabile: non sa e non pensa come noi."
         },
         {
          "titolo": "Tre fasi di addestramento",
+         "immagine": {
+          "file": "l3-violino.jpg",
+          "descrizione": "Un violino con il suo archetto",
+          "libera": true,
+          "crediti": "born1945, CC BY 2.0"
+         },
          "testo": "Pre-training (testi enormi), fine-tuning (esempi curati), RLHF (giudizi umani)."
         },
         {
          "titolo": "Limiti strutturali",
+         "immagine": {
+          "file": "l3-domino.jpg",
+          "descrizione": "Tessere del domino in fila, una appoggiata all'altra",
+          "libera": true,
+          "crediti": "Joel Bechtolt, CC BY 2.0"
+         },
          "testo": "Allucinazioni, data limite, finestra di contesto, pregiudizi, ragionamento fragile."
         },
         {
          "titolo": "Prompt engineering",
+         "immagine": {
+          "file": "l3-bersaglio.jpg",
+          "descrizione": "Freccette al centro di un bersaglio",
+          "libera": true,
+          "crediti": "Lindsey Turner, CC BY 2.0"
+         },
          "testo": "Chiarezza + contesto + obiettivo. La qualità della risposta dipende dalla richiesta."
         }
-       ]
+       ],
+       "grandi": true
       }
      ]
     },
@@ -2389,7 +2673,13 @@
        "tipo": "chiusura",
        "titolo": "Grazie!",
        "testo": "Domande, dubbi, riflessioni?",
-       "prossima": "IA generativa multimediale. Immagini, voci, musica e video che nascono da una frase."
+       "prossima": "IA generativa multimediale. Immagini, voci, musica e video che nascono da una frase.",
+       "immagine": {
+        "file": "l3-macchine-foto.jpg",
+        "descrizione": "Vecchie macchine fotografiche su uno scaffale",
+        "libera": true,
+        "crediti": "Can Mustafa Ozdemir, CC BY 2.0"
+       }
       }
      ]
     }

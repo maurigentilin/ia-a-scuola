@@ -1,0 +1,2214 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Aprire il chatbot con il proprio accesso, e provare prima il prompt sul clima alpino."
+  },
+  {
+   "testo": "Aprire Gemini Notebook e caricare le linee guida del Ministero: serve qualche minuto."
+  },
+  {
+   "testo": "Far portare ai docenti un computer o un tablet e un argomento da preparare davvero: uno ogni due persone basta."
+  },
+  {
+   "testo": "Sapere se la scuola ha un account per i docenti (Google, Microsoft) e che cosa dice il regolamento sull'IA."
+  },
+  {
+   "testo": "Ricontrollare le norme, i limiti gratuiti e le impostazioni: sono la parte che invecchia prima."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "L'attività pratica si fa a casa: in aula si legge solo il prompt pezzo per pezzo. Nella pagina sulla privacy bastano sei casi. Delle simulazioni se ne sceglie una: gli errori nella bozza, oppure il rilevatore."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 4,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "IA per il lavoro del docente",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l5-maestra.jpg",
+        "descrizione": "Una docente scrive seduta alla cattedra. Dietro, la lavagna è piena di parole greche. Foto d'epoca in bianco e nero",
+        "libera": true,
+        "crediti": "City of Vancouver Archives, CC BY 2.0",
+        "centro": "60% 40%"
+       }
+      }
+     ]
+    },
+    {
+     "id": "per-cominciare",
+     "titolo": "Tre domande per cominciare",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "grande": true,
+         "copri": true,
+         "voci": [
+          {
+           "testo": "Quale lavoro di questa settimana vi ha portato via più tempo?"
+          },
+          {
+           "testo": "Chi ha già usato l'IA per preparare una lezione? Com'è andata?"
+          },
+          {
+           "testo": "Un collega usa una scheda scritta dall'IA. È un problema?"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l5-scrivania-sera.jpg",
+          "descrizione": "Una scrivania la sera: una lampada accesa, una tazza, fogli scritti a mano e penne",
+          "libera": true,
+          "crediti": "Kim Schuster, CC BY 2.0"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Strumenti e pratiche per la professione, *con consapevolezza*: oggi l'IA la usa il docente, non gli alunni."
+      }
+     ]
+    },
+    {
+     "id": "tre-numeri",
+     "titolo": "La situazione italiana, in tre numeri",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Il punto di partenza: gli studenti già usano l'IA, le scuole stanno costruendo le regole."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "81%",
+         "parte": 81,
+         "testo": "degli studenti italiani usa già strumenti di IA."
+        },
+        {
+         "cifra": "44%",
+         "parte": 44,
+         "testo": "ha un accesso formale all'IA in aula."
+        },
+        {
+         "cifra": "24%",
+         "parte": 24,
+         "testo": "dei docenti della scuola statale si sente preparato a insegnare l'IA."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "La distanza tra studenti e docenti *non è tecnologica*: è di metodo, regole e formazione.\nFonti: [report GoStudent 2025](https://www.gostudent.org/static/documents/it-it/report-istruzione/2025.pdf), [Il Sole 24 Ore](https://en.ilsole24ore.com/art/81-per-cent-of-students-use-l-ia-but-only-28-per-cent-learn-these-skills-in-the-classroom-AHLtZOs)"
+      }
+     ]
+    },
+    {
+     "id": "quanto-valgono",
+     "titolo": "Quanto valgono questi numeri?",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Prima di usare un numero, chi insegna si chiede: *chi lo dice, e a quante persone lo ha chiesto?*"
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "cento",
+         "titolo": "Chi ha risposto in Italia, su 100",
+         "voci": [
+          {
+           "nome": "alunni",
+           "quanti": 49,
+           "colore": "neutro"
+          },
+          {
+           "nome": "genitori",
+           "quanti": 49,
+           "colore": "scuro"
+          },
+          {
+           "nome": "docenti",
+           "quanti": 2,
+           "colore": "arancio"
+          }
+         ],
+         "testo": "In tutto: 1.000 alunni, 1.000 genitori, *50 docenti*.",
+         "nota": "GoStudent vende lezioni private. Il 44% lo hanno detto i docenti, non gli alunni. [Il report](https://www.gostudent.org/static/documents/it-it/report-istruzione/2025.pdf)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "OCSE, 2024: 25 docenti su 100",
+           "testo": "Hanno usato l'IA nell'ultimo anno. La media dei Paesi è 36. Campione scelto con cura. [TALIS](https://invalsi-areaprove.cineca.it/docs/2025/Indagini_Internazionali/RAPPORTI/TALIS_Nota_Paese_OCSE.pdf)"
+          },
+          {
+           "termine": "INDIRE, 2026: 69 docenti su 100",
+           "testo": "La usano. Ma ha risposto chi voleva, tra i lettori di una rivista. [L'indagine](https://www.tecnicadellascuola.it/ia-a-scuola-luso-tra-i-docenti-sale-dal-574-al-69-presentata-lindagine-indire-tecnica-della-scuola-a-didacta-abruzzo-2026)"
+          },
+          {
+           "termine": "Che cosa resta vero",
+           "testo": "La direzione: l'uso cresce in fretta, la formazione *arriva dopo*."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Dove può aiutare",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "sei-aree",
+     "titolo": "Dove l'IA può aiutare il docente",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Sei aree di lavoro in cui l'IA può alleggerire il carico di routine e lasciare tempo alle attività davvero educative."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Preparazione lezioni",
+         "testo": "Idee, esempi, scaletta, agganci tra discipline.",
+         "immagine": {
+          "file": "l5-lavagna.jpg",
+          "descrizione": "Un docente, di spalle, disegna alla lavagna",
+          "libera": true,
+          "crediti": "ICTP-SAIFR, CC BY 2.0"
+         }
+        },
+        {
+         "titolo": "Materiali didattici",
+         "testo": "Schede, esercizi, verifiche, mappe concettuali, slide.",
+         "immagine": {
+          "file": "l5-quaderno-penne.jpg",
+          "descrizione": "Penne, gomma e mine sopra un quaderno a righe",
+          "libera": true,
+          "crediti": "Kanko*, CC BY 2.0"
+         }
+        },
+        {
+         "titolo": "Inclusione",
+         "testo": "Adattamenti per BES e DSA, traduzioni, semplificazione, audio.",
+         "immagine": {
+          "file": "l5-cuffie.jpg",
+          "descrizione": "Un paio di cuffie bianche con il microfono",
+          "libera": true,
+          "crediti": "Timothy Takemoto, CC BY 2.0"
+         }
+        },
+        {
+         "titolo": "Valutazione",
+         "testo": "Griglie e rubriche; aiuto nei commenti, con cautele.",
+         "immagine": {
+          "file": "l5-compito.jpg",
+          "descrizione": "Un foglio a righe pieno di calcoli scritti a penna",
+          "libera": true,
+          "crediti": "Jayel Aheram, CC BY 2.0"
+         }
+        },
+        {
+         "titolo": "Comunicazioni",
+         "testo": "Lettere, circolari, verbali, avvisi alle famiglie.",
+         "immagine": {
+          "file": "l5-cassette.jpg",
+          "descrizione": "Cassette della posta rosse, in fila",
+          "libera": true,
+          "crediti": "Vernon Chan, CC BY 2.0"
+         }
+        },
+        {
+         "titolo": "Studio personale",
+         "testo": "Riassumere norme, leggere testi, aggiornarsi.",
+         "immagine": {
+          "file": "l5-sala-lettura.jpg",
+          "descrizione": "Una grande sala di lettura vista dall'alto, con i tavoli a raggiera",
+          "libera": true,
+          "crediti": "Paul Downey, CC BY 2.0"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "risparmio",
+     "titolo": "Quanto tempo si risparmia davvero?",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "In Inghilterra lo hanno misurato: metà dei docenti ha usato ChatGPT con una guida, l'altra metà no."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "barre",
+         "titolo": "Minuti a settimana per preparare le lezioni",
+         "massimo": 90,
+         "voci": [
+          {
+           "nome": "Senza ChatGPT",
+           "valore": 81.5,
+           "scritta": "81,5"
+          },
+          {
+           "nome": "Con ChatGPT",
+           "valore": 56.2,
+           "scritta": "56,2",
+           "forte": true
+          }
+         ],
+         "nota": "Una prova con due gruppi a confronto, e una guida per chi usava ChatGPT. [EEF, dicembre 2024](https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Chi",
+           "testo": "259 docenti di scienze, in 68 scuole. Alunni di 11-13 anni."
+          },
+          {
+           "termine": "La qualità",
+           "testo": "Nessuna differenza evidente tra i due gruppi. Le lezioni controllate, però, erano poche."
+          },
+          {
+           "termine": "La guida",
+           "testo": "Conta: spiegava *quando* usare ChatGPT, e quando no."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Venticinque minuti a settimana. Che cosa ne facciamo?",
+       "risposta": "Più tempo con gli alunni, o più schede? Lo decide il docente, non lo strumento."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Preparare una lezione",
+   "minuti": 9,
+   "pagine": [
+    {
+     "id": "canovaccio",
+     "titolo": "Preparare una lezione: dal foglio bianco al canovaccio",
+     "slide": "4",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una sequenza tipica con un [[LLM]] (ChatGPT, Claude, Gemini) per costruire una lezione su un argomento nuovo."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Brainstorming iniziale",
+         "immagine": {
+          "file": "l5-lampadina.jpg",
+          "descrizione": "Una lampadina accesa",
+          "libera": true,
+          "crediti": "Olga Reznik, CC BY 2.0"
+         },
+         "testo": "«Sono docente di scienze in seconda media. Devo introdurre il sistema circolatorio. Suggerisci 5 agganci accattivanti per ragazzi di 12 anni.»"
+        },
+        {
+         "titolo": "Costruzione scaletta",
+         "immagine": {
+          "file": "l5-acquedotto.jpg",
+          "descrizione": "Il ponte dell'acquedotto romano di Pont du Gard, in Francia",
+          "libera": true,
+          "crediti": "MCAD Library, CC BY 2.0"
+         },
+         "testo": "«Bene, mi piace l'idea della rete idrica. Costruisci una scaletta di 50 minuti con momenti di domanda e attività pratica.»"
+        },
+        {
+         "titolo": "Esempi e analogie",
+         "immagine": {
+          "file": "l5-globuli.jpg",
+          "descrizione": "Disegno di un vaso sanguigno con i globuli rossi che scorrono",
+          "libera": true,
+          "crediti": "Zappys Technology Solutions, CC BY 2.0",
+          "centro": "60% 40%"
+         },
+         "testo": "«Per i globuli rossi, dammi 3 analogie diverse adatte a 12 anni e 2 esempi quotidiani che li rendano memorabili.»"
+        },
+        {
+         "titolo": "Verifica del docente",
+         "immagine": {
+          "file": "l5-lente.jpg",
+          "descrizione": "Una lente d'ingrandimento sopra un foglio stampato",
+          "libera": true,
+          "crediti": "Siri Hardeland, CC BY 2.0"
+         },
+         "testo": "Legge tutto, corregge le inesattezze, scarta ciò che non funziona per la sua classe, adatta al proprio stile."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "*Ogni passaggio è iterativo*: si modifica il prompt e si riprova finché il risultato non convince."
+      }
+     ]
+    },
+    {
+     "id": "esempio-lezione",
+     "titolo": "Che cosa risponde: il sistema circolatorio",
+     "slide": "4",
+     "blocchi": [
+      {
+       "tipo": "conversazione",
+       "uno": true,
+       "chi": "Risposte scritte da Claude, dicembre 2026, e accorciate. Ogni prova dà un testo diverso.",
+       "voci": [
+        {
+         "chi": "persona",
+         "nome": "1. Brainstorming",
+         "testo": "Sono docente di scienze in seconda media. Devo introdurre il sistema circolatorio. Suggerisci 5 agganci accattivanti per ragazzi di 12 anni."
+        },
+        {
+         "chi": "macchina",
+         "testo": "1. Conta i tuoi battiti: quanti in un giorno?\n2. Il cuore batte anche fuori dal corpo. Perché?\n3. La città e la sua *rete idrica*.\n4. Perché si diventa rossi quando si corre?\n5. Un litro di sangue: quanta strada fa?",
+         "nota": "Cinque idee in pochi secondi. Il docente ne sceglie *una*.",
+         "immagine": {
+          "file": "l5-lampadina.jpg",
+          "descrizione": "Una lampadina accesa",
+          "libera": true,
+          "crediti": "Olga Reznik, CC BY 2.0"
+         }
+        },
+        {
+         "chi": "persona",
+         "nome": "2. Scaletta",
+         "testo": "Bene, mi piace l'idea della rete idrica. Costruisci una scaletta di 50 minuti con momenti di domanda e attività pratica."
+        },
+        {
+         "chi": "macchina",
+         "testo": "10 min · Domanda: da dove arriva l'acqua del rubinetto?\n15 min · Il cuore è la pompa, i vasi sono i tubi.\n20 min · A coppie: si misura il polso, prima e dopo dieci salti.\n5 min · Biglietto d'uscita: una cosa capita, un dubbio.",
+         "nota": "Qui i minuti tornano: 10 + 15 + 20 + 5 = 50. *Non è sempre così*: si controlla.",
+         "immagine": {
+          "file": "l5-acquedotto.jpg",
+          "descrizione": "Il ponte dell'acquedotto romano di Pont du Gard, in Francia",
+          "libera": true,
+          "crediti": "MCAD Library, CC BY 2.0"
+         }
+        },
+        {
+         "chi": "persona",
+         "nome": "3. Analogie",
+         "testo": "Per i globuli rossi, dammi 3 analogie diverse adatte a 12 anni e 2 esempi quotidiani che li rendano memorabili."
+        },
+        {
+         "chi": "macchina",
+         "testo": "Sono come *fattorini*: consegnano ossigeno e ripartono. Come *vagoni* su un binario. Come *ciambelle* senza il buco.\nIl livido che cambia colore. Il fiatone dopo le scale.",
+         "nota": "Ogni analogia zoppica: i fattorini decidono la strada, i globuli no. *Dirlo alla classe* è già scienza.",
+         "immagine": {
+          "file": "l5-globuli.jpg",
+          "descrizione": "Disegno di un vaso sanguigno con i globuli rossi che scorrono",
+          "libera": true,
+          "crediti": "Zappys Technology Solutions, CC BY 2.0",
+          "centro": "60% 40%"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "verifica-docente",
+     "titolo": "Verifica del docente: che cosa non va?",
+     "slide": "4",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "trovaNelTesto",
+       "titolo": "Una bozza che sembra perfetta",
+       "conta": "Errori trovati: {n} di {tot}",
+       "consegna": "Leggere la bozza e **toccare le frasi sbagliate**: sono cinque.\nPoi si vede il testo corretto. Chi ha un dubbio dice *dove lo controllerebbe*.",
+       "pezzi": [
+        {
+         "testo": "Il cuore è un muscolo grande circa come un pugno.",
+         "perche": "Giusto: circa come il pugno di chi lo porta."
+        },
+        {
+         "testo": "Gli atri stanno in alto, i ventricoli in basso.",
+         "perche": "Giusto. Gli atri ricevono il sangue, i ventricoli lo spingono."
+        },
+        {
+         "testo": "Nelle vene il sangue è blu, perché ha poco ossigeno.",
+         "trova": true,
+         "nome": "Il sangue blu",
+         "perche": "È sempre rosso: più scuro nelle vene. Sono blu solo *ai nostri occhi*, per come la luce attraversa la pelle. È un errore molto diffuso: l'IA lo ha letto tante volte. [Live Science](https://www.livescience.com/32212-if-blood-is-red-why-are-veins-blue.html)",
+         "corretto": "Nelle vene il sangue è rosso scuro, perché ha poco ossigeno."
+        },
+        {
+         "testo": "Tutte le arterie portano sangue ricco di ossigeno.",
+         "trova": true,
+         "nome": "«Tutte»",
+         "perche": "Quasi tutte: l'arteria polmonare porta ai polmoni sangue *povero* di ossigeno. Le parole «tutti», «sempre», «mai» si controllano per prime. [Manuale MSD](https://www.msdmanuals.com/it/casa/disturbi-cardiaci-e-dei-vasi-sanguigni/biologia-del-cuore-e-dei-vasi-sanguigni/biologia-del-cuore)",
+         "corretto": "Quasi tutte le arterie portano sangue ricco di ossigeno: l'arteria polmonare no."
+        },
+        {
+         "testo": "Un globulo rosso vive circa 12 giorni.",
+         "trova": true,
+         "nome": "Un numero",
+         "perche": "Circa *120*. Uno zero in meno e la frase suona ancora bene: i numeri si controllano uno per uno. [Manuale MSD](https://www.msdmanuals.com/it/professionale/ematologia/approccio-al-paziente-con-anemia/produzione-dei-globuli-rossi)",
+         "corretto": "Un globulo rosso vive circa 120 giorni."
+        },
+        {
+         "testo": "Scaletta di 50 minuti: domande 10, spiegazione 15, attività 20, verifica 10.",
+         "trova": true,
+         "nome": "Un conto",
+         "perche": "10 + 15 + 20 + 10 fa *55*. Un LLM scrive parole probabili, non fa i conti: bastano una matita o una calcolatrice.",
+         "corretto": "Scaletta di 50 minuti: domande 10, spiegazione 15, attività 20, verifica 5.",
+         "capo": true
+        },
+        {
+         "testo": "L'attività pratica: misurare il polso prima e dopo dieci salti.",
+         "perche": "Funziona. Prima si chiede se qualcuno non può saltare."
+        },
+        {
+         "testo": "Per approfondire: M. Ferrandi, «Fiumi rossi. Il sangue raccontato in classe», 2017.",
+         "trova": true,
+         "nome": "Un libro che non esiste",
+         "perche": "Titolo credibile, autore credibile, libro inventato: è un'[[allucinazione]]. Si cerca nel catalogo delle biblioteche italiane: [OPAC SBN](https://opac.sbn.it/).",
+         "corretto": "Per approfondire: chiedere in biblioteca."
+        }
+       ],
+       "immagine": {
+        "file": "l5-lente.jpg",
+        "descrizione": "Una lente d'ingrandimento sopra un foglio stampato",
+        "libera": true,
+        "crediti": "Siri Hardeland, CC BY 2.0"
+       },
+       "vaBene": "Questa frase è giusta.",
+       "fine": "Cinque errori in otto frasi, e nessuno salta all'occhio. *Chi conosce la materia li vede*: per questo la verifica è del docente.",
+       "nota": "Bozza scritta apposta per l'esercizio, con gli errori tipici di un LLM."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Gemini Notebook",
+   "minuti": 7,
+   "pagine": [
+    {
+     "id": "notebook",
+     "titolo": "NotebookLM: lo studio personale del docente",
+     "slide": "5",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Strumento Google gratuito che risponde *sui documenti che carichiamo noi*. Da luglio 2026 si chiama **Gemini Notebook**."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l5-notebook.svg",
+          "descrizione": "Disegno della pagina di Gemini Notebook, in tre colonne: a sinistra le fonti, al centro le domande e le risposte con i numeri delle citazioni, a destra i materiali da creare",
+          "libera": true,
+          "adatta": "intera"
+         },
+         "testo": "Com'è fatta la pagina: disegno, non una schermata."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "1. Carichi i tuoi materiali",
+           "testo": "PDF, articoli, dispense, video YouTube, pagine web. Fino a 50 fonti per notebook."
+          },
+          {
+           "termine": "2. Fai domande in linguaggio naturale",
+           "testo": "«Qual è il filo conduttore tra questi tre articoli?» «Riassumi il capitolo 4 in 10 punti.»"
+          },
+          {
+           "termine": "3. Generi nuovi materiali",
+           "testo": "Mappe mentali, podcast audio, video riassuntivi, quiz, guide di studio."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Le invenzioni diminuiscono, *non spariscono*: ogni risposta porta il numero della fonte, e si apre. Da aprile 2026 i notebook si trovano anche [dentro Gemini](https://9to5google.com/2026/04/08/gemini-app-notebooks/). [Limiti gratuiti](https://support.google.com/gemininotebook/answer/16213268?hl=en)"
+      }
+     ]
+    },
+    {
+     "id": "notebook-casi",
+     "titolo": "Tre usi tipici per un docente",
+     "slide": "5",
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Un podcast di ripasso",
+         "immagine": {
+          "file": "l5-microfono.jpg",
+          "descrizione": "Un microfono da studio",
+          "libera": true,
+          "crediti": "Matthew Keefe, CC BY 2.0"
+         },
+         "testo": "Caricare 3-4 capitoli e generare un podcast di ripasso per gli studenti.",
+         "nota": "Attenzione: un libro di testo è protetto dal diritto d'autore. Meglio *appunti e dispense nostri*."
+        },
+        {
+         "titolo": "Capire una norma",
+         "immagine": {
+          "file": "l5-cartelle.jpg",
+          "descrizione": "Una fila di cartelle colorate piene di fogli",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
+         "testo": "Caricare le linee guida del Ministero e farsi spiegare i punti rilevanti per la propria scuola.",
+         "nota": "Sono documenti pubblici: si possono caricare."
+        },
+        {
+         "titolo": "Confrontare due testi",
+         "immagine": {
+          "file": "l5-libri.jpg",
+          "descrizione": "Due pile di libri antichi su un tavolo della biblioteca",
+          "libera": true,
+          "crediti": "Brian Turner, CC BY 2.0"
+         },
+         "testo": "Confrontare due manuali di storia e farsi indicare le differenze nell'esposizione di un periodo.",
+         "nota": "Bastano poche pagine, e la citazione si apre sempre."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Gemini Notebook si apre con un account Google. Con l'account della scuola i documenti non servono ad addestrare i modelli. [La pagina per le scuole](https://edu.google.com/intl/ALL_it/ai-gemini-notebook/), [la privacy](https://support.google.com/gemininotebook/answer/16337734)",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "domande-documento",
+     "titolo": "Come fa a rispondere sui nostri documenti?",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "domandeLibro",
+       "libro": "pinocchio.js",
+       "voci": [
+        {
+         "titolo": "Divide il documento in pezzi",
+         "testo": "Il nostro documento è *Pinocchio*. Il programma lo ha diviso in {pezzi} pezzi, di poche frasi l'uno.\nQui sono i quadratini: a ogni capitolo cambia il colore."
+        },
+        {
+         "titolo": "Cerca i pezzi giusti",
+         "testo": "Dalla domanda tiene le parole importanti. Poi trova i pezzi che ne contengono di più.\nLa risposta è nel primo: *cinque monete*.",
+         "domanda": "Quante monete d'oro regala Mangiafoco?"
+        },
+        {
+         "titolo": "Risponde e mostra la fonte",
+         "testo": "Un assistente vero passa questi pezzi a un [[LLM]], che scrive la risposta e mette il numero della fonte. Qui ci fermiamo prima: *la risposta la leggiamo noi*.",
+         "domanda": "Quanto è lungo il Pesce-cane?"
+        },
+        {
+         "titolo": "Se non c'è, lo dice",
+         "testo": "Nel libro non c'è nessuna balena: è un Pesce-cane. La balena è del film di Disney.\nUn chatbot senza documenti potrebbe rispondere lo stesso.",
+         "domanda": "Dov'è la balena?"
+        },
+        {
+         "titolo": "E se la domanda inganna?",
+         "testo": "In casa di Geppetto un gatto c'è, ma nel libro *non ha nome*: «Figaro» è del film di Disney. I pezzi si trovano, la risposta no. Per questo si apre la fonte.",
+         "domanda": "Come si chiama il gatto di Geppetto?"
+        }
+       ],
+       "domande": [
+        {
+         "testo": "Di che colore sono i capelli della Fata?"
+        },
+        {
+         "testo": "Chi ha vinto i Mondiali del 2006?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Materiali su misura e inclusione",
+   "minuti": 9,
+   "pagine": [
+    {
+     "id": "tre-versioni",
+     "titolo": "Esempio: una scheda differenziata in pochi minuti",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Stesso argomento, *le frazioni equivalenti*: tre versioni adattate a livelli diversi della stessa classe."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "etichetta": "Facilitato",
+         "titolo": "Studenti con DSA o BES",
+         "immagine": {
+          "file": "l5-frazioni-1.jpg",
+          "descrizione": "La scheda facilitata: caratteri grandi, poche parole, tre torte divise in 2, 4 e 8 fette",
+          "libera": true,
+          "centro": "50% 0%"
+         },
+         "testo": "Carattere ad alta leggibilità, frasi brevi, esempi visivi, esercizi guidati."
+        },
+        {
+         "etichetta": "Base",
+         "titolo": "La maggior parte della classe",
+         "immagine": {
+          "file": "l5-frazioni-2.jpg",
+          "descrizione": "La scheda base: sei esercizi con le frazioni da completare e un problema",
+          "libera": true,
+          "centro": "50% 0%"
+         },
+         "testo": "Definizione, 6 esercizi tipo, un problema, domande di autoverifica."
+        },
+        {
+         "etichetta": "Avanzato",
+         "titolo": "Studenti pronti a sfide",
+         "immagine": {
+          "file": "l5-frazioni-3.jpg",
+          "descrizione": "La scheda avanzata: dalle frazioni alle percentuali, e una sfida",
+          "libera": true,
+          "centro": "50% 0%"
+         },
+         "testo": "Percentuali, problema sfidante, musica e cucina, domanda aperta."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "*Il docente resta autore*: l'IA propone, il docente sceglie cosa tenere e cosa adattare. Queste schede le ha preparate l'IA per il corso: si scaricano da [«E con gli alunni?»](#docenti-5-alunni) e vanno controllate, come tutte."
+      }
+     ]
+    },
+    {
+     "id": "facile-o-difficile",
+     "titolo": "Facile o difficile? Si può misurare",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "leggibilita",
+       "testi": [
+        {
+         "nome": "Dal manuale",
+         "testo": "L'apparato circolatorio, costituito dal cuore e dai vasi sanguigni, provvede alla distribuzione dell'ossigeno e delle sostanze nutritive alle cellule dell'organismo, assicurando contemporaneamente l'allontanamento dell'anidride carbonica e delle sostanze di rifiuto prodotte dal metabolismo cellulare."
+        },
+        {
+         "nome": "Frasi brevi",
+         "testo": "L'apparato circolatorio è formato dal cuore e dai vasi sanguigni. Distribuisce l'ossigeno e le sostanze nutritive alle cellule dell'organismo. Contemporaneamente allontana l'anidride carbonica e le sostanze di rifiuto del metabolismo cellulare."
+        },
+        {
+         "nome": "Parole comuni",
+         "testo": "Il cuore e i vasi sanguigni portano il sangue in tutto il corpo. Il sangue dà alle cellule ossigeno e cibo. Poi porta via l'anidride carbonica e gli scarti."
+        }
+       ],
+       "voci": [
+        {
+         "titolo": "Una frase sola",
+         "mostra": 1,
+         "evidenzia": "frasi",
+         "testo": "Il testo di partenza, com'è in molti manuali: una frase lunghissima.\nL'indice *Gulpease* conta lettere, parole e frasi: da 0 a 100."
+        },
+        {
+         "titolo": "Si taglia la frase",
+         "mostra": 2,
+         "evidenzia": "parole",
+         "testo": "Stesso contenuto in tre frasi. L'indice sale. Restano le parole lunghe: sono in evidenza."
+        },
+        {
+         "titolo": "Si cambiano le parole",
+         "mostra": 3,
+         "evidenzia": "parole",
+         "testo": "«Organismo» diventa «corpo», «sostanze nutritive» diventa «cibo».\nMa *anidride carbonica* resta: è una parola da imparare."
+        },
+        {
+         "titolo": "Che cosa non misura",
+         "mostra": 3,
+         "testo": "Non sa se il testo è *vero*, né se è chiaro. «Il re va da te» prende 100 e non spiega nulla.\n«Cibo» è più facile, ma meno preciso: lo decide il docente."
+        }
+       ],
+       "nota": "Indice Gulpease, La Sapienza, 1988. Sotto 80 è difficile per chi ha la licenza elementare, sotto 60 per chi ha la licenza media, sotto 40 per chi ha il diploma. [Fonte](https://www.w3.org/WAI/RD/2012/easy-to-read/paper3/)"
+      }
+     ]
+    },
+    {
+     "id": "inclusione",
+     "titolo": "Inclusione: l'IA come alleato per BES e DSA",
+     "slide": "7",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Per studenti con bisogni educativi speciali, l'IA può ridurre i tempi di adattamento dei materiali da ore a minuti."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 5,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Dislessia",
+         "immagine": {
+          "file": "l5-cuffie.jpg",
+          "descrizione": "Un paio di cuffie bianche con il microfono",
+          "libera": true,
+          "crediti": "Timothy Takemoto, CC BY 2.0"
+         },
+         "testo": "Trasformare un testo in audio (ElevenLabs, Gemini Notebook) o semplificare il lessico."
+        },
+        {
+         "titolo": "Discalculia",
+         "immagine": {
+          "file": "l5-abaco.jpg",
+          "descrizione": "Un pallottoliere di legno",
+          "libera": true,
+          "crediti": "IvanWalsh.com, CC BY 2.0"
+         },
+         "testo": "Problemi a difficoltà progressiva, con la spiegazione passo passo."
+        },
+        {
+         "titolo": "Studenti stranieri",
+         "immagine": {
+          "file": "l5-dizionari.jpg",
+          "descrizione": "Una fila di dizionari di francese e inglese",
+          "libera": true,
+          "crediti": "Tim Green, CC BY 2.0"
+         },
+         "testo": "Tradurre i materiali nella lingua madre, mantenendo il contenuto."
+        },
+        {
+         "titolo": "Disturbi di attenzione",
+         "immagine": {
+          "file": "l5-lista.jpg",
+          "descrizione": "Una mano scrive un elenco di cose da fare",
+          "libera": true,
+          "crediti": "John Athayde, CC BY 2.0"
+         },
+         "testo": "Riassumere in liste brevi, creare mappe concettuali colorate."
+        },
+        {
+         "titolo": "Plus-dotazione",
+         "immagine": {
+          "file": "l5-telescopio.jpg",
+          "descrizione": "Un telescopio in una stanza",
+          "libera": true,
+          "crediti": "David DeHetre, CC BY 2.0",
+          "centro": "50% 20%"
+         },
+         "testo": "Percorsi di approfondimento per chi va più veloce."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Importante",
+       "testo": "Ogni adattamento va verificato con la famiglia e il PDP/PEI. *L'IA è uno strumento, non una decisione.* E la diagnosi non si scrive mai nel prompt: basta dire «frasi brevi, caratteri grandi»."
+      }
+     ]
+    },
+    {
+     "id": "forma",
+     "titolo": "Prima delle parole, la forma",
+     "tempo": 2,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "formaTesto",
+       "immagine": {
+        "file": "l5-globuli.jpg",
+        "descrizione": "Disegno di un vaso sanguigno con i globuli rossi che scorrono",
+        "libera": true,
+        "crediti": "Zappys Technology Solutions, CC BY 2.0",
+        "centro": "50% 55%"
+       },
+       "testo": "Il cuore e i vasi sanguigni portano il sangue in tutto il corpo. Il sangue dà alle cellule ossigeno e cibo. Poi porta via l'anidride carbonica e gli scarti. Quando corriamo, i muscoli chiedono più ossigeno: il cuore batte più in fretta e il respiro accelera.",
+       "voci": [
+        {
+         "titolo": "Come nei libri",
+         "grazie": true,
+         "misura": 18,
+         "lettere": 0,
+         "righe": 12,
+         "testo": "Lettere con le grazie, piccole e vicine. Le righe sono strette e tutte lunghe uguali."
+        },
+        {
+         "titolo": "Più spazio fra le lettere",
+         "grazie": true,
+         "misura": 18,
+         "lettere": 18,
+         "righe": 12,
+         "testo": "Con più spazio tra le lettere, 74 bambini con dislessia hanno letto facendo *la metà degli errori*, senza nessun esercizio.",
+         "fonti": [
+          {
+           "testo": "Zorzi e altri, PNAS, 2012",
+           "indirizzo": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396504"
+          }
+         ]
+        },
+        {
+         "titolo": "Carattere e righe",
+         "misura": 22,
+         "lettere": 8,
+         "righe": 17,
+         "testo": "Carattere semplice, come Verdana. Righe più distanti. Testo allineato solo a sinistra."
+        },
+        {
+         "titolo": "A ciascuno la sua",
+         "misura": 24,
+         "lettere": 12,
+         "righe": 19,
+         "testo": "Provare con l'alunno, muovendo i cursori: ognuno legge meglio in un modo diverso.\nPer tutto questo *non serve l'IA*: basta Word."
+        }
+       ],
+       "nota": "Il contenuto non cambia mai: cambia solo la forma."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Valutare e comunicare",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "valutazione",
+     "titolo": "Valutazione: che cosa si può chiedere all'IA?",
+     "slide": "3",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "Pensiamo a chi decide, e a quali dati entrano.",
+       "gruppi": [
+        {
+         "id": "si",
+         "titolo": "Sì",
+         "testo": "Nessun dato, decide il docente"
+        },
+        {
+         "id": "cautela",
+         "titolo": "Con cautele",
+         "testo": "Attenzione a che cosa si incolla"
+        },
+        {
+         "id": "no",
+         "titolo": "No",
+         "testo": "È compito del docente"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Preparare una griglia per valutare un'esposizione orale",
+         "breve": "Una griglia di valutazione",
+         "segno": "scheda",
+         "gruppo": "si",
+         "perche": "I criteri li sceglie il docente. L'IA li mette in ordine e scrive i livelli."
+        },
+        {
+         "testo": "Commentare il tema di un alunno, senza nome",
+         "breve": "Commentare un tema",
+         "segno": "matita",
+         "gruppo": "cautela",
+         "perche": "Anche una risposta scritta è un *dato personale*, dice la [Corte di giustizia europea](https://curia.europa.eu/jcms/upload/docs/application/pdf/2017-12/cp170140it.pdf). E dal racconto si può riconoscere chi l'ha scritto."
+        },
+        {
+         "testo": "Dare il voto ai temi di tutta la classe",
+         "breve": "Dare i voti",
+         "segno": "spunte",
+         "gruppo": "no",
+         "perche": "Valutare gli apprendimenti è un uso *ad alto rischio*. Il voto è del docente. [DM 215/2026](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf)"
+        },
+        {
+         "testo": "Scrivere dieci domande di ripasso sulle frazioni",
+         "breve": "Domande di ripasso",
+         "segno": "domanda",
+         "gruppo": "si",
+         "perche": "Nessun dato. Poi si risolvono tutte: qualche soluzione può essere sbagliata."
+        },
+        {
+         "testo": "Decidere chi deve fare il recupero",
+         "breve": "Scegliere chi recupera",
+         "segno": "persona",
+         "gruppo": "no",
+         "perche": "È una decisione su una persona: serve chi la conosce."
+        },
+        {
+         "testo": "Trovare parole d'incoraggiamento per un errore frequente",
+         "breve": "Frasi per incoraggiare",
+         "segno": "cuore",
+         "gruppo": "si",
+         "perche": "Si descrive l'errore, non l'alunno."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "comunicazioni",
+     "titolo": "Comunicazioni: un avviso alle famiglie",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "costruisciPrompt",
+       "figura": {
+        "file": "l5-cassette.jpg",
+        "descrizione": "Cassette della posta rosse, in fila",
+        "libera": true,
+        "crediti": "Vernon Chan, CC BY 2.0"
+       },
+       "chi": "Risposte scritte da Claude, dicembre 2026. I dati veri si aggiungono dopo, sul proprio computer.",
+       "pezzi": [
+        {
+         "nome": "Che cosa serve",
+         "testo": "Scrivi un avviso alle famiglie per un'uscita didattica al museo di scienze.",
+         "risposta": "Gentili famiglie, siamo lieti di informarvi che la classe parteciperà a un'entusiasmante uscita didattica presso il museo di scienze, un'occasione unica di crescita e scoperta…",
+         "nota": "Corretto, ma pieno di aggettivi e senza informazioni."
+        },
+        {
+         "nome": "I segnaposto, non i dati",
+         "testo": "Usa questi segnaposto: Classe X, [DATA], [ORA DI PARTENZA], [COSTO].",
+         "risposta": "Gentili famiglie, il giorno [DATA] la Classe X andrà al museo di scienze. Partenza da scuola alle [ORA DI PARTENZA]. Costo: [COSTO] euro.",
+         "nota": "I dati veri *non entrano mai* nel chatbot: si scrivono alla fine."
+        },
+        {
+         "nome": "Il tono",
+         "testo": "Registro formale ma semplice. Massimo 60 parole. Evidenzia che cosa devono fare le famiglie.",
+         "risposta": "Gentili famiglie,\nil [DATA] la Classe X visiterà il museo di scienze. Partenza alle [ORA DI PARTENZA].\n**Che cosa fare:** firmare l'autorizzazione, versare [COSTO] euro, preparare il pranzo al sacco.",
+         "nota": "Ora si legge in dieci secondi."
+        },
+        {
+         "nome": "Un'altra lingua",
+         "testo": "Aggiungi la traduzione in inglese.",
+         "risposta": "Dear families,\non [DATA] Class X will visit the science museum. Departure at [ORA DI PARTENZA].\n**What to do:** sign the permission form, pay [COSTO] euros, prepare a packed lunch.",
+         "nota": "Per le altre lingue: *farla rileggere a chi la conosce*, per esempio un mediatore."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Regole e privacy",
+   "minuti": 9,
+   "pagine": [
+    {
+     "id": "regole",
+     "titolo": "Le regole italiane per usare l'IA a scuola",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Dal 2025 l'Italia ha un quadro ufficiale per l'introduzione dell'IA nelle istituzioni scolastiche."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "Agosto 2025",
+         "titolo": "DM 166/2025: linee guida MIM",
+         "immagine": {
+          "file": "l5-cartelle.jpg",
+          "descrizione": "Una fila di cartelle colorate piene di fogli",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
+         "testo": "Primo documento ufficiale che disciplina l'uso dell'IA nelle scuole. Parere favorevole del Garante Privacy.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448"
+         }
+        },
+        {
+         "etichetta": "Novembre 2025",
+         "titolo": "DM 219/2025: piano formazione",
+         "immagine": {
+          "file": "l5-aula-pronta.jpg",
+          "descrizione": "Un'aula per la formazione, con i banchi pronti e nessuno dentro",
+          "libera": true,
+          "crediti": "vijay chennupati, CC BY 2.0"
+         },
+         "testo": "100 milioni di euro PNRR per snodi formativi territoriali. Il bando si è chiuso il 17 aprile 2026.",
+         "link": {
+          "testo": "Un commento",
+          "indirizzo": "https://www.agendadigitale.eu/scuola-digitale/intelligenza-artificiale-a-scuola-cosa-non-torna-nel-dm-219/"
+         }
+        },
+        {
+         "etichetta": "Settembre 2025",
+         "titolo": "Legge 132/2025: disciplina dell'IA",
+         "immagine": {
+          "file": "l5-camera.jpg",
+          "descrizione": "L'aula della Camera dei deputati vista dall'alto",
+          "libera": true,
+          "crediti": "Maurizio Lupi, CC BY 2.0"
+         },
+         "testo": "Il quadro generale: trasparenza, supervisione umana, tutela dei diritti, reato di deepfake dannoso.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://www.normattiva.it/eli/id/2025/09/25/25G00143"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Che cosa si chiede agli istituti",
+       "testo": "*Regole d'uso* dell'IA e *formazione* del personale. Un *referente IA* aiuta molto, ma è un consiglio: nelle norme che abbiamo letto non è un obbligo."
+      }
+     ]
+    },
+    {
+     "id": "regole-nuove",
+     "titolo": "Nel 2026: due norme nuove",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Sono uscite dopo le slide. Completano il quadro: *come ci si forma* e *quali dati si possono usare*."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "Ottobre 2026",
+         "titolo": "D.Lgs. 179/2026: la formazione dei docenti",
+         "immagine": {
+          "file": "l5-libro-penna.jpg",
+          "descrizione": "Un libro aperto con una penna e una matita sopra",
+          "libera": true,
+          "crediti": "UBC Learning Commons, CC BY 2.0"
+         },
+         "testo": "Entro il 21 gennaio 2027 un decreto dirà come ci si forma. Fino ad allora valgono le linee guida del DM 166.",
+         "link": {
+          "testo": "Spiegato dall'ANP",
+          "indirizzo": "https://anp.it/ia-nelle-scuole-le-indicazioni-del-d-lgs-179-2026/"
+         }
+        },
+        {
+         "etichetta": "Novembre 2026",
+         "titolo": "DM 215/2026: l'IA e i dati degli alunni",
+         "immagine": {
+          "file": "l5-lucchetto.jpg",
+          "descrizione": "Un lucchetto chiude uno sportello rosso",
+          "libera": true,
+          "crediti": "allispossible.org.uk, CC BY 2.0",
+          "centro": "50% 75%"
+         },
+         "testo": "In vigore dal 2 dicembre 2026. Dice che cosa può fare una scuola con l'IA, e con quali dati.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "In pratica, per noi",
+       "testo": "Preparare lezioni e materiali con l'IA: *si può*. Valutare gli alunni: *alto rischio*, decide sempre una persona. Dati personali nelle richieste: *mai*. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "privacy",
+     "titolo": "Privacy: cosa NON inserire mai nei prompt",
+     "slide": "9",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "I dati inviati a un LLM possono essere usati per addestrare il modello, salvati nei registri, esposti in caso di violazioni."
+      },
+      {
+       "tipo": "smista",
+       "altro": "Chiediamoci: si può riconoscere qualcuno?",
+       "gruppi": [
+        {
+         "id": "mai",
+         "titolo": "MAI"
+        },
+        {
+         "id": "cautela",
+         "titolo": "CON CAUTELA"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Cognomi e nomi di studenti",
+         "breve": "Nomi e cognomi",
+         "segno": "persona",
+         "gruppo": "mai",
+         "perche": "Si scrive «Studente A»."
+        },
+        {
+         "testo": "Brani anonimizzati di temi o elaborati",
+         "breve": "Brani di temi, anonimi",
+         "segno": "testo",
+         "gruppo": "cautela",
+         "perche": "Togliere il nome non basta: contano anche i fatti raccontati."
+        },
+        {
+         "testo": "Diagnosi cliniche, PDP e PEI",
+         "breve": "Diagnosi, PDP e PEI",
+         "segno": "cuore",
+         "gruppo": "mai",
+         "perche": "Sono dati sulla salute, i più protetti. Il Garante ha avvisato anche sui [referti caricati nei chatbot](https://www.agi.it/cronaca/news/2025-07-30/garante-privacy-ia-referti-medici-32523244/)."
+        },
+        {
+         "testo": "Testi di verifiche non ancora svolte",
+         "breve": "Testi di verifiche",
+         "segno": "scheda",
+         "gruppo": "cautela",
+         "perche": "Rischio di diffusione: meglio dopo la prova."
+        },
+        {
+         "testo": "Voti nominativi",
+         "breve": "Voti con il nome",
+         "segno": "spunte",
+         "gruppo": "mai",
+         "perche": "Nemmeno in una tabella: si lavora sui numeri senza nomi."
+        },
+        {
+         "testo": "Materiali coperti da copyright",
+         "breve": "Materiali protetti",
+         "segno": "libro",
+         "gruppo": "cautela",
+         "perche": "Un capitolo del manuale non è nostro: meglio i nostri appunti."
+        },
+        {
+         "testo": "Foto di alunni minori",
+         "breve": "Foto di minori",
+         "segno": "foto",
+         "gruppo": "mai",
+         "perche": "Un volto è un dato personale. Basta quello."
+        },
+        {
+         "testo": "Domande su casi clinici dettagliati",
+         "breve": "Casi clinici dettagliati",
+         "segno": "domanda",
+         "gruppo": "cautela",
+         "perche": "In un paese piccolo un caso raro si riconosce subito."
+        },
+        {
+         "testo": "Codici fiscali, classi specifiche",
+         "breve": "Codici fiscali, classi",
+         "segno": "etichetta",
+         "gruppo": "mai",
+         "perche": "«Classe 2ª B della scuola…» restringe a venti persone."
+        },
+        {
+         "testo": "Strategie didattiche personali",
+         "breve": "Strategie personali",
+         "segno": "idea",
+         "gruppo": "cautela",
+         "perche": "Sono il nostro lavoro: possono finire nell'addestramento."
+        },
+        {
+         "testo": "Comunicazioni con le famiglie",
+         "breve": "Messaggi delle famiglie",
+         "segno": "posta",
+         "gruppo": "mai",
+         "perche": "Chi ci scrive non ha dato il permesso di condividere."
+        },
+        {
+         "testo": "Bozze di documenti d'istituto",
+         "breve": "Bozze d'istituto",
+         "segno": "cartella",
+         "gruppo": "cautela",
+         "perche": "Prima si chiede al dirigente."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ripulisci",
+     "titolo": "Ripuliamo una richiesta",
+     "slide": "9",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "trovaNelTesto",
+       "titolo": "Una richiesta scritta in fretta",
+       "conta": "Dati trovati: {n} di {tot}",
+       "consegna": "Toccare **tutto ciò che fa riconoscere l'alunno**: sono cinque pezzi.\nAlla fine si legge la richiesta ripulita. Funziona ancora?",
+       "pezzi": [
+        {
+         "testo": "Prepara una scheda facilitata sulle frazioni",
+         "perche": "È il compito: serve."
+        },
+        {
+         "testo": "per Marco Bianchi,",
+         "trova": true,
+         "nome": "Il nome",
+         "perche": "Per una scheda sulle frazioni il nome *non serve a niente*. Si usa un segnaposto.",
+         "corretto": "per lo Studente A,"
+        },
+        {
+         "testo": "che frequenta la 1ª C della scuola Rodari.",
+         "trova": true,
+         "nome": "Classe e scuola",
+         "perche": "Restringono la ricerca a venti ragazzi. Basta l'età.",
+         "corretto": "che ha 11 anni."
+        },
+        {
+         "testo": "Ha una diagnosi di dislessia e discalculia, vedi PDP.",
+         "trova": true,
+         "nome": "La diagnosi",
+         "perche": "Un dato sulla salute. All'IA non serve la *causa*: serve sapere *come* deve essere la scheda.",
+         "corretto": "Servono frasi brevi, caratteri grandi, un esercizio alla volta."
+        },
+        {
+         "testo": "È l'unico della classe arrivato dall'Ucraina,",
+         "trova": true,
+         "nome": "«L'unico che…»",
+         "perche": "Senza nome, ma chiunque in quella scuola capisce chi è. *Anche una caratteristica rara identifica.*",
+         "corretto": "Studia l'italiano da poco,"
+        },
+        {
+         "testo": "quindi usa parole semplici e un disegno per ogni esercizio.",
+         "perche": "Giusto: dice che cosa vogliamo."
+        },
+        {
+         "testo": "La mamma, che si è appena separata, chiede un aggiornamento.",
+         "trova": true,
+         "nome": "La famiglia",
+         "perche": "Notizie private di un'altra persona. E con la scheda non c'entrano."
+        }
+       ],
+       "immagine": {
+        "file": "l5-lucchetto.jpg",
+        "descrizione": "Un lucchetto chiude uno sportello rosso",
+        "libera": true,
+        "crediti": "allispossible.org.uk, CC BY 2.0"
+       },
+       "vaBene": "Questo pezzo si può lasciare.",
+       "fine": "La scheda viene *uguale*, o migliore: abbiamo detto come deve essere, non chi è l'alunno.",
+       "nota": "Alunno, scuola e fatti sono inventati."
+      }
+     ]
+    },
+    {
+     "id": "impostazioni",
+     "titolo": "Buona pratica: due impostazioni da controllare",
+     "slide": "9",
+     "natura": "esterno",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Segnaposto al posto dei nomi, sempre. E poi: *dire al programma di non imparare dalle nostre chat*."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l5-impostazioni.svg",
+          "descrizione": "Disegno di una pagina di impostazioni con due interruttori spenti: migliora il modello per tutti, cronologia delle chat",
+          "libera": true,
+          "adatta": "intera"
+         },
+         "testo": "Disegno: ogni programma ha la sua pagina."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "ChatGPT",
+           "testo": "Impostazioni, «Controlli dati»: spegnere l'uso delle chat per migliorare il modello. [Guida](https://help.openai.com/en/articles/7730893-data-controls)"
+          },
+          {
+           "termine": "Gemini",
+           "testo": "Impostazioni, cronologia di Gemini. Le chat lette da revisori restano fino a tre anni."
+          },
+          {
+           "termine": "Claude",
+           "testo": "Impostazioni, Privacy: spegnere «aiuta a migliorare i modelli»."
+          },
+          {
+           "termine": "Copilot",
+           "testo": "Privacy: spegnere l'addestramento sulle conversazioni. [Guida](https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Controllato a dicembre 2026 su [TechRepublic](https://www.techrepublic.com/article/news-ai-training-opt-out-settings/): i nomi dei menu cambiano spesso. *Spegnere non basta*: ciò che si incolla arriva comunque sui loro computer. Se la scuola ha un account, si usa quello."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Le quattro trappole",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "trappole",
+     "titolo": "Le quattro trappole più comuni",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Errori che ricorrono nei primi mesi di uso: meglio conoscerli prima di sperimentarli sulla propria pelle."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Allucinazioni nei contenuti disciplinari",
+         "immagine": {
+          "file": "l5-finestra-dipinta.jpg",
+          "descrizione": "Una facciata con due finestre: quella di destra è vera, quella di sinistra è dipinta sul muro",
+          "libera": true,
+          "crediti": "Stephane Mignon, CC BY 2.0"
+         },
+         "testo": "L'IA inventa date, citazioni, formule. Verificare sempre i fatti prima di portarli in classe.",
+         "nota": "La finestra a sinistra è dipinta."
+        },
+        {
+         "titolo": "Omogeneiz­zazione dei materiali",
+         "immagine": {
+          "file": "l5-case-uguali.jpg",
+          "descrizione": "Una strada con una fila di case tutte uguali",
+          "libera": true,
+          "crediti": "Christopher Chappelear, CC BY 2.0"
+         },
+         "testo": "Chi usa lo stesso strumento produce materiali simili. Si perde la voce personale."
+        },
+        {
+         "titolo": "Outsourcing del pensiero",
+         "immagine": {
+          "file": "l5-navigatore.jpg",
+          "descrizione": "Un telefono usato come navigatore, sul cruscotto di un'automobile",
+          "libera": true,
+          "crediti": "James Cridland, CC BY 2.0"
+         },
+         "testo": "Affidare all'IA le decisioni didattiche fa perdere la riflessione professionale. L'IA propone, il docente sceglie."
+        },
+        {
+         "titolo": "Eccesso di tempo nei prompt",
+         "immagine": {
+          "file": "l5-clessidra.jpg",
+          "descrizione": "Una clessidra in bianco e nero",
+          "libera": true,
+          "crediti": "Filipe Peregrino, CC BY 2.0",
+          "centro": "78% 50%"
+         },
+         "testo": "Iterare 20 volte un prompt costa più che fare il lavoro a mano. Dopo 3 o 4 tentativi, cambiare approccio."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "*Suggerimento*: tenere un diario rapido dei prompt che funzionano e degli errori, da condividere con i colleghi. [La scheda è pronta](#docenti-5-alunni)"
+      }
+     ]
+    },
+    {
+     "id": "successo",
+     "titolo": "È già successo",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Libri che non esistono",
+         "immagine": {
+          "file": "l5-scaffali.jpg",
+          "descrizione": "Il corridoio di una biblioteca tra due alti scaffali di libri",
+          "libera": true,
+          "crediti": "Ben Becker, CC BY 2.0"
+         },
+         "testo": "Canada, 2025. Un piano per la scuola di 418 pagine, costato 755.000 dollari canadesi, citava almeno *15 fonti inventate*. È stato ritirato.",
+         "fonti": [
+          {
+           "testo": "The Independent, Terranova",
+           "indirizzo": "https://theindependent.ca/news/lji/pcs-suggest-a-i-errors-in-education-accord-originated-within-government/"
+          }
+         ]
+        },
+        {
+         "titolo": "Storie che si somigliano",
+         "immagine": {
+          "file": "l5-macchina-scrivere.jpg",
+          "descrizione": "Due mani scrivono su una vecchia macchina da scrivere",
+          "libera": true,
+          "crediti": "Szabolcs, CC BY 2.0"
+         },
+         "testo": "293 persone scrivono un racconto. Con le idee dell'IA le storie piacciono di più, ma tra loro sono *più simili*: circa il 10%.",
+         "fonti": [
+          {
+           "testo": "Doshi e Hauser, Science Advances, 2024",
+           "indirizzo": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532"
+          }
+         ]
+        },
+        {
+         "titolo": "Più fiducia, meno controllo",
+         "immagine": {
+          "file": "l5-calcolatrice.jpg",
+          "descrizione": "I tasti di una calcolatrice, da vicino",
+          "libera": true,
+          "crediti": "Horia Varlan, CC BY 2.0"
+         },
+         "testo": "319 persone raccontano come usano l'IA al lavoro. Chi si fida di più dice di *pensarci meno*. È ciò che dichiarano, non una misura.",
+         "fonti": [
+          {
+           "testo": "Microsoft e Carnegie Mellon, 2025",
+           "indirizzo": "https://campustechnology.com/articles/2025/02/21/study-generative-ai-could-inhibit-critical-thinking.aspx"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quale di queste tre è già capitata a noi?"
+      }
+     ]
+    },
+    {
+     "id": "conviene",
+     "titolo": "Conviene? Il conto dei minuti",
+     "tempo": 2,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "contoTempo",
+       "voci": [
+        {
+         "titolo": "A mano",
+         "testo": "Una scheda in tre versioni, fatta a mano: mettiamo *60 minuti*. È un numero d'esempio: ognuno metta il suo.",
+         "aMano": 60,
+         "richiesta": 0,
+         "ogni": 5,
+         "volte": 2,
+         "controllo": 0
+        },
+        {
+         "titolo": "Con l'IA, se va bene",
+         "testo": "Dieci minuti per scrivere una buona richiesta, due tentativi, quindici minuti per controllare tutto.",
+         "aMano": 60,
+         "richiesta": 10,
+         "ogni": 5,
+         "volte": 2,
+         "controllo": 15
+        },
+        {
+         "titolo": "Se non convince mai",
+         "testo": "Otto tentativi. Il risparmio è finito, e siamo anche stanchi. *Dopo 3 o 4 tentativi si cambia approccio.*",
+         "aMano": 60,
+         "richiesta": 10,
+         "ogni": 5,
+         "volte": 8,
+         "controllo": 15
+        },
+        {
+         "titolo": "Per un lavoro breve",
+         "testo": "Un avviso di cinque righe: a mano bastano dieci minuti. Qui *non conviene quasi mai*.",
+         "aMano": 10,
+         "richiesta": 4,
+         "ogni": 2,
+         "volte": 2,
+         "controllo": 4
+        }
+       ],
+       "nota": "Il controllo non si toglie mai: è la parte che resta al docente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "«Ha copiato da ChatGPT»",
+   "minuti": 4,
+   "pagine": [
+    {
+     "id": "rilevatori",
+     "titolo": "Cento temi e un rilevatore",
+     "slide": "11",
+     "tempo": 3,
+     "blocchi": [
+      {
+       "tipo": "rilevatore",
+       "voci": [
+        {
+         "titolo": "Cento temi, dieci copiati",
+         "testo": "In una scuola, 100 temi. Dieci li ha scritti l'IA. Il programma dice quali.\nQuesti sono i numeri veri del rilevatore di OpenAI, *chiuso dopo sei mesi*: ne riconosceva 26 su 100 e accusava 9 innocenti su 100. [OpenAI](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text)",
+         "ia": 10,
+         "scopre": 26,
+         "accusa": 9
+        },
+        {
+         "titolo": "Un programma molto migliore",
+         "testo": "Immaginiamo un rilevatore che ne riconosce 80 su 100 e sbaglia con 2 innocenti su 100. *È un'ipotesi*: ogni marca dichiara i suoi numeri.\nResta qualcuno accusato per niente.",
+         "ia": 10,
+         "scopre": 80,
+         "accusa": 2
+        },
+        {
+         "titolo": "Se nessuno ha copiato",
+         "testo": "Stesso programma, classe onesta. Le accuse restano, e *sono tutte sbagliate*.",
+         "ia": 0,
+         "scopre": 80,
+         "accusa": 2
+        },
+        {
+         "titolo": "È già successo",
+         "testo": "Texas, 2023. Un docente incolla i testi in ChatGPT e chiede: «L'hai scritto tu?». La macchina dice di sì, e gli studenti restano senza voto. Molti poi dimostrano di essere innocenti. [NBC News](https://www.nbcnews.com/tech/chatgpt-texas-college-instructor-backlash-rcna84888)",
+         "ia": 10,
+         "scopre": 26,
+         "accusa": 9
+        }
+       ],
+       "nota": "Muovere i cursori: quale numero conta di più?"
+      }
+     ]
+    },
+    {
+     "id": "ha-copiato",
+     "titolo": "«Ha copiato da ChatGPT»: come gestire la questione",
+     "slide": "11",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tema delicato, che riguarda tutti i docenti. La premessa: i programmi di rilevamento *non funzionano in modo affidabile*."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l5-quaderno-appunti.jpg",
+          "descrizione": "Le mani di una persona anziana sfogliano un quaderno pieno di appunti a penna",
+          "libera": true,
+          "crediti": "Susanna Bolle, CC BY 2.0"
+         },
+         "testo": "Un quaderno di appunti racconta come è nato un testo."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Discussione orale",
+           "testo": "Far raccontare il processo: chi ha capito davvero sa spiegare le scelte fatte."
+          },
+          {
+           "termine": "Bozza e revisioni",
+           "testo": "Chiedere anche le bozze intermedie, non solo il prodotto finale."
+          },
+          {
+           "termine": "Compiti contestuali",
+           "testo": "Ancorarli a esperienze di classe, attualità, lezioni vissute insieme. L'IA non le conosce."
+          },
+          {
+           "termine": "Patto trasparente",
+           "testo": "Concordare con la classe quando l'IA è ammessa, in che misura, come va dichiarata."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Realtà tecnica",
+       "testo": "I rilevatori (GPTZero, Turnitin e altri) sbagliano spesso, soprattutto con chi non è di madrelingua o scrive in modo semplice. Decidere solo su questi strumenti può essere *illegittimo e ingiusto*. Più che bloccare l'IA, *ripensare le consegne*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Attività e chiusura",
+   "minuti": 35,
+   "pagine": [
+    {
+     "id": "principi",
+     "titolo": "Cinque principi per usarla bene",
+     "slide": "12",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una bussola breve, da tenere in mente ogni volta che si apre un LLM per il proprio lavoro."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l5-bussola.jpg",
+          "descrizione": "Una bussola su un tavolo di legno",
+          "libera": true,
+          "crediti": "bfishadow, CC BY 2.0"
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Verifica sempre",
+           "testo": "Specie nomi, date, citazioni, formule. L'IA non garantisce la verità."
+          },
+          {
+           "termine": "Proteggi i dati",
+           "testo": "Studenti, famiglie, colleghi: nessun dato personale finisce nei prompt."
+          },
+          {
+           "termine": "Mantieni la voce",
+           "testo": "L'IA assiste, tu sei l'autore. Il tuo stile è parte della relazione educativa."
+          },
+          {
+           "termine": "Documenta l'uso",
+           "testo": "Quando un materiale è generato con l'IA, la trasparenza è un valore."
+          },
+          {
+           "termine": "Forma i colleghi",
+           "testo": "Confrontarsi nel collegio docenti aiuta a costruire pratiche condivise."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "*L'IA non sostituisce il docente, ma lo affianca.* Le [linee guida del Ministero](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448) chiedono che l'intervento umano «mantenga un ruolo centrale e insostituibile»."
+      }
+     ]
+    },
+    {
+     "id": "scheda-esempio",
+     "titolo": "Il prompt della scheda, pezzo per pezzo",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "costruisciPrompt",
+       "chi": "Risposte scritte da Claude, dicembre 2026, e accorciate.",
+       "figura": {
+        "file": "l5-alpi.jpg",
+        "descrizione": "Montagne rocciose sopra un prato verde, sotto un cielo azzurro",
+        "libera": true,
+        "crediti": "Robert J Heath, CC BY 2.0"
+       },
+       "pezzi": [
+        {
+         "nome": "Chi siamo",
+         "testo": "Sono un docente di geografia in una seconda media (12 anni).",
+         "risposta": "Bene! Su quale argomento vuoi lavorare con la tua classe?",
+         "nota": "L'età dice più della classe: *12 anni* si capisce in ogni Paese."
+        },
+        {
+         "nome": "L'argomento",
+         "testo": "Devo introdurre il concetto di clima alpino.",
+         "risposta": "Il clima alpino è tipico delle montagne alte. Gli inverni sono lunghi e freddi, le estati brevi e fresche. Ogni 1.000 metri la temperatura scende di circa 6 gradi.",
+         "nota": "Un testo uguale per tutti. E un numero da controllare: *6 gradi*."
+        },
+        {
+         "nome": "La classe, senza nomi",
+         "testo": "La classe ha 22 studenti, di cui 2 con DSA e 1 studente arrivato da poco dall'Ucraina.",
+         "risposta": "**Clima**: il tempo che fa di solito in un luogo.\nIn montagna fa più freddo che in pianura. In inverno c'è molta neve.",
+         "nota": "Va bene solo *senza nome della scuola e della sezione*. Più prudente: «uno studente che studia l'italiano da poco»."
+        },
+        {
+         "nome": "Che cosa vogliamo",
+         "testo": "Costruiscimi una scheda con 3 versioni (facilitata, base, avanzata), ciascuna con definizione, 3 esercizi e una domanda finale di riflessione.",
+         "risposta": "**Facilitata** · Collega: pianura, collina, montagna.\n**Base** · In pianura ci sono 20 gradi. Quanti, più o meno, 2.000 metri più in alto?\n**Avanzata** · Perché oltre una certa altezza non crescono alberi?",
+         "nota": "Dire *quanti* esercizi evita schede infinite."
+        },
+        {
+         "nome": "Lo stile",
+         "testo": "Stile chiaro, da aula media.",
+         "risposta": "Osserva la foto: che cosa cambia salendo?\nCompleta: più si sale, più la temperatura…",
+         "nota": "Ora il prompt è completo: si copia, si cambia l'argomento, si prova."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "laboratorio",
+     "titolo": "Attività pratica: una scheda per la mia classe",
+     "slide": "13",
+     "tempo": 30,
+     "cronometro": true,
+     "natura": "esterno",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "*In 30 minuti*: costruire una scheda differenziata su un argomento della propria materia, con un LLM a scelta."
+      },
+      {
+       "tipo": "laboratorio",
+       "voci": [
+        {
+         "testo": "Scegliere un argomento concreto della propria materia, da svolgere in una classe specifica."
+        },
+        {
+         "testo": "Descrivere la classe all'IA: età, livello medio, eventuali BES/DSA, *in forma anonima*."
+        },
+        {
+         "testo": "Chiedere una scheda con tre versioni: facilitata, base, avanzata.",
+         "link": {
+          "testo": "Gemini",
+          "indirizzo": "https://gemini.google.com/app?hl=it",
+          "nota": "Oppure ChatGPT, Claude, Copilot."
+         }
+        },
+        {
+         "testo": "Iterare: 2-3 modifiche al prompt per affinare il risultato."
+        },
+        {
+         "testo": "Verificare i contenuti, correggere le inesattezze, adattare al proprio stile."
+        }
+       ],
+       "regola": {
+        "titolo": "Una regola sola",
+        "testo": "Nel prompt:",
+        "forte": "nessun nome, nessuna diagnosi."
+       },
+       "scrivere": {
+        "titolo": "Confronto in plenaria",
+        "testo": "*Che cosa ha funzionato? Quali iterazioni sono servite? Quali inesattezze abbiamo trovato?*"
+       }
+      }
+     ]
+    },
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria",
+         "voci": [
+          {
+           "titolo": "L'ape e i cinque errori",
+           "testo": "Un testo che sembra perfetto, da controllare con il libro.",
+           "scheda": "l5-ape-cinque-errori.pdf",
+           "nome": "L'ape e i cinque errori.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Frazioni equivalenti, tre versioni",
+           "testo": "Facilitata, base, avanzata.",
+           "scheda": "l5-frazioni-equivalenti.pdf",
+           "nome": "Frazioni equivalenti.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 4ª e 5ª, 1ª secondaria",
+           "durata": 50,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "La parola che apre il libro",
+           "testo": "Cercare con le parole giuste.",
+           "scheda": "l5-parola-che-apre-il-libro.pdf",
+           "nome": "La parola che apre il libro.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 4ª e 5ª",
+           "durata": 45,
+           "computer": "Docente alla lavagna",
+           "link": {
+            "testo": "La pagina",
+            "indirizzo": "#docenti-5-domande-documento"
+           }
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria, e per i docenti",
+         "voci": [
+          {
+           "titolo": "Il patto della classe",
+           "testo": "Quando l'IA è ammessa, quando no, come si dichiara.",
+           "scheda": "l5-patto-della-classe.pdf",
+           "nome": "Il patto della classe.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Racconta come l'hai fatto",
+           "testo": "Idee, bozze, scelte: il percorso vale quanto il testo.",
+           "scheda": "l5-racconta-come-l-hai-fatto.pdf",
+           "nome": "Racconta come l'hai fatto.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 50,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Diario dei prompt e controllo di una scheda",
+           "testo": "Due pagine da tenere accanto al computer.",
+           "scheda": "l5-diario-e-controllo.pdf",
+           "nome": "Diario dei prompt e controllo.pdf",
+           "classi": "Per il docente",
+           "durata": 10,
+           "computer": "Con il proprio accesso"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Nessun alunno usa un chatbot da solo: bastano carta e matita, o lo mostra il docente. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "sintesi",
+     "titolo": "In sintesi",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Strumento",
+         "immagine": {
+          "file": "l5-quaderno-penne.jpg",
+          "descrizione": "Penne, gomma e mine sopra un quaderno a righe",
+          "libera": true,
+          "crediti": "Kanko*, CC BY 2.0"
+         },
+         "testo": "L'IA può alleggerire molte attività ripetitive: preparazione, materiali, comunicazioni."
+        },
+        {
+         "titolo": "NotebookLM",
+         "immagine": {
+          "file": "l5-sala-lettura.jpg",
+          "descrizione": "Una grande sala di lettura vista dall'alto",
+          "libera": true,
+          "crediti": "Paul Downey, CC BY 2.0"
+         },
+         "testo": "Oggi Gemini Notebook. Risponde sui documenti che carichiamo noi, e mostra la fonte."
+        },
+        {
+         "titolo": "Inclusione",
+         "immagine": {
+          "file": "l5-cuffie.jpg",
+          "descrizione": "Un paio di cuffie bianche",
+          "libera": true,
+          "crediti": "Timothy Takemoto, CC BY 2.0"
+         },
+         "testo": "Adattamenti in tempi ridotti, sempre verificati con PDP e PEI."
+        },
+        {
+         "titolo": "Privacy",
+         "immagine": {
+          "file": "l5-lucchetto.jpg",
+          "descrizione": "Un lucchetto chiude uno sportello rosso",
+          "libera": true,
+          "crediti": "allispossible.org.uk, CC BY 2.0",
+          "centro": "50% 75%"
+         },
+         "testo": "Nessun dato personale di studenti, famiglie, colleghi nei prompt. Mai."
+        },
+        {
+         "titolo": "Cornice ufficiale",
+         "immagine": {
+          "file": "l5-cartelle.jpg",
+          "descrizione": "Una fila di cartelle colorate piene di fogli",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
+         "testo": "DM 166/2025 e Legge 132/2025: linee guida e princìpi. Dal 2026 anche il DM 215."
+        },
+        {
+         "titolo": "Voce del docente",
+         "immagine": {
+          "file": "l5-maestra.jpg",
+          "descrizione": "Una docente scrive seduta alla cattedra",
+          "libera": true,
+          "crediti": "City of Vancouver Archives, CC BY 2.0",
+          "centro": "60% 40%"
+         },
+         "testo": "L'IA propone, il docente sceglie. Il giudizio professionale resta umano."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "L'IA ha scritto una bella scheda di storia. Qual è il primo passo?",
+         "risposte": [
+          {
+           "testo": "Chiedere all'IA se è tutto giusto",
+           "perche": "Tende a darsi ragione, o a scusarsi per errori che non ci sono. Non è un controllo."
+          },
+          {
+           "testo": "Verificare nomi, date e numeri su una fonte",
+           "perche": "Sono i punti in cui sbaglia più spesso, e in cui l'errore non si vede.",
+           "giusta": true
+          },
+          {
+           "testo": "Stamparla: si vede che è scritta bene",
+           "perche": "Scritta bene non vuol dire vera: il testo è plausibile, non verificato."
+          }
+         ]
+        },
+        {
+         "testo": "Quale richiesta protegge davvero l'alunno?",
+         "risposte": [
+          {
+           "testo": "«Scheda per M.B., 1ª C, con dislessia»",
+           "perche": "Le iniziali, la classe e la diagnosi insieme bastano a riconoscerlo."
+          },
+          {
+           "testo": "«Scheda per l'unico alunno ucraino della mia scuola»",
+           "perche": "Niente nome, ma tutti capiscono chi è."
+          },
+          {
+           "testo": "«Scheda per 11 anni: frasi brevi, caratteri grandi»",
+           "perche": "Dice come deve essere la scheda, non chi è l'alunno.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Gemini Notebook risponde con il numero di una fonte. Che cosa si fa?",
+         "risposte": [
+          {
+           "testo": "Si apre la fonte e si legge quel punto",
+           "perche": "È il suo vantaggio: il controllo richiede pochi secondi.",
+           "giusta": true
+          },
+          {
+           "testo": "Ci si fida: con i nostri documenti non sbaglia",
+           "perche": "Sbaglia meno, ma sbaglia: può riassumere male o unire due pezzi."
+          },
+          {
+           "testo": "Si chiede la conferma a ChatGPT",
+           "perche": "ChatGPT non ha i nostri documenti."
+          }
+         ]
+        },
+        {
+         "testo": "Un rilevatore dice: «Scritto dall'IA al 90%». Che cosa si può fare?",
+         "risposte": [
+          {
+           "testo": "Mettere un'insufficienza",
+           "perche": "La percentuale non è una prova, e il programma può sbagliare."
+          },
+          {
+           "testo": "Provare con altri due rilevatori",
+           "perche": "Possono sbagliare insieme: spesso guardano gli stessi indizi."
+          },
+          {
+           "testo": "Parlare con l'alunno del suo lavoro",
+           "perche": "Bozze, scelte, domande a voce: chi ha capito lo sa spiegare.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Quale di questi compiti resta sempre al docente?",
+         "risposte": [
+          {
+           "testo": "Proporre cinque agganci per una lezione",
+           "perche": "Può proporli l'IA. Il docente ne sceglie uno."
+          },
+          {
+           "testo": "Valutare gli alunni",
+           "perche": "È un uso ad alto rischio, e il voto è un giudizio professionale.",
+           "giusta": true
+          },
+          {
+           "testo": "Scrivere una griglia vuota",
+           "perche": "L'IA può prepararla: i criteri li decide il docente."
+          }
+         ]
+        },
+        {
+         "testo": "Siamo al quarto tentativo e la scheda non va. Meglio…",
+         "risposte": [
+          {
+           "testo": "cambiare approccio, o farla a mano",
+           "perche": "Oltre 3-4 tentativi il tempo risparmiato finisce.",
+           "giusta": true
+          },
+          {
+           "testo": "insistere fino al ventesimo",
+           "perche": "È la quarta trappola: costa più che farla a mano."
+          },
+          {
+           "testo": "usare la versione meno sbagliata",
+           "perche": "In classe non si porta un materiale che non convince."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video-attivita",
+     "titolo": "Risorse da aprire",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Per approfondire",
+         "voci": [
+          {
+           "titolo": "IA per gli insegnanti: un libro aperto",
+           "indirizzo": "https://aiopentext.itd.cnr.it/intelligenzaartificiale/",
+           "nota": "CNR, in italiano, gratuito. Si legge online o si scarica."
+          },
+          {
+           "titolo": "Le linee guida del Ministero (DM 166/2025)",
+           "indirizzo": "https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448",
+           "nota": "Il documento intero, da caricare in Gemini Notebook per provarlo."
+          },
+          {
+           "titolo": "Google AI per i docenti",
+           "indirizzo": "https://edu.google.com/intl/ALL_it/learning-center/google-ai-educator-series/",
+           "nota": "Brevi lezioni di Google sui suoi strumenti."
+          }
+         ]
+        },
+        {
+         "titolo": "Da provare",
+         "voci": [
+          {
+           "titolo": "Gemini Notebook",
+           "indirizzo": "https://notebooklm.google/",
+           "nota": "Con un account Google. Solo il docente."
+          },
+          {
+           "titolo": "PhET: uguaglianza di frazioni",
+           "indirizzo": "https://phet.colorado.edu/it/simulations/fractions-equality",
+           "nota": "Senza account e senza IA: ottima con la scheda delle frazioni."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Domande, dubbi, riflessioni?",
+       "prossima": "Etica, privacy e quadro normativo: bias, AI Act, casi reali, gestione delle politiche d'istituto.",
+       "immagine": {
+        "file": "l5-corridoio.jpg",
+        "descrizione": "Il corridoio luminoso di una scuola, con le scale a destra",
+        "libera": true,
+        "crediti": "Clemens v. Vogelsang, CC BY 2.0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

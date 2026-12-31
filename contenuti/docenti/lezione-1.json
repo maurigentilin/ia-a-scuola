@@ -34,7 +34,13 @@
      "slide": "1",
      "blocchi": [
       {
-       "tipo": "copertina"
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l1-aula-antica.jpg",
+        "descrizione": "Un'aula di una volta: banchi di legno, la lavagna, il sole dalle finestre",
+        "libera": true,
+        "crediti": "Tony Austin, CC BY 2.0"
+       }
       }
      ]
     },
@@ -44,7 +50,24 @@
      "slide": "2 e 3",
      "blocchi": [
       {
-       "tipo": "indiceLezioni"
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "indiceLezioni"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l1-cannocchiale.jpg",
+          "descrizione": "Un'isola lontana, vista dentro un cannocchiale",
+          "libera": true,
+          "crediti": "shellac, CC BY 2.0"
+         }
+        }
+       ]
       },
       {
        "tipo": "testo",
@@ -639,18 +662,42 @@
        "voci": [
         {
          "termine": "Algoritmo",
+         "immagine": {
+          "file": "l1-ricetta.jpg",
+          "descrizione": "Un libro di ricette aperto, tra aglio e pomodori",
+          "libera": true,
+          "crediti": "Crystal, CC BY 2.0"
+         },
          "testo": "Sequenza finita di istruzioni elementari, eseguibili da un computer, per risolvere un problema o produrre un risultato. **Come una ricetta.**"
         },
         {
          "termine": "Machine learning (ML)",
+         "immagine": {
+          "file": "l1-biglie.jpg",
+          "descrizione": "Decine di biglie di vetro, quasi tutte verdi",
+          "libera": true,
+          "crediti": "sean_hickin, CC BY 2.0"
+         },
          "testo": "Apprendimento automatico: tecniche con cui un sistema apprende dai dati, anziché seguire regole scritte da un programmatore."
         },
         {
          "termine": "Deep learning (DL)",
+         "immagine": {
+          "file": "l1-torta.jpg",
+          "descrizione": "Una fetta di torta a quattro strati",
+          "libera": true,
+          "crediti": "Heidi De Vries, CC BY 2.0"
+         },
          "testo": "Una parte del machine learning, basata su reti neurali profonde, cioè con molti strati. Imita, in modo semplificato, l'organizzazione dei neuroni nel cervello."
         },
         {
          "termine": "Reti neurali (NN)",
+         "immagine": {
+          "file": "l1-neuroni.jpg",
+          "descrizione": "Cellule nervose vere, colorate e viste al microscopio",
+          "libera": true,
+          "crediti": "NICHD, CC BY 2.0"
+         },
          "testo": "Modelli matematici composti da neuroni artificiali interconnessi. Sono la base di tutto il deep learning."
         }
        ]
@@ -671,18 +718,42 @@
        "voci": [
         {
          "termine": "LLM",
+         "immagine": {
+          "file": "l5-scaffali.jpg",
+          "descrizione": "Scaffali di una biblioteca",
+          "libera": true,
+          "crediti": "Ben Becker, CC BY 2.0"
+         },
          "testo": "Large Language Model: rete neurale di grandi dimensioni, addestrata su enormi quantità di testo per elaborare e generare il linguaggio. Per esempio GPT, Claude, Gemini."
         },
         {
          "termine": "IA generativa",
+         "immagine": {
+          "file": "l6-vasaio.jpg",
+          "descrizione": "Le mani di un vasaio su un vaso d'argilla",
+          "libera": true,
+          "crediti": "Walt Stoneburner, CC BY 2.0"
+         },
          "testo": "Sistemi capaci di produrre contenuti nuovi (testo, immagini, audio, video) a partire da una richiesta."
         },
         {
          "termine": "Prompt",
+         "immagine": {
+          "file": "l5-quaderno-penne.jpg",
+          "descrizione": "Un quaderno e alcune penne",
+          "libera": true,
+          "crediti": "Kanko*, CC BY 2.0"
+         },
          "testo": "L'istruzione che l'utente scrive all'IA. La qualità della risposta dipende molto da come è formulata."
         },
         {
          "termine": "Allucinazione",
+         "immagine": {
+          "file": "l5-finestra-dipinta.jpg",
+          "descrizione": "Una finestra con un paesaggio: è tutto dipinto sul muro",
+          "libera": true,
+          "crediti": "Stephane Mignon, CC BY 2.0"
+         },
          "testo": "Errore tipico degli LLM: informazioni plausibili ma **false**, con fatti, fonti o citazioni inventati. Va sempre verificato ciò che l'IA afferma."
         }
        ]
@@ -1614,6 +1685,12 @@
        "voci": [
         {
          "cifra": "Sentenze inventate",
+         "immagine": {
+          "file": "l1-libri-legge.jpg",
+          "descrizione": "Una fila di vecchi libri di leggi",
+          "libera": true,
+          "crediti": "umjanedoan, CC BY 2.0"
+         },
          "testo": "Firenze, marzo 2025. Negli atti di una causa ci sono sentenze della Cassazione che non esistono. Secondo l'avvocato le aveva cercate una collaboratrice, con ChatGPT.",
          "fonti": [
           {
@@ -1628,6 +1705,12 @@
         },
         {
          "cifra": "45%",
+         "immagine": {
+          "file": "l1-edicola.jpg",
+          "descrizione": "Un'edicola piena di giornali",
+          "libera": true,
+          "crediti": "Ernie, CC BY 2.0"
+         },
          "testo": "Le risposte dei chatbot sulle notizie con almeno un problema importante. Ne hanno controllate 2.709 i giornalisti di 22 radio e TV pubbliche, in 18 Paesi.",
          "fonti": [
           {
@@ -1638,6 +1721,12 @@
         },
         {
          "cifra": "5 milioni di euro",
+         "immagine": {
+          "file": "l1-monete.jpg",
+          "descrizione": "Un mucchio di monete",
+          "libera": true,
+          "crediti": "Jason Rogers, CC BY 2.0"
+         },
          "testo": "La multa del Garante alla società di Replika, un «amico virtuale». Usava i dati personali senza una base legale e non controllava l'età. C'è un ricorso, ancora aperto.",
          "fonti": [
           {
@@ -1648,6 +1737,12 @@
         },
         {
          "cifra": "Da 1 a 5 anni",
+         "immagine": {
+          "file": "l6-martelletto.jpg",
+          "descrizione": "Il martelletto di un giudice",
+          "libera": true,
+          "crediti": "jkbeitz, CC BY 2.0"
+         },
          "testo": "La pena per chi danneggia una persona diffondendo, senza il suo consenso, immagini o voci false fatte con l'IA. A Rimini, a ottobre 2026, è stato denunciato un minorenne per dei falsi nudi.",
          "fonti": [
           {
@@ -1660,7 +1755,8 @@
           }
          ]
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -2304,7 +2400,13 @@
        "tipo": "chiusura",
        "titolo": "Grazie!",
        "testo": "Domande, dubbi, riflessioni?",
-       "prossima": "Come si addestra un'Intelligenza Artificiale. Tre amici, un leopardo e una rete neurale da costruire insieme."
+       "prossima": "Come si addestra un'Intelligenza Artificiale. Tre amici, un leopardo e una rete neurale da costruire insieme.",
+       "immagine": {
+        "file": "l1-leopardo.jpg",
+        "descrizione": "Un leopardo tra l'erba",
+        "libera": true,
+        "crediti": "Ricky Wright, CC BY 2.0"
+       }
       }
      ]
     }

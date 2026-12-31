@@ -37,7 +37,13 @@
      "slide": "1",
      "blocchi": [
       {
-       "tipo": "copertina"
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l4-pittore.jpg",
+        "descrizione": "In un museo, una persona fotografa il quadro sul cavalletto",
+        "libera": true,
+        "crediti": "kimdokhac, CC BY 2.0"
+       }
       }
      ]
     },
@@ -46,18 +52,35 @@
      "titolo": "Tre domande per cominciare",
      "blocchi": [
       {
-       "tipo": "passi",
-       "grande": true,
-       "copri": true,
-       "voci": [
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
         {
-         "testo": "Chi ha già creato un'immagine con l'IA? Per fare che cosa?"
-        },
+         "tipo": "passi",
+         "grande": true,
+         "copri": true,
+         "voci": [
+          {
+           "testo": "Chi ha già creato un'immagine con l'IA? Per fare che cosa?"
+          },
+          {
+           "testo": "Chi ha ascoltato una voce artificiale e se n'è accorto solo dopo?"
+          },
+          {
+           "testo": "Una foto è ancora una prova?"
+          }
+         ]
+        }
+       ],
+       "destra": [
         {
-         "testo": "Chi ha ascoltato una voce artificiale e se n'è accorto solo dopo?"
-        },
-        {
-         "testo": "Una foto è ancora una prova?"
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l4-polaroid.jpg",
+          "descrizione": "Una macchina fotografica istantanea, con una foto appena uscita",
+          "libera": true,
+          "crediti": "mjeshenton, CC BY 2.0"
+         }
         }
        ]
       },
@@ -82,25 +105,50 @@
        "voci": [
         {
          "titolo": "Capire",
-         "testo": "Come l'IA generativa produce immagini, audio e video.",
-         "segno": "cervello"
+         "segno": "cervello",
+         "immagine": {
+          "file": "l4-ingranaggi.jpg",
+          "descrizione": "Tre ingranaggi che girano insieme",
+          "libera": true,
+          "crediti": "Steve Cavers, CC BY 2.0"
+         },
+         "testo": "Come l'IA generativa produce immagini, audio e video."
         },
         {
          "titolo": "Provare",
-         "testo": "Strumenti pratici che si possono usare anche in classe.",
-         "segno": "tocca"
+         "segno": "tocca",
+         "immagine": {
+          "file": "l4-attrezzi.jpg",
+          "descrizione": "Due valigette aperte, piene di attrezzi",
+          "libera": true,
+          "crediti": "Stephen Shirley, CC BY 2.0"
+         },
+         "testo": "Strumenti pratici che si possono usare anche in classe."
         },
         {
          "titolo": "Riconoscere",
-         "testo": "I contenuti creati con l'IA e i [[deepfake]] nel quotidiano.",
-         "segno": "occhio"
+         "segno": "occhio",
+         "immagine": {
+          "file": "l5-lente.jpg",
+          "descrizione": "Una lente d'ingrandimento",
+          "libera": true,
+          "crediti": "Siri Hardeland, CC BY 2.0"
+         },
+         "testo": "I contenuti creati con l'IA e i [[deepfake]] nel quotidiano."
         },
         {
          "titolo": "Riflettere",
-         "testo": "Su responsabilità, diritti d'autore e implicazioni educative.",
-         "segno": "bilancia"
+         "segno": "bilancia",
+         "immagine": {
+          "file": "l7-panchina.jpg",
+          "descrizione": "Una panchina vuota davanti al mare",
+          "libera": true,
+          "crediti": "Ken Banks, CC BY 2.0"
+         },
+         "testo": "Su responsabilità, diritti d'autore e implicazioni educative."
         }
-       ]
+       ],
+       "fianco": true
       }
      ]
     }
@@ -397,28 +445,53 @@
         {
          "etichetta": "Integrati negli LLM",
          "titolo": "ChatGPT, Gemini",
+         "immagine": {
+          "file": "l7-telefono-tavolo.jpg",
+          "descrizione": "Un telefono appoggiato su un tavolo",
+          "libera": true,
+          "crediti": "Calgary Reviews, CC BY 2.0"
+         },
          "testo": "Pratici per l'uso quotidiano. Qualità in costante miglioramento.",
          "nota": "Gratis, con un limite di immagini. Claude per ora fa schemi e grafici, non foto."
         },
         {
          "etichetta": "Specializzato",
          "titolo": "Midjourney",
+         "immagine": {
+          "file": "l4-punte.jpg",
+          "descrizione": "Punte di matite colorate, viste da vicino",
+          "libera": true,
+          "crediti": "Paul Tomlin, CC BY 2.0"
+         },
          "testo": "Storicamente il più «artistico». Comunità su Discord molto attiva.",
          "nota": "Solo a pagamento, da 10 dollari al mese."
         },
         {
          "etichetta": "Di Adobe",
          "titolo": "Adobe Firefly",
+         "immagine": {
+          "file": "l4-forbici.jpg",
+          "descrizione": "Tante forbici colorate",
+          "libera": true,
+          "crediti": "Hans Kylberg, CC BY 2.0"
+         },
          "testo": "Integrato con Photoshop. Addestrato su immagini con licenza: uso commerciale più sicuro.",
          "nota": "Gratis con pochi crediti. La sicurezza vale per i modelli di Adobe, non per quelli di altre aziende."
         },
         {
          "etichetta": "Open source",
          "titolo": "Stable Diffusion, Flux",
+         "immagine": {
+          "file": "l4-circuito.jpg",
+          "descrizione": "I chip sulla scheda di un computer",
+          "libera": true,
+          "crediti": "Michael Mayer, CC BY 2.0"
+         },
          "testo": "Si possono installare sul proprio computer. Massima personalizzazione, richiede competenze.",
          "nota": "Gratis, ma serve un computer potente."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "riquadro",
@@ -503,16 +576,29 @@
         {
          "etichetta": "Musica",
          "titolo": "Suno, Udio",
+         "immagine": {
+          "file": "l4-pianoforte.jpg",
+          "descrizione": "I tasti di un vecchio pianoforte",
+          "libera": true,
+          "crediti": "eflon, CC BY 2.0"
+         },
          "testo": "Generano canzoni complete (musica, testo, voce) da una breve descrizione. Stili, lingue e tonalità a scelta.\n**Usi:** musica di sottofondo per un video, jingle per un progetto, esempi per le lezioni di musica.",
          "nota": "Suno gratis: in tutto 7 canzoni da scaricare, solo per uso personale. Udio dal 2025 non permette più di scaricarle."
         },
         {
          "etichetta": "Voce",
          "titolo": "ElevenLabs, Gemini Notebook",
+         "immagine": {
+          "file": "l5-microfono.jpg",
+          "descrizione": "Un microfono",
+          "libera": true,
+          "crediti": "Matthew Keefe, CC BY 2.0"
+         },
          "testo": "Trasformano un testo in voce naturale, anche in italiano. Alcuni [[clonano una voce|Clonazione della voce]] esistente, con il consenso.\n**Usi:** audiolibri di brani propri, podcast didattici, supporto per studenti con DSA.",
          "nota": "ElevenLabs: da 18 anni, gratis circa 10 minuti al mese. Gemini Notebook è il nuovo nome di NotebookLM: il podcast si chiama Audio Overview."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "riquadro",
@@ -532,6 +618,12 @@
        "voci": [
         {
          "cifra": "10 secondi",
+         "immagine": {
+          "file": "l4-musicassette.jpg",
+          "descrizione": "Vecchie musicassette",
+          "libera": true,
+          "crediti": "Official GDC, CC BY 2.0"
+         },
          "testo": "Bastano per copiare una voce. Un messaggio vocale è più lungo. Per un risultato migliore ne servono uno o due minuti.",
          "fonti": [
           {
@@ -542,6 +634,12 @@
         },
         {
          "cifra": "Febbraio 2025",
+         "immagine": {
+          "file": "l4-telefono-nero.jpg",
+          "descrizione": "Un vecchio telefono nero con il disco",
+          "libera": true,
+          "crediti": "Berit Watkin, CC BY 2.0"
+         },
          "testo": "Alcuni imprenditori italiani ricevono una telefonata: sembra la voce del ministro della Difesa, e chiede soldi. Era una truffa.",
          "fonti": [
           {
@@ -552,9 +650,16 @@
         },
         {
          "cifra": "Una parola",
+         "immagine": {
+          "file": "l6-combinazione.jpg",
+          "descrizione": "Un lucchetto a combinazione",
+          "libera": true,
+          "crediti": "rjp, CC BY 2.0"
+         },
          "testo": "Decisa in famiglia, a voce, e mai scritta. Se una telefonata chiede soldi o segreti, si chiede la parola. Oppure si chiude e si richiama il numero che si conosce."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -614,7 +719,7 @@
    "pagine": [
     {
      "id": "docente",
-     "titolo": "Che cosa può fare un docente con questi strumenti",
+     "titolo": "Che cosa può fare un docente con questi strumenti (1/2)",
      "slide": "8",
      "blocchi": [
       {
@@ -623,33 +728,82 @@
       },
       {
        "tipo": "schede",
-       "colonne": 3,
        "voci": [
         {
          "titolo": "Illustrazioni didattiche",
+         "immagine": {
+          "file": "l4-matite.jpg",
+          "descrizione": "Un mazzo di matite colorate",
+          "libera": true,
+          "crediti": "Roberto Verzo, CC BY 2.0"
+         },
          "testo": "Immagini per slide, schede e mappe concettuali, su misura per la propria materia."
         },
         {
          "titolo": "Personaggi storici",
+         "immagine": {
+          "file": "l4-busto.jpg",
+          "descrizione": "Il busto di un uomo con la barba, in un museo",
+          "libera": true,
+          "crediti": "Jim, the Photographer, CC BY 2.0"
+         },
          "testo": "«Volti» plausibili per epoche o contesti di cui non esistono ritratti reali. Dicendo sempre che sono immaginati."
         },
         {
          "titolo": "Audiolibri e podcast",
+         "immagine": {
+          "file": "l5-cuffie.jpg",
+          "descrizione": "Un paio di cuffie",
+          "libera": true,
+          "crediti": "Timothy Takemoto, CC BY 2.0"
+         },
          "testo": "Testi trasformati in audio, per studenti con DSA o per il ripasso a casa."
-        },
+        }
+       ],
+       "grandi": true
+      }
+     ]
+    },
+    {
+     "id": "docente-seguito",
+     "titolo": "Che cosa può fare un docente con questi strumenti (2/2)",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
         {
          "titolo": "Video introduttivi",
+         "immagine": {
+          "file": "l4-bobina.jpg",
+          "descrizione": "La bobina di una pellicola",
+          "libera": true,
+          "crediti": "Sally Hunter, CC BY 2.0"
+         },
          "testo": "Brevi clip animate per introdurre un argomento o accompagnare una verifica."
         },
         {
          "titolo": "Esempi di stile",
+         "immagine": {
+          "file": "l4-acquerello.jpg",
+          "descrizione": "Un uccello disegnato a china e acquerello",
+          "libera": true,
+          "crediti": "Paul K, CC BY 2.0"
+         },
          "testo": "La differenza tra un disegno e un acquerello, tra un haiku e un sonetto."
         },
         {
          "titolo": "Cura dell'inclusione",
+         "immagine": {
+          "file": "l4-lingua-segni.jpg",
+          "descrizione": "Tre mani: tre gesti della lingua dei segni americana",
+          "libera": true,
+          "crediti": "daBinsi, CC BY 2.0"
+         },
          "testo": "Materiali in più lingue, semplificazioni, voce naturale per chi ha difficoltà di lettura."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -677,17 +831,36 @@
        "voci": [
         {
          "titolo": "Tecnici",
+         "immagine": {
+          "file": "l3-mani-legno.jpg",
+          "descrizione": "Cinque mani di legno, ognuna con un gesto diverso",
+          "libera": true,
+          "crediti": "Nan Palmero, CC BY 2.0"
+         },
          "testo": "Mani con 6 dita, scritte illeggibili, anatomie strane.\nNei video, coerenza imperfetta tra un fotogramma e l'altro.\nLa stessa persona è difficile da mantenere uguale in più scene."
         },
         {
          "titolo": "Diritti",
+         "immagine": {
+          "file": "l4-fumetti.jpg",
+          "descrizione": "Gli scaffali di un negozio di fumetti",
+          "libera": true,
+          "crediti": "lilibethjanuary, CC BY 2.0"
+         },
          "testo": "Modelli addestrati anche su immagini protette dal diritto d'autore.\nNew York Times contro OpenAI: causa sui testi, ancora aperta.\nAdobe Firefly è l'opzione più sicura per l'uso commerciale."
         },
         {
          "titolo": "Etici",
+         "immagine": {
+          "file": "l4-manichini.jpg",
+          "descrizione": "Una vetrina con i manichini tutti uguali",
+          "libera": true,
+          "crediti": "Kristine Paulus, CC BY 2.0"
+         },
          "testo": "Stereotipi di genere, etnia, professione ([[bias|Bias nei dati]]).\nDeepfake non consensuali.\nImpatto sull'ambiente: ogni generazione consuma energia."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "riquadro",
@@ -756,22 +929,52 @@
        "voci": [
         {
          "termine": "La legge italiana",
+         "immagine": {
+          "file": "l1-libri-legge.jpg",
+          "descrizione": "Una fila di vecchi libri di leggi",
+          "libera": true,
+          "crediti": "umjanedoan, CC BY 2.0"
+         },
          "testo": "Protegge le opere dell'ingegno umano, anche create con l'aiuto dell'IA, *se nascono dal lavoro intellettuale dell'autore*. Quanto lavoro serve? La legge non lo dice."
         },
         {
          "termine": "Le condizioni del servizio",
+         "immagine": {
+          "file": "l4-firma.jpg",
+          "descrizione": "Una mano firma un libro",
+          "libera": true,
+          "crediti": "Monterey Public Library, CC BY 2.0"
+         },
          "testo": "Ogni programma ha le sue: qualcuno permette solo l'uso personale. Si leggono prima di pubblicare."
         },
         {
          "termine": "Gli altri autori",
+         "immagine": {
+          "file": "l4-tavolozza.jpg",
+          "descrizione": "Una vecchia tavolozza, con un quadro dipinto sopra",
+          "libera": true,
+          "crediti": "Boston Public Library, CC BY 2.0"
+         },
          "testo": "Personaggi dei cartoni, marchi, stile di un artista vivente: meglio non chiederli."
         },
         {
          "termine": "Le persone vere",
+         "immagine": {
+          "file": "l4-cornice.jpg",
+          "descrizione": "Una cornice senza foto",
+          "libera": true,
+          "crediti": "lkonstanski, CC BY 2.0"
+         },
          "testo": "Mai caricare la foto di un alunno o di un collega per modificarla."
         },
         {
          "termine": "La trasparenza",
+         "immagine": {
+          "file": "l4-adesivo.jpg",
+          "descrizione": "Un adesivo su un giornale avverte, in inglese: «Attenzione, articolo copiato»",
+          "libera": true,
+          "crediti": "Michael Reuter, CC BY 2.0"
+         },
          "testo": "Sotto l'immagine si scrive: «Immagine creata con l'IA», e con quale programma."
         }
        ]
@@ -905,6 +1108,12 @@
         {
          "etichetta": "2023",
          "titolo": "Provincia di Latina",
+         "immagine": {
+          "file": "l6-banchi.jpg",
+          "descrizione": "I banchi di un'aula",
+          "libera": true,
+          "crediti": "Tony Austin, CC BY 2.0"
+         },
          "testo": "Scuola media. Con l'app «BikiniOff» alcuni ragazzi creano foto false di compagne di 13 anni e di una docente. Le immagini della professoressa finiscono su siti pornografici.",
          "fonti": [
           {
@@ -916,6 +1125,12 @@
         {
          "etichetta": "2025",
          "titolo": "Roma",
+         "immagine": {
+          "file": "l7-armadietti.jpg",
+          "descrizione": "Una fila di armadietti in un corridoio",
+          "libera": true,
+          "crediti": "SickestFame, CC BY 2.0"
+         },
          "testo": "Uno studente di liceo crea deepfake a sfondo sessuale di compagne e docenti. Denuncia e 15 giorni di sospensione: per le vittime non basta.",
          "fonti": [
           {
@@ -927,6 +1142,12 @@
         {
          "etichetta": "2026",
          "titolo": "Provincia di Ferrara",
+         "immagine": {
+          "file": "l7-telefono-tavolo.jpg",
+          "descrizione": "Un telefono appoggiato su un tavolo",
+          "libera": true,
+          "crediti": "Calgary Reviews, CC BY 2.0"
+         },
          "testo": "Alcuni studenti prendono la foto di una compagna da Instagram, la modificano e la diffondono nelle chat. Lei lo dice subito. Identificati e segnalati all'autorità giudiziaria.",
          "fonti": [
           {
@@ -935,7 +1156,8 @@
           }
          ]
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "idea",
@@ -1091,35 +1313,44 @@
        "voci": [
         {
          "titolo": "Watermark visibili",
+         "immagine": {
+          "file": "l4-timbri.jpg",
+          "descrizione": "I timbri su un passaporto",
+          "libera": true,
+          "crediti": "Darren Foreman, CC BY 2.0"
+         },
          "testo": "Loghi o marchi sopra l'immagine o il video. *Facili da togliere*, ma avvisano subito.",
          "nota": "Esempio: il logo «Veo» nei video di Google."
         },
         {
          "titolo": "Watermark invisibili",
+         "immagine": {
+          "file": "l4-banconote.jpg",
+          "descrizione": "Due banconote da 5 euro",
+          "libera": true,
+          "crediti": "Sean MacEntee, CC BY 2.0"
+         },
          "testo": "Modifiche impercettibili nei pixel o nei suoni. *Le trova solo un programma apposito.*",
          "nota": "Esempio: [[SynthID|Filigrana digitale]] di Google DeepMind, in tutto ciò che crea Gemini. Dal 2026 lo usa anche OpenAI."
         },
         {
          "titolo": "Metadati C2PA",
+         "immagine": {
+          "file": "l4-vasetti.jpg",
+          "descrizione": "Vasetti con l'etichetta",
+          "libera": true,
+          "crediti": "May Race, CC BY 2.0"
+         },
          "testo": "Uno standard internazionale, «[[Content Credentials]]»: l'*etichetta degli ingredienti* di un'immagine. Chi l'ha fatta, con che cosa, quando.",
          "nota": "Adottato da Adobe, OpenAI, Microsoft, Sony, BBC."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
-       "tipo": "collegamenti",
-       "gruppi": [
-        {
-         "titolo": "Strumento utile in classe: analizza un'immagine sospetta",
-         "voci": [
-          {
-           "titolo": "contentcredentials.org/verify",
-           "indirizzo": "https://contentcredentials.org/verify",
-           "nota": "Si carica l'immagine: se c'è un'etichetta, la mostra. In inglese."
-          }
-         ]
-        }
-       ]
+       "tipo": "riquadro",
+       "titolo": "Strumento utile in classe: analizza un'immagine sospetta",
+       "testo": "[contentcredentials.org/verify](https://contentcredentials.org/verify). Si carica l'immagine: se c'è un'etichetta, la mostra. In inglese."
       }
      ]
     },
@@ -1212,7 +1443,7 @@
     },
     {
      "id": "guardare",
-     "titolo": "Insegnare a guardare: indicatori pratici",
+     "titolo": "Insegnare a guardare: indicatori pratici (1/2)",
      "slide": "13",
      "blocchi": [
       {
@@ -1221,33 +1452,82 @@
       },
       {
        "tipo": "schede",
-       "colonne": 3,
        "voci": [
         {
          "titolo": "Mani e dita",
+         "immagine": {
+          "file": "l4-mano.jpg",
+          "descrizione": "Una mano aperta",
+          "libera": true,
+          "crediti": "Saroj Regmi, CC BY 2.0"
+         },
          "testo": "Numero scorretto, posizioni innaturali."
         },
         {
          "titolo": "Testi e scritte",
+         "immagine": {
+          "file": "l4-insegna.jpg",
+          "descrizione": "L'insegna di un ristorante",
+          "libera": true,
+          "crediti": "VasenkaPhotography, CC BY 2.0"
+         },
          "testo": "Lettere casuali, parole inventate."
         },
         {
          "titolo": "Orecchini, occhiali",
+         "immagine": {
+          "file": "l4-orecchini.jpg",
+          "descrizione": "Un paio di orecchini uguali",
+          "libera": true,
+          "crediti": "Alden Chadwick, CC BY 2.0"
+         },
          "testo": "Asimmetrie, dettagli che non combaciano."
-        },
+        }
+       ],
+       "grandi": true
+      }
+     ]
+    },
+    {
+     "id": "guardare-seguito",
+     "titolo": "Insegnare a guardare: indicatori pratici (2/2)",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "voci": [
         {
          "titolo": "Luci e ombre",
+         "immagine": {
+          "file": "l4-ombre.jpg",
+          "descrizione": "Due ombre lunghe su un prato",
+          "libera": true,
+          "crediti": "BenGrantham, CC BY 2.0"
+         },
          "testo": "Direzioni incoerenti, riflessi sbagliati."
         },
         {
          "titolo": "Sguardo",
+         "immagine": {
+          "file": "l4-occhio.jpg",
+          "descrizione": "Un occhio visto da vicino",
+          "libera": true,
+          "crediti": "Brian Wright, CC BY 2.0"
+         },
          "testo": "Pupille con forma strana, sguardo «vuoto»."
         },
         {
          "titolo": "Sfondo",
+         "immagine": {
+          "file": "l4-luci.jpg",
+          "descrizione": "Luci sfocate sullo sfondo",
+          "libera": true,
+          "crediti": "{ pranav }, CC BY 2.0"
+         },
          "testo": "Linee curve, oggetti deformati ai bordi."
         }
-       ]
+       ],
+       "grandi": true
       },
       {
        "tipo": "riquadro",
@@ -1612,25 +1892,50 @@
        "voci": [
         {
          "titolo": "L'IA genera",
-         "testo": "Immagini, audio e video da semplici descrizioni testuali, con qualità in costante crescita.",
-         "segno": "figura"
+         "segno": "figura",
+         "immagine": {
+          "file": "l4-tavolozza.jpg",
+          "descrizione": "Una vecchia tavolozza, con un quadro dipinto sopra",
+          "libera": true,
+          "crediti": "Boston Public Library, CC BY 2.0"
+         },
+         "testo": "Immagini, audio e video da semplici descrizioni testuali, con qualità in costante crescita."
         },
         {
          "titolo": "Usi didattici",
-         "testo": "Esistono e sono concreti, ma servono criterio professionale, attenzione al copyright e ai limiti tecnici.",
-         "segno": "scuola"
+         "segno": "scuola",
+         "immagine": {
+          "file": "l4-matite.jpg",
+          "descrizione": "Un mazzo di matite colorate",
+          "libera": true,
+          "crediti": "Roberto Verzo, CC BY 2.0"
+         },
+         "testo": "Esistono e sono concreti, ma servono criterio professionale, attenzione al copyright e ai limiti tecnici."
         },
         {
          "titolo": "Deepfake",
-         "testo": "Un rischio reale anche per le scuole italiane: dal 2025 la diffusione dannosa è reato (Legge 132/2025).",
-         "segno": "attenzione"
+         "segno": "attenzione",
+         "immagine": {
+          "file": "l3-maschere.jpg",
+          "descrizione": "Maschere di carnevale, tutte diverse",
+          "libera": true,
+          "crediti": "Lee & Chantelle McArthur, CC BY 2.0"
+         },
+         "testo": "Un rischio reale anche per le scuole italiane: dal 2025 la diffusione dannosa è reato (Legge 132/2025)."
         },
         {
          "titolo": "Riconoscere",
-         "testo": "Watermark, metadati C2PA e indicatori visivi fanno parte della media literacy del docente di oggi: *saper leggere le immagini*, non solo i testi.",
-         "segno": "occhio"
+         "segno": "occhio",
+         "immagine": {
+          "file": "l5-lente.jpg",
+          "descrizione": "Una lente d'ingrandimento",
+          "libera": true,
+          "crediti": "Siri Hardeland, CC BY 2.0"
+         },
+         "testo": "Watermark, metadati C2PA e indicatori visivi fanno parte della media literacy del docente di oggi: *saper leggere le immagini*, non solo i testi."
         }
-       ]
+       ],
+       "fianco": true
       }
      ]
     },
@@ -1796,7 +2101,13 @@
        "tipo": "chiusura",
        "titolo": "Grazie!",
        "testo": "Domande, dubbi, riflessioni?",
-       "prossima": "L'IA come strumento per il lavoro del docente: preparare lezioni e materiali, inclusione, Gemini Notebook."
+       "prossima": "L'IA come strumento per il lavoro del docente: preparare lezioni e materiali, inclusione, Gemini Notebook.",
+       "immagine": {
+        "file": "l5-scrivania-sera.jpg",
+        "descrizione": "Una scrivania di sera, con un foglio e una penna",
+        "libera": true,
+        "crediti": "Kim Schuster, CC BY 2.0"
+       }
       }
      ]
     }

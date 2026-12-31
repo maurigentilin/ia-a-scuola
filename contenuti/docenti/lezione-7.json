@@ -1,0 +1,2378 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Stampare per ogni docente il foglio della lettera e la busta. Portare forbici e colla."
+  },
+  {
+   "testo": "Provare le due attività con i cursori: i quattro scenari e il conto dell'energia."
+  },
+  {
+   "testo": "Cercare quanti idraulici, infermieri, tecnici mancano nella propria provincia: i bollettini Excelsior sono gratuiti."
+  },
+  {
+   "testo": "Ricontrollare i numeri su energia, investimenti e modelli: cambiano ogni anno."
+  },
+  {
+   "testo": "Il quiz finale riprende tutte le lezioni: 7 minuti in più. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "La lettera si scrive a casa: in aula si leggono solo i quattro spunti. Nelle attività con i casi ne bastano quattro."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "IA, società e futuro",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l7-sfera.jpg",
+        "descrizione": "Una sfera di vetro tra le nuvole: dentro si vede un paesaggio, con il cielo e gli alberi",
+        "libera": true,
+        "crediti": "Pete G, CC BY 2.0"
+       }
+      }
+     ]
+    },
+    {
+     "id": "esploreremo",
+     "titolo": "Cosa esploreremo, con quale prospettiva",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Lezione di chiusura del corso. Allarghiamo lo sguardo dal «come uso questo strumento» al *«in che mondo stiamo entrando»*."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Lavoro e professioni",
+         "immagine": {
+          "file": "l7-saldatore.jpg",
+          "descrizione": "Una persona con la maschera salda un pezzo di metallo, tra le scintille",
+          "libera": true,
+          "crediti": "Julian Carvajal, CC BY 2.0"
+         },
+         "testo": "Cosa dicono i dati OCSE e WEF sul futuro dell'occupazione."
+        },
+        {
+         "titolo": "Ambiente",
+         "immagine": {
+          "file": "l7-tralicci.jpg",
+          "descrizione": "Due tralicci dell'alta tensione contro il cielo della sera",
+          "libera": true,
+          "crediti": "Chad Cooper, CC BY 2.0"
+         },
+         "testo": "Energia, acqua, emissioni: l'impronta ecologica dell'IA."
+        },
+        {
+         "titolo": "Geopolitica",
+         "immagine": {
+          "file": "l7-mappamondo.jpg",
+          "descrizione": "Un vecchio mappamondo visto da vicino: la costa della Cina e l'isola di Taiwan",
+          "libera": true,
+          "crediti": "gadgetdude, CC BY 2.0"
+         },
+         "testo": "USA, Cina, UE: tre approcci radicalmente diversi."
+        },
+        {
+         "titolo": "Frontiere e ruolo educativo",
+         "immagine": {
+          "file": "l7-aula.jpg",
+          "descrizione": "Un'aula vuota, con i banchi in ordine e la lavagna",
+          "libera": true,
+          "crediti": "Vincent Li, CC BY 2.0"
+         },
+         "testo": "Innovazioni in arrivo e il ruolo del docente."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Prospettiva: dati e scenari di fonti autorevoli (OCSE, WEF, IEA). *Cautela sugli scenari speculativi.*",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "fatto-o-previsione",
+     "titolo": "Fatto, previsione o scenario?",
+     "slide": "2",
+     "tempo": 2,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Oggi parliamo di futuro. Prima di tutto serve sapere *che tipo di frase* stiamo leggendo."
+      },
+      {
+       "tipo": "smista",
+       "altro": "Quasi: guardiamo il verbo, e chi lo dice.",
+       "gruppi": [
+        {
+         "id": "fat",
+         "titolo": "Fatto",
+         "testo": "È successo e si può controllare"
+        },
+        {
+         "id": "pre",
+         "titolo": "Previsione",
+         "testo": "Qualcuno calcola che cosa è probabile"
+        },
+        {
+         "id": "sce",
+         "titolo": "Scenario",
+         "testo": "Che cosa succederebbe, se…"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "«Nel 2026 usa l'IA il 29,5% delle imprese italiane con almeno 10 addetti»",
+         "breve": "Imprese italiane: 29,5%",
+         "segno": "percento",
+         "gruppo": "fat",
+         "perche": "Lo ha contato l'ISTAT. Un anno prima erano il 16,4%. [ISTAT, 2026](https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/)"
+        },
+        {
+         "testo": "«Nel 2030 i data center consumeranno 950 terawattora»",
+         "breve": "Data center nel 2030",
+         "segno": "corrente",
+         "gruppo": "pre",
+         "perche": "È un calcolo dell'Agenzia internazionale dell'energia. Tra un anno può cambiare: è già successo."
+        },
+        {
+         "testo": "«Se le persone non sono preparate, cresceranno le tensioni sociali»",
+         "breve": "Se non siamo preparati…",
+         "segno": "domanda",
+         "gruppo": "sce",
+         "perche": "C'è un *se*. Uno scenario non dice che cosa accadrà: aiuta a prepararsi."
+        },
+        {
+         "testo": "«L'IA sostituirà gli insegnanti entro dieci anni»",
+         "breve": "Via gli insegnanti in 10 anni",
+         "segno": "docenti",
+         "gruppo": "pre",
+         "perche": "È una previsione, e senza dati: chi lo dice? Su che cosa si basa? Vedremo una frase molto simile, detta nel 2016."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il lavoro",
+   "minuti": 24,
+   "pagine": [
+    {
+     "id": "lavoro",
+     "titolo": "Lavoro: cosa cambia (più che cosa scompare)",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Le proiezioni più solide indicano *trasformazione, non sostituzione di massa*. L'IA cambia le mansioni, più che i lavoratori."
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "cifra": "40%",
+         "parte": 40,
+         "testo": "delle competenze richieste cambieranno entro il 2030.",
+         "nota": "39%, per l'esattezza.",
+         "fonti": [
+          {
+           "testo": "WEF, Future of Jobs, 2025",
+           "indirizzo": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/chapter-2-skills-outlook/"
+          }
+         ]
+        },
+        {
+         "cifra": "28%",
+         "parte": 28,
+         "testo": "dei posti di lavoro OCSE è ad alto rischio di automazione.",
+         "nota": "27% nel rapporto del 2023.",
+         "fonti": [
+          {
+           "testo": "OCSE, 2023",
+           "indirizzo": "https://uk.finance.yahoo.com/news/ai-revolution-puts-skilled-jobs-173349410.html"
+          }
+         ]
+        },
+        {
+         "cifra": "63%",
+         "parte": 63,
+         "testo": "dei datori di lavoro è frenato dalla mancanza di competenze.",
+         "fonti": [
+          {
+           "testo": "WEF, Future of Jobs, 2025",
+           "indirizzo": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/chapter-2-skills-outlook/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "*Da tenere d'occhio: i più giovani.* Negli Stati Uniti, tra i 22 e i 25 anni, il lavoro nelle professioni più esposte all'IA è sceso di circa il 16% rispetto alle altre. Il perché è ancora discusso. [AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf)"
+      }
+     ]
+    },
+    {
+     "id": "compiti",
+     "titolo": "Un'idraulica al lavoro: chi fa che cosa?",
+     "slide": "3",
+     "natura": "esempio",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Un lavoro è fatto di *tanti compiti*: l'IA ne cambia alcuni, non tutti. Ecco sette momenti di una giornata."
+      },
+      {
+       "tipo": "smista",
+       "altro": "Si può discutere. Ecco un altro modo di vederlo.",
+       "gruppi": [
+        {
+         "id": "mac",
+         "titolo": "Può farlo la macchina",
+         "testo": "Ripetitivo, con regole chiare"
+        },
+        {
+         "id": "ins",
+         "titolo": "Meglio insieme",
+         "testo": "L'IA propone, la persona decide"
+        },
+        {
+         "id": "per",
+         "titolo": "Resta alla persona",
+         "testo": "Mani, fiducia, responsabilità"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Mettere in ordine le visite della giornata per fare meno strada",
+         "breve": "Il giro delle visite",
+         "segno": "mondo",
+         "gruppo": "mac",
+         "perche": "È un calcolo: i navigatori lo fanno già."
+        },
+        {
+         "testo": "Saldare un tubo dietro un mobile, in poco spazio",
+         "breve": "La saldatura nello spazio stretto",
+         "segno": "fiamma",
+         "gruppo": "per",
+         "perche": "Ogni casa è diversa: per un robot è difficilissimo."
+        },
+        {
+         "testo": "Riconoscere un vecchio pezzo da una fotografia",
+         "breve": "Il pezzo da riconoscere",
+         "segno": "foto",
+         "gruppo": "ins",
+         "perche": "L'IA propone tre risposte. Chi conosce il mestiere sceglie quella giusta."
+        },
+        {
+         "testo": "Scrivere il preventivo per il cliente",
+         "breve": "Il preventivo",
+         "segno": "calcoli",
+         "gruppo": "ins",
+         "perche": "La bozza si fa in un minuto. Prezzi e firma sono di chi risponde del lavoro."
+        },
+        {
+         "testo": "Spiegare con calma a una persona anziana che cosa si è rotto",
+         "breve": "Spiegare che cosa si è rotto",
+         "segno": "voce",
+         "gruppo": "per",
+         "perche": "Qui si vende fiducia, non un tubo."
+        },
+        {
+         "testo": "Ordinare i pezzi che stanno per finire",
+         "breve": "L'ordine dei pezzi",
+         "segno": "archivio",
+         "gruppo": "mac",
+         "perche": "Sotto una certa quantità, l'ordine parte da solo."
+        },
+        {
+         "testo": "Decidere se conviene riparare la caldaia o cambiarla",
+         "breve": "Riparare o cambiare?",
+         "segno": "bilancia",
+         "gruppo": "ins",
+         "perche": "I numeri li fa la macchina. Ma contano anche le abitudini e i soldi di chi ci abita."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "meno-esposti",
+     "titolo": "Lavori meno esposti: che cosa hanno in comune",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Quelli che richiedono *fisicità, relazione umana, giudizio etico, cura*. Tra i meno automatizzabili ci sono l'insegnamento, la cura e i mestieri tecnici manuali."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Fisicità",
+         "immagine": {
+          "file": "l7-ponteggio.jpg",
+          "descrizione": "Operai su un ponteggio sospeso, davanti alla facciata di un palazzo in costruzione",
+          "libera": true,
+          "crediti": "Ron Cogswell, CC BY 2.0"
+         },
+         "testo": "Agricoltura, edilizia, consegne: tra i lavori che cresceranno di più. In Italia *8 idraulici su 10* sono difficili da trovare.",
+         "fonti": [
+          {
+           "testo": "WEF, 2025",
+           "indirizzo": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/"
+          },
+          {
+           "testo": "Excelsior, 2026",
+           "indirizzo": "https://www.italiaoggi.it/economia-e-politica/lavoro-5-9-milioni-di-assunzioni-ma-una-figura-su-due-e-introvabile-ecco-i-profili-piu-richiesti-f90mvmy6"
+          }
+         ]
+        },
+        {
+         "titolo": "Cura",
+         "immagine": {
+          "file": "l7-divisa.jpg",
+          "descrizione": "Una persona con la divisa blu da infermiera",
+          "libera": true,
+          "crediti": "Isle of Man Government, CC BY 2.0",
+          "centro": "50% 35%"
+         },
+         "testo": "Infermieri, assistenti, educatori: anche qui i posti di lavoro sono in crescita.",
+         "fonti": [
+          {
+           "testo": "WEF, 2025",
+           "indirizzo": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/"
+          }
+         ]
+        },
+        {
+         "titolo": "Relazione",
+         "immagine": {
+          "file": "l7-panchina.jpg",
+          "descrizione": "Una panchina vuota davanti al mare",
+          "libera": true,
+          "crediti": "Ken Banks, CC BY 2.0"
+         },
+         "testo": "Insegnare, ascoltare, convincere. Tra i lavori in crescita ci sono gli insegnanti della secondaria.",
+         "fonti": [
+          {
+           "testo": "WEF, 2025",
+           "indirizzo": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/"
+          }
+         ]
+        },
+        {
+         "titolo": "Giudizio etico",
+         "immagine": {
+          "file": "l6-cartelli.jpg",
+          "descrizione": "Un vecchio palo con molti cartelli stradali, ognuno in una direzione",
+          "libera": true,
+          "crediti": "Ruth Hartnup, CC BY 2.0"
+         },
+         "testo": "Decidere quando la regola non basta. E poi *rispondere della decisione*: una macchina non può farlo."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quali di queste quattro cose ci sono, ogni giorno, nel lavoro di un docente?"
+      }
+     ]
+    },
+    {
+     "id": "scenari",
+     "titolo": "Quattro scenari possibili al 2030",
+     "slide": "4",
+     "natura": "esempio",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "scenari",
+       "titolo": "Due domande, quattro scenari",
+       "testo": "Il World Economic Forum *non fa una previsione unica*. Presenta quattro scenari plausibili: dipendono da quanto corre l'IA e da quanto le persone sono preparate.\nMuovere i due cursori: dove siamo, secondo voi?",
+       "assi": {
+        "verticale": "Quanto corre l'IA?",
+        "basso": "Piano",
+        "alto": "Veloce",
+        "orizzontale": "Le persone sono preparate?",
+        "sinistra": "Poco",
+        "destra": "Molto"
+       },
+       "voci": [
+        {
+         "titolo": "Progresso super­caricato",
+         "sotto": "Supercharged Progress",
+         "segno": "cresce",
+         "alto": true,
+         "destra": true,
+         "testo": "L'IA aumenta produttività e innovazione. Nuovi ruoli nascono in fretta, ma *protezione sociale ed etica restano indietro*.",
+         "scuola": "Che cosa serve per imparare da capo tre o quattro volte nella vita?"
+        },
+        {
+         "titolo": "Cambia­mento positivo",
+         "sotto": "Co-Pilot Economy",
+         "segno": "docenti",
+         "destra": true,
+         "testo": "L'IA *aumenta i lavoratori invece di sostituirli*. Investimenti in formazione, competenze umane valorizzate, transizione equa.",
+         "scuola": "Quali capacità umane coltiviamo già, senza chiamarle così?"
+        },
+        {
+         "titolo": "Stagnazione disuguale",
+         "sotto": "Stalled Progress",
+         "segno": "pausa",
+         "testo": "L'IA cresce piano, per limiti tecnici o perché pochi la sanno usare. *Si allarga la distanza* tra chi ha accesso e chi no.",
+         "scuola": "Chi, nella nostra classe, non ha un computer o una connessione a casa?"
+        },
+        {
+         "titolo": "Frattura sociale",
+         "sotto": "The Age of Displacement",
+         "segno": "attenzione",
+         "alto": true,
+         "testo": "Il lavoro è sostituito in fretta, senza politiche che accompagnino. *Disoccupazione, tensioni politiche e sociali*.",
+         "scuola": "Chi resterebbe indietro per primo, tra i nostri alunni?"
+        }
+       ],
+       "nota": "[WEF, «Four Futures for Jobs», gennaio 2026](https://www.weforum.org/stories/2026/01/four-ways-ai-impact-job-markets)"
+      }
+     ]
+    },
+    {
+     "id": "frasi",
+     "titolo": "Dieci frasi sul futuro: da dire o da evitare?",
+     "slide": "5",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Chi oggi è in prima media comincerà a lavorare intorno al *2032-2034*. Che cosa serve? Che cosa non promettere?"
+      },
+      {
+       "tipo": "smista",
+       "altro": "Rileggiamola: promette qualcosa che nessuno sa?",
+       "gruppi": [
+        {
+         "id": "si",
+         "titolo": "Da coltivare",
+         "testo": "Serve in qualunque futuro"
+        },
+        {
+         "id": "no",
+         "titolo": "Da evitare",
+         "testo": "Nessuno può saperlo, o fa danni"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "«Prima di crederci, che domanda faresti a questa risposta?»",
+         "breve": "Pensiero critico e buone domande",
+         "segno": "domanda",
+         "gruppo": "si",
+         "perche": "*Pensiero critico e capacità di porre buone domande.*"
+        },
+        {
+         "testo": "«Lascia perdere le lingue: tra poco i traduttori non serviranno più»",
+         "breve": "Previsioni nette sui lavori che «scompariranno»",
+         "segno": "lingue",
+         "gruppo": "no",
+         "perche": "*Predizioni nette su quali professioni «scompariranno».* La prossima pagina racconta come è andata una volta."
+        },
+        {
+         "testo": "«Questo programma non lo conosco. Lo impariamo insieme?»",
+         "breve": "Adattabilità: imparare a imparare",
+         "segno": "ripeti",
+         "gruppo": "si",
+         "perche": "*Adattabilità: imparare a imparare.* E si insegna con l'esempio."
+        },
+        {
+         "testo": "«Tranquilli: ci penserà l'IA a risolvere il problema del clima»",
+         "breve": "Iperottimismo: «risolverà tutto»",
+         "segno": "sole",
+         "gruppo": "no",
+         "perche": "*Iperottimismo tecnologico.* L'IA può aiutare, ma consuma anche energia: tra poco facciamo i conti."
+        },
+        {
+         "testo": "«Marco è rimasto solo: chi lavora con lui?»",
+         "breve": "Competenze relazionali e di cura",
+         "segno": "cuore",
+         "gruppo": "si",
+         "perche": "*Competenze relazionali e di cura.* Sono anche quelle dei lavori in crescita."
+        },
+        {
+         "testo": "«Ormai è inutile studiare: farà tutto una macchina»",
+         "breve": "Catastrofismo paralizzante",
+         "segno": "attenzione",
+         "gruppo": "no",
+         "perche": "*Catastrofismo paralizzante.* Chi ci crede smette di provare."
+        },
+        {
+         "testo": "«Hai tre fonti diverse: fanne una cosa tua»",
+         "breve": "Creatività e capacità di sintesi",
+         "segno": "matita",
+         "gruppo": "si",
+         "perche": "*Creatività e capacità di sintesi.*"
+        },
+        {
+         "testo": "«Ho letto un articolo: fate tutti informatica»",
+         "breve": "Consigli di carriera da un solo articolo",
+         "segno": "testo",
+         "gruppo": "no",
+         "perche": "*Consigli di carriera basati su singoli articoli.* Proprio i programmatori più giovani, negli Stati Uniti, oggi trovano meno lavoro."
+        },
+        {
+         "testo": "«Vediamo come funziona, e dove sbaglia»",
+         "breve": "Alfabetizzazione all'IA",
+         "segno": "cervello",
+         "gruppo": "si",
+         "perche": "*Alfabetizzazione all'IA:* sapere come funziona, quando usarla, quando no."
+        },
+        {
+         "testo": "«L'idraulico? Lo faranno i robot»",
+         "breve": "Trascurare i mestieri tecnici e manuali",
+         "segno": "mano",
+         "gruppo": "no",
+         "perche": "*Trascurare i mestieri tecnici e manuali.* Nel 2026 le imprese italiane faticano a trovare 79 idraulici su 100. [Excelsior](https://www.italiaoggi.it/economia-e-politica/lavoro-5-9-milioni-di-assunzioni-ma-una-figura-su-due-e-introvabile-ecco-i-profili-piu-richiesti-f90mvmy6)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "radiologi",
+     "titolo": "«Smettete di formare radiologi»: come è andata",
+     "slide": "5",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l7-radiografia.jpg",
+          "descrizione": "La radiografia di una mano",
+          "libera": true,
+          "crediti": "Rahim Packir Saibo, CC BY 2.0"
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "2016. La previsione",
+           "testo": "Geoffrey Hinton, uno dei padri delle reti neurali: tra 5 o 10 anni l'IA sarà più brava. *Inutile formare altri radiologi.*"
+          },
+          {
+           "termine": "2026. I fatti",
+           "testo": "Negli USA i radiologi sono il 10% in più, e *ne mancano ancora*."
+          },
+          {
+           "termine": "Perché ha sbagliato",
+           "testo": "Leggere un'immagine è *un compito*, non tutto il lavoro. Poi c'è chi parla con il paziente, decide e firma."
+          },
+          {
+           "termine": "Che cosa dice oggi",
+           "testo": "Hinton ha precisato: parlava solo dell'analisi delle immagini. [Fortune, 2026](https://fortune.com/2026/05/04/godfather-of-ai-geoffrey-hinton-radiologists-future-of-work-tech-ai-job-anxiety/)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "*Succede anche alle aziende.* Nel 2024 Klarna annuncia: «la nostra IA fa il lavoro di 700 operatori». Nel 2025 torna ad assumere persone: la qualità non bastava. [Bloomberg, 2025](https://thestar.com.my/tech/tech-news/2025/05/08/klarna-rethinks-ai-cost-cutting-plan-with-call-for-real-people)"
+      }
+     ]
+    },
+    {
+     "id": "domanda-alunno",
+     "titolo": "«Prof, perché devo studiare?»: che cosa rispondete?",
+     "slide": "5",
+     "natura": "esempio",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "dialogo",
+       "domanda": "Quale risposta apre un discorso, invece di chiuderlo?",
+       "voci": [
+        {
+         "chi": "Un alunno di seconda",
+         "dice": "«Prof, tra dieci anni farà tutto l'IA. Perché devo studiare?»",
+         "immagine": {
+          "file": "l7-armadietti.jpg",
+          "descrizione": "Una fila di armadietti rossi in un corridoio",
+          "libera": true,
+          "crediti": "SickestFame, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«Perché giovedì c'è la verifica.»",
+           "effetto": "La classe ride. Ma la domanda era seria, e resta lì."
+          },
+          {
+           "testo": "«Per capire quando ti sta dicendo una sciocchezza. Proviamo?»",
+           "giusta": true,
+           "effetto": "Si apre il chatbot sulla LIM, e si cerca un errore su un argomento appena studiato. Chi ha studiato lo trova."
+          },
+          {
+           "testo": "«Non ti preoccupare: non cambierà niente.»",
+           "effetto": "Non ci crede nessuno. E la volta dopo non chiederà più."
+          }
+         ],
+         "punto": "Per controllare una risposta bisogna sapere qualcosa. È il motivo migliore per studiare."
+        },
+        {
+         "chi": "Un'alunna di terza",
+         "dice": "«Volevo fare la grafica. Mia madre dice che ormai è inutile.»",
+         "immagine": {
+          "file": "l5-lampadina.jpg",
+          "descrizione": "Una lampadina accesa contro il cielo",
+          "libera": true,
+          "crediti": "Olga Reznik, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«Tua madre ha ragione: meglio informatica.»",
+           "effetto": "Un consiglio per la vita, basato su una previsione. Come quella sui radiologi."
+          },
+          {
+           "testo": "«Segui i tuoi sogni, vedrai!»",
+           "effetto": "Fa piacere sentirlo. Ma non aiuta a scegliere."
+          },
+          {
+           "testo": "«Che cosa fa una grafica, in una giornata? Cerchiamolo.»",
+           "giusta": true,
+           "effetto": "Si dividono i compiti: quelli che cambiano, quelli che restano. E si scopre che cosa le piace davvero."
+          }
+         ],
+         "punto": "Dal nome di un lavoro ai suoi compiti: la domanda diventa utile."
+        },
+        {
+         "chi": "Un papà, al colloquio",
+         "dice": "«Il professionale? I lavori manuali li faranno i robot.»",
+         "immagine": {
+          "file": "l7-caldaia.jpg",
+          "descrizione": "Un impianto di riscaldamento, con la caldaia, i tubi e due serbatoi",
+          "libera": true,
+          "crediti": "Bryn Pinzgauer, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«Guardiamo i dati della nostra zona. E che cosa gli piace.»",
+           "giusta": true,
+           "effetto": "In Italia, nel 2026, 79 idraulici su 100 sono difficili da trovare. Il papà non lo sapeva."
+          },
+          {
+           "testo": "«Ha ragione: il liceo è più sicuro.»",
+           "effetto": "Nessun dato lo dice. E per quel ragazzo potrebbe essere la scelta sbagliata."
+          },
+          {
+           "testo": "«Non sono cose che riguardano la scuola.»",
+           "effetto": "L'orientamento è compito della scuola: almeno 30 ore all'anno, anche in prima media."
+          }
+         ],
+         "punto": "Un dato e una domanda, prima di un consiglio."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alfabetizzazione",
+     "titolo": "L'alfabetizzazione all'IA ha una mappa",
+     "slide": "5",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Dal 2026 c'è un quadro della Commissione europea e dell'OCSE, dalla primaria: *19 competenze, quattro ambiti*. [In italiano](https://ailiteracyframework.org/pdfs/framework_pdf/AILF_it.pdf)"
+      },
+      {
+       "tipo": "schede",
+       "voci": [
+        {
+         "titolo": "Interagire con l'IA",
+         "segno": "chat",
+         "testo": "Riconoscerla. Decidere se una risposta si accetta, si corregge o si rifiuta.",
+         "esempio": "«Usa l'IA o no?» Si classificano gli oggetti di casa."
+        },
+        {
+         "titolo": "Creare con l'IA",
+         "segno": "matita",
+         "testo": "Usarla per trovare idee e avere un parere. Rispettando gli autori.",
+         "esempio": "Una storia illustrata: che cosa ha deciso l'IA, che cosa noi?"
+        },
+        {
+         "titolo": "Gestire l'IA",
+         "segno": "bilancia",
+         "testo": "Decidere *se* usarla, e per quale parte. Controllare mentre si lavora.",
+         "esempio": "In tre: questo compito a chi lo diamo? Perché?"
+        },
+        {
+         "titolo": "Plasmare l'IA",
+         "segno": "dati",
+         "testo": "Capire come è costruita, provarla, dire come migliorarla.",
+         "esempio": "Si allena un modello con le nostre foto. Dove sbaglia?"
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Che cosa cambia da noi",
+       "testo": "Nel 2029 PISA misurerà anche questo ([Commissione UE](https://education.ec.europa.eu/node/3537)). Con le nuove Indicazioni nazionali l'informatica entra alla primaria; alla secondaria la insegna soprattutto il docente di Tecnologia ([Tecnica della Scuola](https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-informatica-alla-primaria-alle-medie-affidata-al-docente-di-tecnologia))."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "L'ambiente",
+   "minuti": 15,
+   "pagine": [
+    {
+     "id": "impronta",
+     "titolo": "L'impronta ecologica dell'IA",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "I [[data center]] alimentano l'IA, ma consumano enormi quantità di energia e acqua. È un tema sempre più centrale nel dibattito pubblico."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l7-data-center.svg",
+          "descrizione": "Schema di un data center: entrano elettricità e acqua, escono calore, vapore e, se l'elettricità viene da gas o carbone, anidride carbonica",
+          "libera": true,
+          "adatta": "intera"
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Energia",
+           "testo": "Un data center tipico per l'IA consuma elettricità come *100.000 famiglie*. I più grandi in costruzione, venti volte tanto. [IEA, 2025](https://www.iea.org/reports/energy-and-ai/executive-summary)"
+          },
+          {
+           "termine": "Acqua",
+           "testo": "Fino a 5 milioni di galloni al giorno, circa *19 milioni di litri*, per raffreddare un solo grande data center: come una città di 10-50 mila abitanti. [EESI, 2025](https://www.eesi.org/articles/view/data-centers-and-water-consumption)"
+          },
+          {
+           "termine": "Crescita",
+           "testo": "Nel mondo 485 terawattora nel 2025, *950 nel 2030*: il doppio in cinque anni. [IEA, 2026](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "crescita",
+     "titolo": "Più efficiente, eppure consuma di più",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "barre",
+         "titolo": "Elettricità per i data center, nel mondo (terawattora)",
+         "voci": [
+          {
+           "nome": "2024",
+           "valore": 415
+          },
+          {
+           "nome": "2025",
+           "valore": 485
+          },
+          {
+           "nome": "2030 (stima)",
+           "valore": 950,
+           "forte": true
+          }
+         ],
+         "massimo": 1000,
+         "nota": "Tutta l'Italia, in un anno, ne usa circa 300. Fonti: [IEA, 2025](https://www.iea.org/reports/energy-and-ai/executive-summary) e [2026](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Nel mondo",
+           "testo": "L'1,5% dell'elettricità nel 2024. Circa il 3% nel 2030."
+          },
+          {
+           "termine": "In Italia",
+           "testo": "262 data center, quasi metà in Lombardia. Usano il 2% dell'elettricità del Paese. [ItaliaOggi, novembre 2026](https://www.italiaoggi.it/economia-e-politica/data-center-262-attivi-in-italia-quanta-energia-consumano-e-quali-sono-le-regole-finora-i8nyn1bt)"
+          },
+          {
+           "termine": "Una buona notizia",
+           "testo": "Lo stesso compito costa sempre meno energia: ogni anno, secondo l'IEA, almeno dieci volte meno."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Se ogni risposta costa meno, perché il totale cresce?",
+       "risposta": "È l'effetto rimbalzo: se costa meno, ne chiediamo di più, e più pesanti: video, agenti. Con le automobili è successo lo stesso: motori migliori, più strada."
+      }
+     ]
+    },
+    {
+     "id": "soluzioni",
+     "titolo": "Soluzioni che stanno emergendo",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Il calore scalda le case",
+         "immagine": {
+          "file": "l7-tubature.jpg",
+          "descrizione": "Grossi tubi colorati di un impianto, con valvole e manometri",
+          "libera": true,
+          "crediti": "dogolaca, CC BY 2.0"
+         },
+         "testo": "A *Brescia*, dal 2025, il calore dei computer entra nella rete di teleriscaldamento: a progetto finito, 1.350 appartamenti. A Milano un progetto simile è previsto per 1.250 famiglie.",
+         "fonti": [
+          {
+           "testo": "Il Sole 24 Ore, 2025",
+           "indirizzo": "https://en.ilsole24ore.com/art/a2a-inaugurates-qarnot-data-centre-with-heat-recovery-AHIU8mOB"
+          },
+          {
+           "testo": "DCD",
+           "indirizzo": "https://datacenterdynamics.com/en/news/retelit-to-use-waste-heat-from-milan-data-center-to-warm-1250-homes"
+          }
+         ]
+        },
+        {
+         "titolo": "L'acqua gira in circolo",
+         "immagine": {
+          "file": "l7-diga.jpg",
+          "descrizione": "L'acqua scende da una piccola diga di pietra",
+          "libera": true,
+          "crediti": "Charles D P Miller, CC BY 2.0"
+         },
+         "testo": "Nei circuiti chiusi la stessa acqua si usa più volte, anche riciclata: fino al *70% di acqua potabile in meno*.",
+         "fonti": [
+          {
+           "testo": "EESI, 2025",
+           "indirizzo": "https://www.eesi.org/articles/view/data-centers-and-water-consumption"
+          }
+         ]
+        },
+        {
+         "titolo": "Energia rinnovabile",
+         "immagine": {
+          "file": "l7-pannelli.jpg",
+          "descrizione": "Una lunga fila di pannelli solari in un prato",
+          "libera": true,
+          "crediti": "dirvish, CC BY 2.0"
+         },
+         "testo": "Nel 2025 le aziende tecnologiche hanno firmato circa il *40% dei contratti* con cui le imprese comprano energia rinnovabile.",
+         "fonti": [
+          {
+           "testo": "IEA, 2026",
+           "indirizzo": "https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Bastano?",
+       "risposta": "Aiutano, ma non da sole: se i consumi raddoppiano, una parte dell'energia verrà ancora da gas e carbone."
+      }
+     ]
+    },
+    {
+     "id": "confronti",
+     "titolo": "Quattro confronti famosi, controllati",
+     "slide": "7",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Cosa costa, davvero, una conversazione con l'IA? Ecco da dove vengono i confronti, e *che cosa sappiamo oggi*."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "1 domanda",
+         "titolo": "≈ 10 ricerche",
+         "immagine": {
+          "file": "l5-lente.jpg",
+          "descrizione": "Una lente d'ingrandimento su un foglio con una tabella",
+          "libera": true,
+          "crediti": "Siri Hardeland, CC BY 2.0"
+         },
+         "testo": "Ricerche con Google, stima del 2023. Oggi una domanda breve vale 0,3 wattora: *una ricerca*. Con i modelli che «ragionano», anche 20.",
+         "fonti": [
+          {
+           "testo": "Epoch AI, 2025",
+           "indirizzo": "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use"
+          },
+          {
+           "testo": "AI Index 2026",
+           "indirizzo": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf"
+          }
+         ]
+        },
+        {
+         "etichetta": "1 immagine",
+         "titolo": "≈ uno smartphone",
+         "immagine": {
+          "file": "l7-telefono-tavolo.jpg",
+          "descrizione": "Uno smartphone acceso su un tavolo",
+          "libera": true,
+          "crediti": "Calgary Reviews, CC BY 2.0"
+         },
+         "testo": "Era la prima versione dello studio. Quella corretta: *mezza ricarica* nel caso peggiore, in media un ottavo.",
+         "fonti": [
+          {
+           "testo": "Luccioni e altri, 2024",
+           "indirizzo": "https://arxiv.org/pdf/2311.16863"
+          }
+         ]
+        },
+        {
+         "etichetta": "20-50 messaggi",
+         "titolo": "≈ ½ litro d'acqua",
+         "immagine": {
+          "file": "l6-caraffa.jpg",
+          "descrizione": "Una caraffa di vetro trasparente su fondo nero",
+          "libera": true,
+          "crediti": "Eric.Ray, CC BY 2.0"
+         },
+         "testo": "Con GPT-3, *10-50 risposte*, compresa l'acqua per l'elettricità. Google dichiara 0,26 ml, ma conta solo i suoi impianti.",
+         "fonti": [
+          {
+           "testo": "Li e altri, 2025",
+           "indirizzo": "https://arxiv.org/html/2304.03271v5"
+          },
+          {
+           "testo": "Google, 2025",
+           "indirizzo": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+          }
+         ]
+        },
+        {
+         "etichetta": "Addestrare GPT-4",
+         "titolo": "≈ 100 famiglie",
+         "immagine": {
+          "file": "l7-finestre.jpg",
+          "descrizione": "Due palazzi di notte, con alcune finestre accese",
+          "libera": true,
+          "crediti": "zobaken, CC BY 2.0"
+         },
+         "testo": "È il conto di GPT-3, con 120 famiglie *americane*. Per GPT-4 si stimano 50 gigawattora: *18.500 famiglie italiane*.",
+         "fonti": [
+          {
+           "testo": "MIT, 2025",
+           "indirizzo": "https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117"
+          },
+          {
+           "testo": "MIT TR, 2025",
+           "indirizzo": "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Sono *ordini di grandezza*: le aziende pubblicano pochi dati. Una famiglia italiana usa circa 2.700 kilowattora all'anno.",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "energia",
+     "titolo": "Quanta energia costa? Facciamo i conti",
+     "slide": "7",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "energia",
+       "richieste": [
+        {
+         "nome": "domande brevi",
+         "wh": 0.3,
+         "massimo": 30
+        },
+        {
+         "nome": "domande difficili",
+         "wh": 22,
+         "massimo": 20
+        },
+        {
+         "nome": "immagini",
+         "wh": 2.9,
+         "massimo": 20
+        },
+        {
+         "nome": "video di 5 secondi",
+         "wh": 944,
+         "massimo": 5
+        }
+       ],
+       "confronti": [
+        {
+         "nome": "ricariche di smartphone",
+         "wh": 22,
+         "segno": "telefono"
+        },
+        {
+         "nome": "minuti di tv (100 watt)",
+         "wh": 1.6667,
+         "segno": "televisore"
+        },
+        {
+         "nome": "minuti di forno (2.000 watt)",
+         "wh": 33.333,
+         "segno": "forno"
+        },
+        {
+         "nome": "giorni di corrente di una famiglia",
+         "wh": 7397,
+         "segno": "casa"
+        }
+       ],
+       "prezzo": 0.3163,
+       "voci": [
+        {
+         "titolo": "Dieci domande brevi",
+         "testo": "Per esempio: «Spiegami la fotosintesi». *Quasi niente*: due minuti di tv.\nIl *wattora* (Wh) misura l'energia: una lampadina da 10 watt ne usa 10 in un'ora.",
+         "quante": "10, 0, 0, 0",
+         "persone": 1
+        },
+        {
+         "titolo": "Dieci domande difficili",
+         "testo": "Alcuni modelli «ragionano»: prima di rispondere scrivono molti appunti che non vediamo.\nStesso numero di domande, *settanta volte più energia*.",
+         "quante": "0, 10, 0, 0",
+         "persone": 1
+        },
+        {
+         "titolo": "Dieci immagini",
+         "testo": "Meno di quanto si legge in giro: poco più di una ricarica dello smartphone.",
+         "quante": "0, 0, 10, 0",
+         "persone": 1
+        },
+        {
+         "titolo": "Un video di cinque secondi",
+         "testo": "Uno solo. Mezz'ora di forno.\n*È qui che il conto cambia davvero.*",
+         "quante": "0, 0, 0, 1",
+         "persone": 1
+        },
+        {
+         "titolo": "Tutta la classe",
+         "testo": "24 alunni, cinque domande e un'immagine a testa: un'ora di televisore.\nOra aggiungere *un video a testa*: che cosa succede?",
+         "quante": "5, 0, 1, 0",
+         "persone": 24
+        }
+       ],
+       "nota": "Stime 2024-2026: [domande](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use), [domande difficili](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf), [immagini](https://arxiv.org/pdf/2311.16863), [video](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/). [Prezzo: ARERA, luglio 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/Aggiornamento_Maggior_Tutela_III_trimestre_2026.pdf)."
+      }
+     ]
+    },
+    {
+     "id": "quando-serve",
+     "titolo": "L'IA serve? Otto richieste",
+     "slide": "7",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "In classe: *non servono divieti, ma consapevolezza*. L'IA si usa quando aggiunge valore."
+      },
+      {
+       "tipo": "smista",
+       "altro": "Si può fare, ma c'è un modo più leggero.",
+       "gruppi": [
+        {
+         "id": "sen",
+         "titolo": "Si fa senza",
+         "testo": "Testa, libro, matita"
+        },
+        {
+         "id": "ric",
+         "titolo": "Basta una ricerca",
+         "testo": "E si vede chi lo dice"
+        },
+        {
+         "id": "ia",
+         "titolo": "Qui l'IA aggiunge valore",
+         "testo": "Poi si controlla"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Quanto fa 18 per 7?",
+         "breve": "18 × 7",
+         "segno": "calcoli",
+         "gruppo": "sen",
+         "perche": "A mente, o con la calcolatrice. Un chatbot è un modo molto costoso di fare una moltiplicazione."
+        },
+        {
+         "testo": "A che ora apre il museo, domani?",
+         "breve": "L'orario del museo",
+         "segno": "orologio",
+         "gruppo": "ric",
+         "perche": "Sul sito del museo. Un chatbot può inventarlo."
+        },
+        {
+         "testo": "Lo stesso testo di storia, in tre livelli di difficoltà",
+         "breve": "Un testo, tre livelli",
+         "segno": "testo",
+         "gruppo": "ia",
+         "perche": "Fa risparmiare tempo e aiuta chi ha difficoltà. Poi si rilegge."
+        },
+        {
+         "testo": "Un disegno per decorare la scheda",
+         "breve": "La decorazione della scheda",
+         "segno": "foto",
+         "gruppo": "sen",
+         "perche": "Il disegno di un alunno, o niente. Non deve spiegare nulla."
+        },
+        {
+         "testo": "Qual è la capitale dell'Australia?",
+         "breve": "La capitale dell'Australia",
+         "segno": "mondo",
+         "gruppo": "ric",
+         "perche": "Un atlante o una ricerca. (È Canberra.)"
+        },
+        {
+         "testo": "Dieci domande di ripasso, a partire dal nostro testo",
+         "breve": "Domande di ripasso",
+         "segno": "domanda",
+         "gruppo": "ia",
+         "perche": "Parte da un materiale nostro: gli errori si trovano in fretta."
+        },
+        {
+         "testo": "Un breve video per dire «Buone vacanze» alla classe",
+         "breve": "Il video di auguri",
+         "segno": "pellicola",
+         "gruppo": "sen",
+         "perche": "Mezz'ora di forno per cinque secondi. Meglio un saluto."
+        },
+        {
+         "testo": "Capire perché un programma scritto in classe non parte",
+         "breve": "Il programma che non parte",
+         "segno": "macchina",
+         "gruppo": "ia",
+         "perche": "Trova l'errore e lo spiega. Se poi si chiede il perché, si impara."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La geopolitica",
+   "minuti": 13,
+   "pagine": [
+    {
+     "id": "tre-approcci",
+     "titolo": "Geopolitica dell'IA: tre approcci, tre filosofie",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una sintesi diffusa tra gli analisti: *«Gli USA innovano, la Cina applica su scala, l'UE regola»*."
+      },
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "Guidati dal mercato",
+         "titolo": "Stati Uniti",
+         "immagine": {
+          "file": "l7-usa.jpg",
+          "descrizione": "Un grande ponte di ferro con la bandiera degli Stati Uniti",
+          "libera": true,
+          "crediti": "Anthony Quintano, CC BY 2.0",
+          "centro": "50% 55%"
+         },
+         "testo": "*Punti di forza:* capitale, talenti, modelli avanzati. Nel 2025, 286 miliardi di dollari privati.\n*Fragilità:* potere in poche aziende, regole leggere e frammentate.",
+         "fonti": [
+          {
+           "testo": "AI Index 2026",
+           "indirizzo": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf"
+          },
+          {
+           "testo": "DLA Piper",
+           "indirizzo": "https://www.dlapiper.com/en-it/insights/publications/2025/12/new-executive-order-aims-to-preempt-state-ai-regulation"
+          }
+         ]
+        },
+        {
+         "etichetta": "Guidata dallo Stato",
+         "titolo": "Cina",
+         "immagine": {
+          "file": "l7-cina.jpg",
+          "descrizione": "La bandiera della Repubblica popolare cinese",
+          "libera": true,
+          "crediti": "Philip Jägenstedt, CC BY 2.0"
+         },
+         "testo": "*Punti di forza:* scala industriale, applicazioni concrete, modelli aperti, 50 standard nazionali.\n*Fragilità:* pochi chip avanzati, sorveglianza e controllo politico.",
+         "fonti": [
+          {
+           "testo": "Governo cinese, 2024",
+           "indirizzo": "https://english.www.gov.cn/news/202407/02/content_WS668403b6c6d0868f4e8e8c85.html"
+          }
+         ]
+        },
+        {
+         "etichetta": "Basata sui diritti",
+         "titolo": "Unione europea",
+         "immagine": {
+          "file": "l6-bandiera.jpg",
+          "descrizione": "La bandiera dell'Unione europea nel vento",
+          "libera": true,
+          "crediti": "R/DV/RS, CC BY 2.0",
+          "centro": "50% 40%"
+         },
+         "testo": "*Punti di forza:* il quadro giuridico più avanzato (AI Act), tutela di diritti e privacy.\n*Fragilità:* investimenti privati 14 volte sotto gli USA, pochi modelli propri.",
+         "fonti": [
+          {
+           "testo": "AI Index 2026",
+           "indirizzo": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf"
+          },
+          {
+           "testo": "Euronews, 2026",
+           "indirizzo": "https://www.euronews.com/my-europe/2026/01/27/the-ai-race-can-europe-catch-up-to-the-us-and-china"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "La frase è comoda. Che cosa lascia fuori?",
+       "risposta": "Che anche la Cina ha regole severe. E che senza l'Europa i chip migliori non si fanno."
+      }
+     ]
+    },
+    {
+     "id": "scuole-mondo",
+     "titolo": "E a scuola? Quattro Paesi, quattro scelte",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "Prima i docenti",
+         "titolo": "Estonia",
+         "immagine": {
+          "file": "l7-tallinn.jpg",
+          "descrizione": "I tetti rossi e i campanili di Tallinn, in Estonia",
+          "libera": true,
+          "crediti": "Enrico, CC BY 2.0"
+         },
+         "testo": "Dal 2025 l'IA è nelle classi dei sedicenni: 20.000 studenti e 5.000 docenti formati. Ai più piccoli, per ora, *niente*: si studia se fa bene.",
+         "fonti": [
+          {
+           "testo": "Eurydice, 2026",
+           "indirizzo": "https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education"
+          }
+         ]
+        },
+        {
+         "etichetta": "Si insegna a tutti",
+         "titolo": "Cina",
+         "immagine": {
+          "file": "l7-pechino.jpg",
+          "descrizione": "La Città Proibita a Pechino, con molti visitatori",
+          "libera": true,
+          "crediti": "Dave Proffer, CC BY 2.0"
+         },
+         "testo": "A Pechino almeno 8 ore di IA per tutte le classi, dalla primaria. Ma alla primaria *vietato usare da soli* i programmi che scrivono testi liberi.",
+         "fonti": [
+          {
+           "testo": "China Daily, 2025",
+           "indirizzo": "https://govt.chinadaily.com.cn/s/202510/21/WS694a49c7498e368550339296/beijing-makes-ai-education-compulsory-in-public-schools.html"
+          },
+          {
+           "testo": "Ministero, 2025",
+           "indirizzo": "https://cset.georgetown.edu/wp-content/uploads/t0646_education_GenAI_use_guide_EN.pdf"
+          }
+         ]
+        },
+        {
+         "etichetta": "Avanti e indietro",
+         "titolo": "Corea del Sud",
+         "immagine": {
+          "file": "l5-libri.jpg",
+          "descrizione": "Pile di vecchi libri su un tavolo",
+          "libera": true,
+          "crediti": "Brian Turner, CC BY 2.0"
+         },
+         "testo": "Nel 2025 arrivano i libri di testo con l'IA, nel 30% delle scuole. Ad agosto il Parlamento decide: *non sono più libri di testo*.",
+         "fonti": [
+          {
+           "testo": "Asia News Network, 2025",
+           "indirizzo": "https://asianews.network/south-korea-pulls-plug-on-ai-textbooks/"
+          }
+         ]
+        },
+        {
+         "etichetta": "Prima le regole",
+         "titolo": "Italia",
+         "immagine": {
+          "file": "l7-banchi-sole.jpg",
+          "descrizione": "Vecchi banchi di legno illuminati dal sole",
+          "libera": true,
+          "crediti": "Tony Austin, CC BY 2.0"
+         },
+         "testo": "Linee guida, legge 132, DM 215. Ogni scuola sceglie gli strumenti, analizza i rischi e informa le famiglie. Ne parla la [lezione 6](#docenti-6-dm215)."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa prendereste da ognuna?"
+      }
+     ]
+    },
+    {
+     "id": "pochi-attori",
+     "titolo": "Pochi attori, molto potere",
+     "slide": "9",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "L'infrastruttura dell'IA mondiale dipende da *pochissime grandi aziende*."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "barre",
+         "titolo": "Modelli importanti usciti nel 2025",
+         "voci": [
+          {
+           "nome": "Stati Uniti",
+           "valore": 59,
+           "forte": true
+          },
+          {
+           "nome": "Cina",
+           "valore": 35
+          },
+          {
+           "nome": "Corea del Sud",
+           "valore": 8
+          },
+          {
+           "nome": "Europa",
+           "valore": 2
+          }
+         ],
+         "nota": "Nel 2024: USA 40, Cina 15, Europa 3. [Stanford, AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "barre",
+         "titolo": "Chi affitta i computer del «cloud»",
+         "unita": "%",
+         "voci": [
+          {
+           "nome": "Amazon",
+           "valore": 26,
+           "forte": true
+          },
+          {
+           "nome": "Microsoft",
+           "valore": 19,
+           "forte": true
+          },
+          {
+           "nome": "Google",
+           "valore": 16,
+           "forte": true
+          },
+          {
+           "nome": "Tutti gli altri",
+           "valore": 39
+          }
+         ],
+         "nota": "Nel mondo, terzo trimestre 2026. Tre aziende: 61 su 100. [Synergy Research](https://www.datacenterdynamics.com/en/news/synergy-enterprise-cloud-infrastructure-spending-jumped-55-yoy-in-q3/)"
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Quanto valgono",
+       "testo": "Le sette grandi aziende tecnologiche americane, i «Magnifici sette»: circa *25.000 miliardi di dollari*. Tutta la borsa cinese: 15.500. Tutte le borse dell'Unione europea: altri 15.500. [Dati di ottobre 2026](https://finance.biggo.com/news/71e4107e-4505-4511-b3d7-7d5d14915831) e [di fine 2025](https://www.visualcapitalist.com/the-worlds-158-trillion-stock-market/)"
+      }
+     ]
+    },
+    {
+     "id": "filiera",
+     "titolo": "Da dove viene una risposta?",
+     "slide": "9",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Scriviamo una domanda in classe. Per rispondere servono pezzi di mezzo mondo. [Fonte: Nasdaq, 2025](https://www.nasdaq.com/articles/why-asml-and-tsmc-are-chokepoints-global-chipmaking)"
+      },
+      {
+       "tipo": "catena",
+       "voci": [
+        {
+         "titolo": "La macchina",
+         "testo": "Per i chip più avanzati serve la macchina di *una sola azienda*: ASML.",
+         "esempio": "Paesi Bassi",
+         "segno": "macchina"
+        },
+        {
+         "titolo": "Il chip",
+         "testo": "Due chip avanzati su tre li fabbrica *un'azienda*: TSMC.",
+         "esempio": "Taiwan",
+         "segno": "rete"
+        },
+        {
+         "titolo": "Il data center",
+         "testo": "Migliaia di chip, corrente, acqua. *Tre aziende* affittano più di metà.",
+         "esempio": "USA, anche Milano",
+         "segno": "archivio"
+        },
+        {
+         "titolo": "Il modello",
+         "testo": "Chi lo addestra decide che cosa rifiuta e *quanto costa*.",
+         "esempio": "USA o Cina",
+         "segno": "cervello"
+        },
+        {
+         "titolo": "La classe",
+         "testo": "Ultimi della fila. Ma *scegliamo noi* che cosa usare, e quando.",
+         "esempio": "La nostra scuola",
+         "segno": "scuola"
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Togliete un anello qualsiasi: che cosa succede?",
+       "risposta": "Si ferma tutto. Per questo Taiwan e un'azienda olandese pesano nella politica mondiale."
+      }
+     ]
+    },
+    {
+     "id": "chi-controlla",
+     "titolo": "Chi controlla l'IA che usiamo?",
+     "slide": "9",
+     "tempo": 5,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Discuterne in classe è una questione di *cittadinanza*, non solo tecnica. Proviamo prima noi."
+      },
+      {
+       "tipo": "consegna",
+       "fare": "In gruppi di tre, cinque minuti. Scegliete *uno strumento* che usate a scuola o a casa e rispondete alle cinque domande.",
+       "fine": "Una carta d'identità dello strumento, da raccontare agli altri in un minuto."
+      },
+      {
+       "tipo": "laboratorio",
+       "voci": [
+        {
+         "testo": "*Di chi è?* Quale azienda, di quale Paese."
+        },
+        {
+         "testo": "*Chi paga?* Noi, la scuola, la pubblicità, nessuno ancora."
+        },
+        {
+         "testo": "*Dove vanno i dati?* Chi li legge, per quanto tempo."
+        },
+        {
+         "testo": "*Chi decide che cosa risponde?* E a chi si protesta, se sbaglia."
+        },
+        {
+         "testo": "*E se domani chiude, o raddoppia il prezzo?* Che cosa resta a noi."
+        }
+       ],
+       "scrivere": {
+        "titolo": "Dove si trovano le risposte",
+        "testo": "In fondo al sito dello strumento: «Chi siamo», «Privacy», «Condizioni d'uso». Se non si trovano, *è già una risposta*."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Le frontiere",
+   "minuti": 7,
+   "pagine": [
+    {
+     "id": "aspettarsi",
+     "titolo": "Cosa aspettarsi: realistico o incerto?",
+     "slide": "10",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "No: su questo gli esperti la pensano diversamente.",
+       "gruppi": [
+        {
+         "id": "re",
+         "titolo": "Realistico",
+         "testo": "Gli esperti sono d'accordo, o c'è già"
+        },
+        {
+         "id": "in",
+         "titolo": "Incerto",
+         "testo": "Il dibattito è aperto"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Agenti: programmi che svolgono un compito in più passaggi",
+         "breve": "Agenti IA",
+         "segno": "spunte",
+         "gruppo": "re",
+         "perche": "Ci sono già. Cercano, confrontano, compilano. Vanno controllati passo per passo."
+        },
+        {
+         "testo": "AGI: un'intelligenza artificiale «generale», capace di tutto",
+         "breve": "AGI (intelligenza generale)",
+         "segno": "cervello",
+         "gruppo": "in",
+         "perche": "Non c'è accordo né sui tempi né sulla definizione."
+        },
+        {
+         "testo": "Un solo programma per testo, immagini, voce e video",
+         "breve": "Multimodalità sempre più fluida",
+         "segno": "pellicola",
+         "gruppo": "re",
+         "perche": "È la direzione di tutti i principali modelli."
+        },
+        {
+         "testo": "Una macchina cosciente, che «sente» qualcosa",
+         "breve": "Coscienza dell'IA",
+         "segno": "cuore",
+         "gruppo": "in",
+         "perche": "*Nessuna evidenza scientifica.* Sembra che provi emozioni perché ha letto i nostri testi."
+        },
+        {
+         "testo": "Scoperte su proteine, farmaci, materiali",
+         "breve": "IA scientifica",
+         "segno": "provetta",
+         "gruppo": "re",
+         "perche": "Un premio Nobel lo ha già riconosciuto, nel 2024."
+        },
+        {
+         "testo": "La sostituzione in massa dei lavoratori",
+         "breve": "Sostituzione massiva del lavoro",
+         "segno": "docenti",
+         "gruppo": "in",
+         "perche": "I dati attuali non lo confermano. Per l'Agenzia ONU del lavoro è più probabile che i lavori cambino. [ILO, 2025](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)"
+        },
+        {
+         "testo": "Programmi creati descrivendoli a parole",
+         "breve": "«Vibe coding»",
+         "segno": "macchina",
+         "gruppo": "re",
+         "perche": "Funziona, soprattutto per i prototipi."
+        },
+        {
+         "testo": "Una bolla: tanti soldi investiti che non tornano",
+         "breve": "Bolla speculativa",
+         "segno": "attenzione",
+         "gruppo": "in",
+         "perche": "Lo ammette anche il capo di Microsoft: è una bolla, se ne parlano solo le aziende tecnologiche. [Davos, gennaio 2026](https://fortune.com/2026/01/20/is-ai-a-bubble-satya-nadella-microsoft-ceo-new-knowledge-worker-davos-fink/)"
+        },
+        {
+         "testo": "L'IA che gira nel telefono, senza Internet",
+         "breve": "IA sul dispositivo",
+         "segno": "telefono",
+         "gruppo": "re",
+         "perche": "Modelli più piccoli, meno energia, i dati restano nel telefono."
+        },
+        {
+         "testo": "La «singolarità»: macchine che si migliorano da sole senza fine",
+         "breve": "Singolarità tecnologica",
+         "segno": "cresce",
+         "gruppo": "in",
+         "perche": "È uno scenario speculativo: molti esperti non lo condividono."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "in-arrivo",
+     "titolo": "Realistico: quattro cose da conoscere",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Agenti",
+         "immagine": {
+          "file": "l5-lista.jpg",
+          "descrizione": "Una lista di cose da fare scritta a mano",
+          "libera": true,
+          "crediti": "John Athayde, CC BY 2.0"
+         },
+         "testo": "Si dà un obiettivo, il programma decide i passaggi. *Attenzione:* un errore al secondo passaggio rovina tutti gli altri."
+        },
+        {
+         "titolo": "IA per la scienza",
+         "immagine": {
+          "file": "l7-molecola.jpg",
+          "descrizione": "Un grande modello di molecola, con palline colorate contro il cielo",
+          "libera": true,
+          "crediti": "zeevveez, CC BY 2.0"
+         },
+         "testo": "AlphaFold ha previsto la forma di *200 milioni di proteine*. L'hanno usata più di 3 milioni di ricercatori, in 190 Paesi.",
+         "fonti": [
+          {
+           "testo": "Google DeepMind, 2025",
+           "indirizzo": "https://deepmind.google/blog/alphafold-five-years-of-impact/"
+          }
+         ]
+        },
+        {
+         "titolo": "«Vibe coding»",
+         "immagine": {
+          "file": "l6-tastiera.jpg",
+          "descrizione": "I tasti di una tastiera visti da vicino",
+          "libera": true,
+          "crediti": "Peter Harrison, CC BY 2.0"
+         },
+         "testo": "Si descrive un programma a parole, l'IA scrive il codice. *Attenzione:* chi non sa leggerlo non vede gli errori."
+        },
+        {
+         "titolo": "IA nel telefono",
+         "immagine": {
+          "file": "l7-telefono-tavolo.jpg",
+          "descrizione": "Uno smartphone acceso su un tavolo",
+          "libera": true,
+          "crediti": "Calgary Reviews, CC BY 2.0"
+         },
+         "testo": "Modelli piccoli che lavorano senza Internet. *Per la scuola è interessante*: i dati non escono dal dispositivo."
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quale di queste quattro cose cambierà di più il nostro lavoro?"
+      }
+     ]
+    },
+    {
+     "id": "esperti",
+     "titolo": "Quando arriverà? Dipende dalla domanda",
+     "slide": "10",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l7-barometro.jpg",
+          "descrizione": "Il quadrante di un vecchio barometro francese, da «tempesta» a «molto secco»",
+          "libera": true,
+          "crediti": "Mark Morgan, CC BY 2.0"
+         },
+         "testo": "Anche il meteo dà una probabilità, non una certezza."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "testo",
+         "testo": "Un sondaggio tra 2.778 ricercatori di intelligenza artificiale. *Quasi la stessa domanda*, a due gruppi diversi."
+        },
+        {
+         "tipo": "schede",
+         "colonne": 2,
+         "voci": [
+          {
+           "etichetta": "Al primo gruppo",
+           "titolo": "Quando le macchine faranno ogni *compito* meglio di noi?",
+           "cifra": "2047",
+           "testo": "Per loro, in quell'anno la probabilità arriva al 50%."
+          },
+          {
+           "etichetta": "Al secondo gruppo",
+           "titolo": "Quando faranno ogni *lavoro* meglio di noi?",
+           "cifra": "2116",
+           "testo": "Sempre il 50%. Ma *69 anni dopo*."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa ci insegna?",
+       "risposta": "Nemmeno gli esperti lo sanno: basta cambiare una parola nella domanda. E un titolo di giornale ne racconta una sola. [Grace e altri, 2023](https://arxiv.org/abs/2401.02843)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il nostro ruolo",
+   "minuti": 23,
+   "pagine": [
+    {
+     "id": "docente",
+     "titolo": "Il ruolo del docente non si svuota: si rafforza (1/2)",
+     "slide": "11",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "L'IA non sostituisce gli insegnanti. Le competenze educative diventano *più necessarie, non meno*."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Guida critica",
+         "immagine": {
+          "file": "l7-carta-bussola.jpg",
+          "descrizione": "Due persone studiano una carta geografica, con una bussola appoggiata sopra",
+          "libera": true,
+          "crediti": "virtualtitus, CC BY 2.0"
+         },
+         "testo": "Insegnare a interrogare, verificare, riconoscere bias e manipolazioni."
+        },
+        {
+         "titolo": "Spazio di relazione",
+         "immagine": {
+          "file": "l7-panchina.jpg",
+          "descrizione": "Una panchina vuota davanti al mare",
+          "libera": true,
+          "crediti": "Ken Banks, CC BY 2.0"
+         },
+         "testo": "Ciò che l'IA non può offrire: ascolto, empatia, sguardo professionale sull'allievo."
+        },
+        {
+         "titolo": "Senso e direzione",
+         "immagine": {
+          "file": "l7-faro.jpg",
+          "descrizione": "Un faro bianco davanti al mare",
+          "libera": true,
+          "crediti": "FotoSleuth, CC BY 2.0"
+         },
+         "testo": "Aiutare gli studenti a trovare cosa hanno da dire, oltre a saper produrre testi."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "docente-seguito",
+     "titolo": "Il ruolo del docente non si svuota: si rafforza (2/2)",
+     "slide": "11",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Cittadinanza digitale",
+         "immagine": {
+          "file": "l7-piazza.jpg",
+          "descrizione": "Una piazza piena di persone, tra vecchi palazzi",
+          "libera": true,
+          "crediti": "Gary Bembridge, CC BY 2.0"
+         },
+         "testo": "Formare persone che capiscono il sistema in cui vivono, non solo utenti dei servizi."
+        },
+        {
+         "titolo": "Comunità di pratica",
+         "immagine": {
+          "file": "l7-mosaico.jpg",
+          "descrizione": "Un pavimento di piastrelle colorate: tanti pezzi, un disegno solo",
+          "libera": true,
+          "crediti": "Francois Jordaan, CC BY 2.0"
+         },
+         "testo": "Confrontarsi con i colleghi, costruire pratiche d'istituto, non isolarsi nei propri tentativi."
+        },
+        {
+         "titolo": "Imparare per tutta la vita",
+         "immagine": {
+          "file": "l7-germogli.jpg",
+          "descrizione": "Tre gusci d'uovo da cui spuntano piccoli germogli",
+          "libera": true,
+          "crediti": "Tess Watson, CC BY 2.0"
+         },
+         "testo": "Mostrare che imparare a 13 anni e a 50 ha le stesse radici: curiosità e metodo."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Le tecnologie cambiano. La domanda di senso, di cura e di metodo che gli studenti portano in aula, *no*."
+      }
+     ]
+    },
+    {
+     "id": "comunita",
+     "titolo": "Dopo il corso: un'ora al mese, insieme",
+     "slide": "11",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "*Dieci minuti: una prova.* Un collega racconta che cosa ha fatto in classe. Anche se è andata male, soprattutto se è andata male."
+          },
+          {
+           "testo": "*Venti minuti: un controllo.* Si guarda insieme un risultato dell'IA e si cercano gli errori."
+          },
+          {
+           "testo": "*Quindici minuti: un materiale.* Si sceglie che cosa salvare nella cartella comune, con due righe: a che cosa serve, per quale classe."
+          },
+          {
+           "testo": "*Quindici minuti: la prossima prova.* Chi prova che cosa, entro il mese dopo."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l7-mosaico.jpg",
+          "descrizione": "Un pavimento di piastrelle colorate: tanti pezzi, un disegno solo",
+          "libera": true,
+          "crediti": "Francois Jordaan, CC BY 2.0"
+         },
+         "testo": "Nessuno conosce tutto. Insieme, il disegno si vede."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "In Estonia due scuole su tre hanno creato gruppi così. I docenti dicono di risparmiare circa due ore alla settimana ([Eurydice, 2026](https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education)). La scheda per cominciare è in [«E con gli alunni?»](#docenti-7-alunni)."
+      }
+     ]
+    },
+    {
+     "id": "lettera",
+     "titolo": "Lettera al sé del 2030",
+     "slide": "12",
+     "tempo": 20,
+     "cronometro": true,
+     "blocchi": [
+      {
+       "tipo": "consegna",
+       "fare": "Da soli, 20 minuti. Scrivere una lettera di una pagina alla docente o al docente *che sarete nel 2030*. Tono libero: serio, ironico, riflessivo.",
+       "fine": "Una lettera chiusa in una busta, da aprire nel 2030. *Nessuno la leggerà*, a meno che non lo vogliate."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "passaggi": false,
+         "voci": [
+          {
+           "testo": "Cosa ho imparato in questo corso che voglio *non dimenticare*?"
+          },
+          {
+           "testo": "Cosa mi *spaventa*, cosa mi *entusiasma* dell'IA in classe?"
+          },
+          {
+           "testo": "Quale pratica voglio aver *introdotto* entro il 2030?"
+          },
+          {
+           "testo": "Cosa voglio aver *protetto* nella mia professione, nonostante tutto?"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l7-penne.jpg",
+          "descrizione": "Due penne stilografiche nere su un foglio bianco",
+          "libera": true,
+          "crediti": "Charles Barilleaux, CC BY 2.0"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Chi vorrà condividere ciò che ha scritto lo farà liberamente. Nessuno è obbligato. Foglio e busta da piegare: [«E con gli alunni?»](#docenti-7-alunni).",
+       "misura": "piccolo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Chiusura",
+   "minuti": 3,
+   "pagine": [
+    {
+     "id": "sette-lezioni",
+     "titolo": "Cosa portarsi a casa, dall'intero corso",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 4,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Introduzione",
+         "immagine": {
+          "file": "l7-cartello.jpg",
+          "descrizione": "Un vecchio cartello stradale con quattro direzioni, in campagna",
+          "libera": true,
+          "crediti": "Eamon Curry, CC BY 2.0"
+         },
+         "testo": "L'IA è già qui, non è magia. Ha una storia, fa cose precise, ne sbaglia altre."
+        },
+        {
+         "titolo": "Apprendimento",
+         "immagine": {
+          "file": "l7-germogli.jpg",
+          "descrizione": "Tre gusci d'uovo da cui spuntano piccoli germogli",
+          "libera": true,
+          "crediti": "Tess Watson, CC BY 2.0"
+         },
+         "testo": "L'IA «impara» dai dati. La qualità dei dati determina tutto."
+        },
+        {
+         "titolo": "LLM e generativa",
+         "immagine": {
+          "file": "l5-macchina-scrivere.jpg",
+          "descrizione": "Una vecchia macchina per scrivere",
+          "libera": true,
+          "crediti": "Szabolcs, CC BY 2.0"
+         },
+         "testo": "Non sa, predice. Plausibile non significa vero. *Verifica sempre.*"
+        },
+        {
+         "titolo": "Multimediale",
+         "immagine": {
+          "file": "l5-cuffie.jpg",
+          "descrizione": "Un paio di cuffie",
+          "libera": true,
+          "crediti": "Timothy Takemoto, CC BY 2.0"
+         },
+         "testo": "Immagini, audio, video: nuove possibilità e nuovi rischi (deepfake)."
+        },
+        {
+         "titolo": "Lavoro del docente",
+         "immagine": {
+          "file": "l5-quaderno-penne.jpg",
+          "descrizione": "Un quaderno aperto con alcune penne",
+          "libera": true,
+          "crediti": "Kanko*, CC BY 2.0"
+         },
+         "testo": "L'IA può aiutare, ma il giudizio professionale e la voce restano umani."
+        },
+        {
+         "titolo": "Etica e norme",
+         "immagine": {
+          "file": "l6-martelletto.jpg",
+          "descrizione": "Un martelletto di legno da giudice",
+          "libera": true,
+          "crediti": "jkbeitz, CC BY 2.0"
+         },
+         "testo": "AI Act, Linee guida MIM, GDPR: il quadro c'è, va applicato in classe."
+        },
+        {
+         "titolo": "Società e futuro",
+         "immagine": {
+          "file": "l7-faro.jpg",
+          "descrizione": "Un faro bianco davanti al mare",
+          "libera": true,
+          "crediti": "FotoSleuth, CC BY 2.0"
+         },
+         "testo": "Il mondo cambia. Il ruolo del docente si rafforza, non si svuota."
+        },
+        {
+         "titolo": "E adesso?",
+         "immagine": {
+          "file": "l7-aula.jpg",
+          "descrizione": "Un'aula vuota, con i banchi in ordine e la lavagna",
+          "libera": true,
+          "crediti": "Vincent Li, CC BY 2.0"
+         },
+         "testo": "L'ottava lezione è in classe. Sette lezioni, un percorso: *buon lavoro!*"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Sette lezioni, sette domande",
+     "slide": "13",
+     "tempo": 7,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Lezione 1. Quale di queste cose è intelligenza artificiale?",
+         "risposte": [
+          {
+           "testo": "Un termostato che accende il riscaldamento sotto i 18 gradi",
+           "perche": "Segue una regola scritta da una persona. Non ha imparato niente."
+          },
+          {
+           "testo": "Il filtro che riconosce la posta indesiderata",
+           "perche": "Ha imparato da milioni di messaggi, e continua a imparare.",
+           "giusta": true
+          },
+          {
+           "testo": "Una calcolatrice",
+           "perche": "Fa conti esatti, con regole fisse."
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 2. Una rete ha imparato a riconoscere i cani solo da foto scattate in giardino. In casa…",
+         "risposte": [
+          {
+           "testo": "sbaglierà di più: forse ha imparato il prato",
+           "perche": "La qualità e la varietà dei dati contano quanto la quantità.",
+           "giusta": true
+          },
+          {
+           "testo": "funzionerà uguale: un cane è un cane",
+           "perche": "Per noi. La rete ha visto solo pixel, e nei pixel c'era sempre il verde."
+          },
+          {
+           "testo": "si accorgerà che manca il giardino e chiederà aiuto",
+           "perche": "Non sa che cosa non sa."
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 3. Un chatbot cita un libro con autore, titolo e pagina. Che cosa sappiamo?",
+         "risposte": [
+          {
+           "testo": "Che il libro esiste: i dettagli sono precisi",
+           "perche": "La precisione è solo stile. Può essere tutto inventato."
+          },
+          {
+           "testo": "Che ha controllato in biblioteca",
+           "perche": "Predice la parola più probabile. Se non cerca in rete, non controlla nulla."
+          },
+          {
+           "testo": "Che la frase è plausibile, e che va verificata",
+           "perche": "Plausibile non significa vero.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 4. Arriva un audio con la voce della dirigente: «Mandatemi subito i codici». Si fa così:",
+         "risposte": [
+          {
+           "testo": "si richiama la dirigente al numero che conosciamo",
+           "perche": "Una voce si clona con pochi secondi di audio. Si controlla per un'altra strada.",
+           "giusta": true
+          },
+          {
+           "testo": "si risponde all'audio, chiedendo se è davvero lei",
+           "perche": "Risponderebbe chi ha fatto il falso."
+          },
+          {
+           "testo": "si riascolta bene: se la voce è la sua, si procede",
+           "perche": "Oggi l'orecchio non basta più."
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 5. Quale compito conviene affidare all'IA?",
+         "risposte": [
+          {
+           "testo": "Il giudizio finale su un alunno",
+           "perche": "Conosce il testo, non l'alunno. E la responsabilità è del docente."
+          },
+          {
+           "testo": "La prima bozza di tre versioni di un testo",
+           "perche": "Poi si rilegge, si corregge, si adatta alla classe.",
+           "giusta": true
+          },
+          {
+           "testo": "La decisione se un tema è stato copiato",
+           "perche": "I rilevatori sbagliano. Si parla con lo studente."
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 6. Per adattare una verifica a un alunno con DSA, nella richiesta si scrive…",
+         "risposte": [
+          {
+           "testo": "nome e diagnosi, così il risultato è più preciso",
+           "perche": "È un dato sulla salute: non deve uscire dalla scuola."
+          },
+          {
+           "testo": "solo le iniziali e la diagnosi",
+           "perche": "In una classe le iniziali bastano a riconoscerlo."
+          },
+          {
+           "testo": "come deve essere la verifica: frasi brevi, carattere grande, più spazio",
+           "perche": "Si descrive il materiale, non la persona.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Lezione 7. Che cosa consuma di più?",
+         "risposte": [
+          {
+           "testo": "Cento domande brevi a un chatbot",
+           "perche": "Circa 30 wattora: un'ora e mezza di una lampadina a LED da 20 watt."
+          },
+          {
+           "testo": "Un video di cinque secondi creato con l'IA",
+           "perche": "Circa 944 wattora: trenta volte le cento domande.",
+           "giusta": true
+          },
+          {
+           "testo": "Dieci immagini create con l'IA",
+           "perche": "Circa 29 wattora: poco più di una ricarica dello smartphone."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria e secondaria",
+         "voci": [
+          {
+           "titolo": "Chi consuma di più?",
+           "testo": "Sedici carte da mettere in fila, dalla lampadina al video fatto con l'IA.",
+           "scheda": "l7-chi-consuma-di-piu.pdf",
+           "nome": "Chi consuma di più.pdf",
+           "ordine": "primaria",
+           "classi": "4ª, 5ª, 1ª secondaria",
+           "durata": 50,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Il mestiere a pezzi",
+           "testo": "Un'intervista, poi otto compiti da dividere: macchina, insieme, persona.",
+           "scheda": "l7-mestiere-a-pezzi.pdf",
+           "nome": "Il mestiere a pezzi.pdf",
+           "ordine": "primaria",
+           "classi": "Dalla 4ª in su",
+           "durata": 60,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Notizie dal 2035",
+           "testo": "Quattro redazioni, quattro futuri: ognuna scrive la sua prima pagina.",
+           "scheda": "l7-notizie-dal-2035.pdf",
+           "nome": "Notizie dal 2035.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 60,
+           "computer": "Senza computer"
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria, e per i docenti",
+         "voci": [
+          {
+           "titolo": "Il vertice",
+           "testo": "Tre delegazioni, un caso, una regola da scrivere insieme.",
+           "scheda": "l7-il-vertice.pdf",
+           "nome": "Il vertice.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 60,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Lettera al sé del 2030",
+           "testo": "Il foglio, i quattro spunti e la busta da ritagliare. Anche in versione per gli alunni.",
+           "scheda": "l7-lettera-2030.pdf",
+           "nome": "Lettera al sé del 2030.pdf",
+           "classi": "Docenti e alunni",
+           "durata": 20,
+           "computer": "Carta, forbici, colla"
+          },
+          {
+           "titolo": "Dopo il corso",
+           "testo": "Tre impegni personali e il primo incontro del gruppo di colleghi.",
+           "scheda": "l7-dopo-il-corso.pdf",
+           "nome": "Dopo il corso.pdf",
+           "classi": "Per i docenti",
+           "durata": 60,
+           "computer": "In gruppo"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Tutte senza computer e senza account. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "video-attivita",
+     "titolo": "Da guardare, da provare, da leggere",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Da guardare e provare",
+         "voci": [
+          {
+           "titolo": "Sasha Luccioni: «L'IA è pericolosa, ma non per i motivi che pensi»",
+           "indirizzo": "https://www.ted.com/talks/119420",
+           "nota": "TED, 10 minuti, in inglese. Il titolo originale è «AI is dangerous, but not for the reasons you think»."
+          },
+          {
+           "titolo": "compar:IA",
+           "indirizzo": "https://comparia.beta.gouv.fr/?locale=en",
+           "nota": "Due modelli a confronto, alla cieca, poi quanta energia hanno usato. Del governo francese, in inglese. Le domande diventano pubbliche: niente dati personali."
+          },
+          {
+           "titolo": "I cavi sottomarini di Internet",
+           "indirizzo": "https://www.submarinecablemap.com/",
+           "nota": "Una mappa da esplorare: da dove passano le nostre domande."
+          },
+          {
+           "titolo": "I data center in Italia, sulla mappa",
+           "indirizzo": "https://www.datacentermap.com/italy/",
+           "nota": "Qual è il più vicino alla scuola? In inglese."
+          }
+         ]
+        },
+        {
+         "titolo": "Per approfondire",
+         "voci": [
+          {
+           "titolo": "Alfabetizzazione all'IA: il quadro europeo, in italiano",
+           "indirizzo": "https://ailiteracyframework.org/pdfs/framework_pdf/AILF_it.pdf",
+           "nota": "19 competenze, con esempi per la classe. PDF, 2026."
+          },
+          {
+           "titolo": "Atlante del lavoro",
+           "indirizzo": "https://www.inapp.gov.it/atlantelavoro/",
+           "nota": "I compiti di ogni mestiere, raccontati da INAPP. Utile per «Il mestiere a pezzi»."
+          },
+          {
+           "titolo": "Tutte le fonti della lezione",
+           "indirizzo": "#documento-fonti",
+           "nota": "Lavoro, ambiente, geopolitica, scuola: con il link e l'anno."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "15",
+     "blocchi": [
+      {
+       "tipo": "citazione",
+       "testo": "L'intelligenza artificiale non sostituirà i docenti. Ma i docenti che sapranno usarla in modo critico sapranno fare meglio quello che già fanno.",
+       "grande": true
+      },
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Per il tempo, le domande, lo sguardo critico.",
+       "immagine": {
+        "file": "l7-banchi-sole.jpg",
+        "descrizione": "Vecchi banchi di legno illuminati dal sole",
+        "libera": true,
+        "crediti": "Tony Austin, CC BY 2.0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

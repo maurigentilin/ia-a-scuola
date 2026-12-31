@@ -8,6 +8,9 @@
     "**Lezione2_Addestramento** e **Lezione_2_slide_revisionate**: ordine, titoli, esempi e numeri della lezione 2.",
     "**Lezione3_LLM** e **Lezione_3_slide_revisionate**: ordine, titoli, esempi e numeri della lezione 3. Il file **Dati Docenti Ruolo 22/23** viene dai dati aperti del Ministero dell'Istruzione e del Merito.",
     "**Lezione_4_IA_generativa_multimediale**: ordine, titoli, esempi e numeri della lezione 4.",
+    "**Lezione_5_IA_per_il_docente**: ordine, titoli, esempi e numeri della lezione 5.",
+    "**Lezione_6_Etica_privacy_norme**: ordine, titoli, esempi e numeri della lezione 6.",
+    "**Lezione_7_IA_societa_futuro**: ordine, titoli, esempi e testi della lezione 7. I numeri del 2024 e del 2025 sono stati aggiornati: la pagina dice da dove viene ognuno.",
     "**Corso_AI_2025_Canovaccio**: confronto tra programmi tradizionali e machine learning, glossario.",
     "Gli esercizi «Il camaleonte» e «Sasso, carta, forbici», con Machine Learning for Kids e Scratch."
    ]
@@ -31,7 +34,25 @@
     "**La piccola rete che disegna** e **Come impara: rovinare e riparare** usano una vera rete, addestrata da Claude per questo corso: circa mezz'ora di calcolo su 229.599 disegni fatti a mano. I calcoli si fanno nella pagina. Abbiamo confrontato 160 suoi disegni con tutti quelli studiati: nessuno è una copia.",
     "**Dentro una filigrana invisibile:** il segno nella foto e il conto per ritrovarlo sono veri. Il metodo è nostro e molto semplice: SynthID, di Google, è un'altra cosa.",
     "**Anatomia di un prompt per immagini:** le domande che restano alla macchina sono un esempio, scritto a mano.",
-    "**Vera o creata con l'IA?** Le tre immagini «create» sono dell'autore del corso, fatte con l'IA per la lezione 1. Gli errori che si vedono sono quelli tipici dell'IA."
+    "**Vera o creata con l'IA?** Le tre immagini «create» sono dell'autore del corso, fatte con l'IA per la lezione 1. Gli errori che si vedono sono quelli tipici dell'IA.",
+    "**Come fa a rispondere sui nostri documenti?** La ricerca nel libro di Pinocchio è vera e si fa nella pagina: confronta le parole, non il significato. Gli strumenti come Gemini Notebook cercano anche i sinonimi e poi scrivono una frase. Qui si vedono solo i passi trovati.",
+    "**Facile o difficile? Si può misurare:** il conto è quello vero dell'indice Gulpease, nato all'Università La Sapienza di Roma. Misura lettere, parole e frasi. Non dice se un testo è chiaro, o giusto.",
+    "**Cento temi e un rilevatore:** è un conto con le percentuali. I numeri del primo passo sono quelli dichiarati da OpenAI. Quelli del secondo sono un'ipotesi, e la pagina lo dice.",
+    "**Conviene?** I minuti li scrive chi guarda, o sono un esempio. La pagina fa solo la somma.",
+    "**Le conversazioni della lezione 5:** le risposte le ha scritte Claude a dicembre 2026, poi accorciate. Gli errori nella bozza sul cuore li abbiamo messi apposta.",
+    "**Facile o difficile? Si può misurare:** il conto è quello vero dell'indice Gulpease, nato all'Università La Sapienza di Roma. Misura lettere, parole e frasi. Non dice se un testo è chiaro, o giusto.",
+    "**Facile o difficile? Si può misurare:** il conto è quello vero dell'indice Gulpease, nato all'Università La Sapienza di Roma. Misura lettere, parole e frasi. Non dice se un testo è chiaro, o giusto.",
+    "**Facile o difficile? Si può misurare:** il conto è quello vero dell'indice Gulpease, nato all'Università La Sapienza di Roma. Misura lettere, parole e frasi. Non dice se un testo è chiaro, o giusto.",
+    "**Riempiamo il barattolo: che cosa impara?** Il neurone è vero: impara nella pagina, ogni volta, dalle cento biglie che si vedono. Le biglie sono inventate: hanno una sfumatura tra il blu e il rosa. Una rete che riconosce i volti è milioni di volte più grande, ma sbaglia per lo stesso motivo.",
+    "**Tre casi che possono capitare in classe:** frasi e risposte sono scritte per il corso. Ce n'è una consigliata, ma dal vero può andare bene anche un'altra.",
+    "**La lettera ai genitori: che cosa non va?** La lettera e il caso sono inventati. Un caso simile, vero, ha il link nella pagina prima.",
+    "**Riempiamo il barattolo: che cosa impara?** Il neurone è vero: impara nella pagina, ogni volta, dalle cento biglie che si vedono. Le biglie sono inventate: hanno una sfumatura tra il blu e il rosa. Una rete che riconosce i volti è milioni di volte più grande, ma sbaglia per lo stesso motivo.",
+    "**Spostiamo la soglia: chi viene segnalato?** I numeri sono quelli veri di COMPAS, contati sui dati pubblicati da [ProPublica](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm): 7.214 persone, qui solo i due gruppi più numerosi. Le barre dicono quante persone hanno avuto ogni punteggio, e che cosa è successo nei due anni dopo.",
+    "**La lettera ai genitori: che cosa non va?** La lettera e il caso sono inventati. Un caso simile, vero, ha il link nella pagina prima.",
+    "**Quattro scenari possibili al 2030:** gli scenari e le due domande sono del [World Economic Forum](https://www.weforum.org/stories/2026/01/four-ways-ai-impact-job-markets). I cursori servono a discutere: non calcolano una probabilità.",
+    "**Quanta energia costa? Facciamo i conti:** è una moltiplicazione, con stime di studi indipendenti. Per un'immagine si usa la media di uno studio ampio ([2,9 wattora](https://arxiv.org/pdf/2311.16863)); la lezione 4 usa uno studio più recente su un solo modello (1,2). Sono ordini di grandezza, e non contano l'addestramento.",
+    "**«Prof, perché devo studiare?»:** frasi e risposte sono scritte per il corso. Ce n'è una consigliata, ma dal vero può andare bene anche un'altra.",
+    "**Un'idraulica al lavoro:** la divisione dei compiti è un'opinione motivata, non un dato. Serve a discuterne."
    ]
   },
   {
@@ -135,6 +156,103 @@
    ]
   },
   {
+   "titolo": "Lezione 5: numeri e strumenti",
+   "elenco": [
+    "Quanti studenti e docenti usano l'IA: [GoStudent, 2025](https://www.gostudent.org/static/documents/it-it/report-istruzione/2025.pdf), che vende lezioni private, e [Il Sole 24 Ore](https://en.ilsole24ore.com/art/81-per-cent-of-students-use-l-ia-but-only-28-per-cent-learn-these-skills-in-the-classroom-AHLtZOs). Per confronto: [OCSE, TALIS 2024](https://invalsi-areaprove.cineca.it/docs/2025/Indagini_Internazionali/RAPPORTI/TALIS_Nota_Paese_OCSE.pdf) e [l'indagine Indire, 2026](https://www.tecnicadellascuola.it/ia-a-scuola-luso-tra-i-docenti-sale-dal-574-al-69-presentata-lindagine-indire-tecnica-della-scuola-a-didacta-abruzzo-2026).",
+    "Quanto tempo si risparmia: [Education Endowment Foundation, 2024](https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent). Una prova con 259 docenti inglesi di scienze.",
+    "Gemini Notebook, che si chiamava NotebookLM: [i limiti gratuiti](https://support.google.com/gemininotebook/answer/16213268?hl=en), [la pagina per le scuole](https://edu.google.com/intl/ALL_it/ai-gemini-notebook/), [la privacy](https://support.google.com/gemininotebook/answer/16337734), [dentro Gemini](https://9to5google.com/2026/04/08/gemini-app-notebooks/). Letti a dicembre 2026.",
+    "Facile da leggere: [l'indice Gulpease](https://www.w3.org/WAI/RD/2012/easy-to-read/paper3/). Lettere più distanti per chi ha la dislessia: [Zorzi e altri, PNAS, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3396504).",
+    "Il cuore e il sangue, per controllare la bozza: [Manuale MSD](https://www.msdmanuals.com/it/casa/disturbi-cardiaci-e-dei-vasi-sanguigni/biologia-del-cuore-e-dei-vasi-sanguigni/biologia-del-cuore), [i globuli rossi](https://www.msdmanuals.com/it/professionale/ematologia/approccio-al-paziente-con-anemia/produzione-dei-globuli-rossi), [perché le vene sembrano blu](https://www.livescience.com/32212-if-blood-is-red-why-are-veins-blue.html)."
+   ]
+  },
+  {
+   "titolo": "Lezione 5: regole, privacy, rilevatori",
+   "elenco": [
+    "Le regole: [linee guida, DM 166/2025](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448), [un commento al DM 219/2025](https://www.agendadigitale.eu/scuola-digitale/intelligenza-artificiale-a-scuola-cosa-non-torna-nel-dm-219/), [Legge 132/2025](https://www.normattiva.it/eli/id/2025/09/25/25G00143), [D.Lgs. 179/2026, spiegato dall'ANP](https://anp.it/ia-nelle-scuole-le-indicazioni-del-d-lgs-179-2026/), [DM 215/2026](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf).",
+    "Anche una risposta d'esame è un dato personale: [Corte di giustizia europea, 2017](https://curia.europa.eu/jcms/upload/docs/application/pdf/2017-12/cp170140it.pdf). I referti caricati nei chatbot: [Garante per la privacy, AGI, 2025](https://www.agi.it/cronaca/news/2025-07-30/garante-privacy-ia-referti-medici-32523244/).",
+    "Come si spegne l'uso delle conversazioni: [ChatGPT](https://help.openai.com/en/articles/7730893-data-controls), [Copilot](https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls), [gli altri](https://www.techrepublic.com/article/news-ai-training-opt-out-settings/). I nomi dei menu cambiano spesso.",
+    "I rilevatori: [OpenAI chiude il suo, 2023](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text), [il caso del Texas, NBC News, 2023](https://www.nbcnews.com/tech/chatgpt-texas-college-instructor-backlash-rcna84888).",
+    "È già successo: [le fonti inventate in un documento sulla scuola, Canada, 2025](https://theindependent.ca/news/lji/pcs-suggest-a-i-errors-in-education-accord-originated-within-government/), [i racconti che si somigliano, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532), [chi si fida di più controlla di meno, 2025](https://campustechnology.com/articles/2025/02/21/study-generative-ai-could-inhibit-critical-thinking.aspx)."
+   ]
+  },
+  {
+   "titolo": "Lezione 5: le schede per gli alunni",
+   "elenco": [
+    "«L'ape e i cinque errori»: [Istituto zooprofilattico delle Venezie](https://www.izsvenezie.it/documenti/comunicazione/materiale-editoriale/1-comunicazione-scientifica/appunti-scienza/api.pdf) e [RSI, dove vanno gli insetti in inverno](https://www.rsi.ch/info/ambiente/Dove-vanno-gli-insetti-in-inverno--3449388.html). La foto è di [Bob Peterson](https://www.flickr.com/photos/pondapple/7836716730), CC BY 2.0, in bianco e nero.",
+    "«La parola che apre il libro»: C. Collodi, «Le avventure di Pinocchio», 1883, libero da diritti. Le domande sono state provate nel sito.",
+    "«Il patto della classe»: l'idea dei livelli viene dalla [AI Assessment Scale](https://aiassessmentscale.com) di Perkins, Furze, Roe e MacVaugh, 2024.",
+    "«Frazioni equivalenti, tre versioni»: preparata con l'IA per questo corso. Le soluzioni sono state controllate, ma si ricontrollano prima di usarla."
+   ]
+  },
+  {
+   "titolo": "Lezione 6: i casi e gli studi",
+   "elenco": [
+    "Che cos'è il bias, e da dove nasce: [Mehrabi e altri, 2021](https://arxiv.org/abs/1908.09635), una rassegna di ricerche.",
+    "COMPAS: [l'inchiesta di ProPublica, 2016](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm), [la risposta dell'azienda e la replica](https://www.propublica.org/article/propublica-responds-to-companys-critique-of-machine-bias-story), [perché le due idee di giustizia non stanno insieme, Chouldechova, 2017](https://arxiv.org/abs/1703.00056). Un programma così sbaglia quanto persone qualunque: [Dressel e Farid, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777393).",
+    "Gli altri casi: [Amazon, Reuters su CNBC, 2018](https://www.cnbc.com/2018/10/10/amazon-scraps-a-secret-ai-recruiting-tool-that-showed-bias-against-women.html); i volti, [MIT, 2018](https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212) e [un anno dopo, 2019](https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/); Gemini, [la spiegazione di Google, 2024](https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/) e [il ritorno, TechCrunch](https://techcrunch.com/2024/08/28/google-says-its-fixed-geminis-people-generating-feature/).",
+    "A scuola: i temi degli studenti stranieri, [Stanford, 2023](https://arxiv.org/pdf/2304.02819); i voti di GPT-4o, [Hechinger Report, 2024](https://hechingerreport.org/proof-points-asian-american-ai-bias/); [il testo «troppo scorrevole», Orizzonte Scuola, 2025](https://www.orizzontescuola.it/stile-troppo-scorrevole-e-coerente-bocciata-perche-accusata-di-aver-scritto-il-testo-con-lintelligenza-artificiale-la-studentessa-ci-sono-rimasta-male/).",
+    "Per la scheda «Processo al rilevatore»: [quattordici programmi provati, Weber-Wulff e altri, 2023](https://link.springer.com/10.1007/s40979-023-00146-z), [quanto sbagliano i docenti, Fleckenstein e altri, 2024](https://www.leibniz-ipn.de/en/research/publications/do-teachers-spot-ai-evaluating-the-detectability-of-ai-generated-texts-among-student-essays)."
+   ]
+  },
+  {
+   "titolo": "Lezione 6: privacy, norme, diritto d'autore",
+   "elenco": [
+    "Privacy: [GDPR](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679), [il vademecum del Garante per la scuola](https://www.diritto.it/scuola-a-prova-di-privacy-nuovo-vademecum-garante/).",
+    "ChatGPT e il Garante: [la riapertura, 2023](https://garanteprivacy.it/garante/doc.jsp?ID=9881490), [la sanzione, 2024](https://garanteprivacy.it/garante/doc.jsp?ID=10085432), [l'annullamento, 2026](https://www.diritto.it/open-ai-annullata-la-sanzione-del-garante-privacy/).",
+    "Due casi: [il riconoscimento dei volti in una scuola svedese, 2019](https://www.imy.se/en/about-us/arkiv/nyhetsarkiv/facial-recognition-in-school-renders-swedens-first-gdpr-fine/); [gli esami controllati in una università italiana, 2021](https://www.cybersecurity360.it/legal/studenti-controllati-in-video-durante-gli-esami-bocconi-nei-guai-maxi-sanzione-dal-garante-privacy/), con [la cronaca del ricorso](https://www.ilgiorno.it/milano/cronaca/bocconi-software-riconoscimento-facciale-0610ec18). L'esito finale non l'abbiamo trovato.",
+    "AI Act: [gli usi ad alto rischio](https://ai-act-service-desk.ec.europa.eu/it/ai-act/annex-3), [le date nuove](https://focus.namirial.com/it/ai-act-dopo-il-digital-omnibus-il-nuovo-calendario-per-le-imprese/), [la formazione dei docenti, il chiarimento di un Ufficio scolastico regionale](https://www.orizzontescuola.it/formazione-e-obbligatoria-sullintelligenza-artificiale-per-docenti-e-ata-ce-una-scadenza-il-2-agosto-2026-cosa-prevede-lia-act-e-il-chiarimento-dellusr-lombardia/).",
+    "Italia: [DM 166/2025](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448), [Legge 132/2025](https://www.normattiva.it/eli/id/2025/09/25/25G00143), [un commento al DM 219/2025](https://www.agendadigitale.eu/scuola-digitale/intelligenza-artificiale-a-scuola-cosa-non-torna-nel-dm-219/), [DM 215/2026](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf), spiegato da [Orizzonte Scuola](https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-cosa-si-puo-fare-e-cosa-no-le-nuove-regole-per-docenti-dirigenti-e-fornitori-decreto-mim/) e [Tecnica della Scuola](https://www.tecnicadellascuola.it/intelligenza-artificiale-a-scuola-il-decreto-n-215-e-in-vigore-da-oggi-cosa-cambia-per-dirigenti-docenti-e-studenti).",
+    "Diritto d'autore: [New York Times contro OpenAI, lo stato della causa](https://www.aivortex.io/legal/ai-case-law/nyt-v-openai/), [come ha imparato Firefly, 2024](https://uk.finance.yahoo.com/news/adobe-ethical-firefly-ai-trained-123004288.html), [articolo 70](https://brocardi.it/legge-diritto-autore/titolo-i/capo-v/sezione-i/art70.html) e [articolo 70-bis](https://brocardi.it/legge-diritto-autore/titolo-i/capo-v/sezione-i/art70bis.html) della legge 633 del 1941."
+   ]
+  },
+  {
+   "titolo": "Lezione 6: le schede per gli alunni",
+   "elenco": [
+    "«Il panino più buono del mondo» e «La matrice etica»: tratte e adattate da «An Ethics of Artificial Intelligence Curriculum for Middle School Students», created by Blakeley H. Payne with support from the MIT Media Lab Personal Robots Group, directed by Cynthia Breazeal, 2019. Licenza [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.it). La matrice etica è un'idea di [Ben Mepham](https://www.foodethicscouncil.org/wp-content/uploads/2019/06/Ben_Mepham_Ethical-Matrix_2019.pdf).",
+    "«Il sacchetto delle biglie»: le voci dei bambini, [Attia e altri, 2023](https://arxiv.org/abs/2309.07927v3). In inglese, su bambini che leggono.",
+    "Come sceglie i video YouTube: [la guida di Google](https://support.google.com/youtube/answer/16089387?hl=en). Le regole europee per le grandi piattaforme: [una spiegazione, in inglese](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/dsa-decoded-10-algorithmic-transparency-under-the-dsa-102mgg8).",
+    "«Il semaforo dei dati», «Processo al rilevatore» e «Le regole della scuola»: scritte per questo corso. L'ultima è una bozza di lavoro, non un modello ufficiale."
+   ]
+  },
+  {
+   "titolo": "Lezione 7: lavoro e scuola",
+   "elenco": [
+    "World Economic Forum: [le competenze che cambiano](https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/chapter-2-skills-outlook/) e [i lavori che crescono](https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/), rapporto 2025; [i quattro scenari](https://www.weforum.org/stories/2026/01/four-ways-ai-impact-job-markets), 2026.",
+    "Lavori a rischio di automazione: [OCSE, 2023, su Yahoo Finance](https://uk.finance.yahoo.com/news/ai-revolution-puts-skilled-jobs-173349410.html). Lavori esposti all'IA generativa: [Organizzazione internazionale del lavoro, 2025](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure).",
+    "I più giovani negli Stati Uniti: [Stanford, AI Index 2026, capitolo 4](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf). Le imprese italiane: [ISTAT, 2026](https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/). I lavoratori difficili da trovare: [Excelsior su ItaliaOggi, 2026](https://www.italiaoggi.it/economia-e-politica/lavoro-5-9-milioni-di-assunzioni-ma-una-figura-su-due-e-introvabile-ecco-i-profili-piu-richiesti-f90mvmy6).",
+    "Due previsioni sbagliate: i radiologi, [Fortune, 2026](https://fortune.com/2026/05/04/godfather-of-ai-geoffrey-hinton-radiologists-future-of-work-tech-ai-job-anxiety/); Klarna, [Bloomberg su The Star, 2025](https://thestar.com.my/tech/tech-news/2025/05/08/klarna-rethinks-ai-cost-cutting-plan-with-call-for-real-people).",
+    "Alfabetizzazione all'IA: [il quadro europeo in italiano](https://ailiteracyframework.org/pdfs/framework_pdf/AILF_it.pdf) e [la presentazione della Commissione](https://education.ec.europa.eu/node/3537), 2026. [L'informatica nelle nuove Indicazioni nazionali](https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-informatica-alla-primaria-alle-medie-affidata-al-docente-di-tecnologia), 2025. [L'orientamento, DM 328/2022](https://www.orizzontescuola.it/riforma-orientamento-moduli-formativi-di-30-ore-articolazione-e-differenze-secondaria-primo-e-secondo-grado/). Che cosa sognano i quindicenni: [OCSE, 2025](https://oecdedutoday.com/young-peoples-career-expectations-arent-meeting-labour-market-realities-but-we-can-change-this/).",
+    "La scuola in altri Paesi: [Estonia, Eurydice, 2026](https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education); [Pechino, China Daily, 2025](https://govt.chinadaily.com.cn/s/202510/21/WS694a49c7498e368550339296/beijing-makes-ai-education-compulsory-in-public-schools.html) e [la guida del ministero cinese, 2025](https://cset.georgetown.edu/wp-content/uploads/t0646_education_GenAI_use_guide_EN.pdf); [Corea del Sud, Asia News Network](https://asianews.network/south-korea-pulls-plug-on-ai-textbooks/) e [Asia Business Daily](https://view.asiae.co.kr/en/article/2025080509423174452), 2025."
+   ]
+  },
+  {
+   "titolo": "Lezione 7: energia e acqua",
+   "elenco": [
+    "Agenzia internazionale dell'energia: [rapporto 2025](https://www.iea.org/reports/energy-and-ai/executive-summary), [aggiornamento 2026](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary), [la notizia, con i contratti per le rinnovabili](https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions).",
+    "I data center in Italia: [ItaliaOggi, novembre 2026](https://www.italiaoggi.it/economia-e-politica/data-center-262-attivi-in-italia-quanta-energia-consumano-e-quali-sono-le-regole-finora-i8nyn1bt). L'acqua: [Environmental and Energy Study Institute, 2025](https://www.eesi.org/articles/view/data-centers-and-water-consumption).",
+    "Il calore riusato: [Brescia, Il Sole 24 Ore, 2025](https://en.ilsole24ore.com/art/a2a-inaugurates-qarnot-data-centre-with-heat-recovery-AHIU8mOB); [Milano, Data Center Dynamics](https://datacenterdynamics.com/en/news/retelit-to-use-waste-heat-from-milan-data-center-to-warm-1250-homes). Quello di Milano era previsto per l'inizio del 2026: non abbiamo trovato la conferma che funzioni.",
+    "Una domanda: [Epoch AI, 2025](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use), [Google, 2025](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference), [AI Index 2026, capitolo 1](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf). Un'immagine e la ricarica del telefono: [Luccioni e altri, 2024](https://arxiv.org/pdf/2311.16863). Un video e l'addestramento di GPT-4: [MIT Technology Review, 2025](https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/). L'addestramento di GPT-3: [MIT News, 2025](https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117). L'acqua dei messaggi: [Li e altri, 2025](https://arxiv.org/html/2304.03271v5).",
+    "Famiglia italiana e prezzo dell'elettricità: [ARERA, luglio 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/Aggiornamento_Maggior_Tutela_III_trimestre_2026.pdf)."
+   ]
+  },
+  {
+   "titolo": "Lezione 7: geopolitica e previsioni",
+   "elenco": [
+    "Investimenti: [AI Index 2026, capitolo 4](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf). Modelli: [capitolo 1](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf). Europa e Stati Uniti: [Euronews, 2026](https://www.euronews.com/my-europe/2026/01/27/the-ai-race-can-europe-catch-up-to-the-us-and-china).",
+    "Regole: [Stati Uniti, DLA Piper, 2025](https://www.dlapiper.com/en-it/insights/publications/2025/12/new-executive-order-aims-to-preempt-state-ai-regulation); [Cina, il governo, 2024](https://english.www.gov.cn/news/202407/02/content_WS668403b6c6d0868f4e8e8c85.html).",
+    "Chip: [ASML e TSMC, Nasdaq, 2025](https://www.nasdaq.com/articles/why-asml-and-tsmc-are-chokepoints-global-chipmaking). Cloud: [Synergy Research su DCD, 2026](https://www.datacenterdynamics.com/en/news/synergy-enterprise-cloud-infrastructure-spending-jumped-55-yoy-in-q3/). Borse: [i «Magnifici sette», ottobre 2026](https://finance.biggo.com/news/71e4107e-4505-4511-b3d7-7d5d14915831) e [le borse del mondo, Visual Capitalist, dati di fine 2025](https://www.visualcapitalist.com/the-worlds-158-trillion-stock-market/).",
+    "AlphaFold: [Google DeepMind, 2025](https://deepmind.google/blog/alphafold-five-years-of-impact/). Il sondaggio tra i ricercatori: [Grace e altri, 2023](https://arxiv.org/abs/2401.02843): 1.714 risposte alla domanda sui compiti, 774 a quella sui lavori. La bolla: [Nadella a Davos, Fortune, 2026](https://fortune.com/2026/01/20/is-ai-a-bubble-satya-nadella-microsoft-ceo-new-knowledge-worker-davos-fink/)."
+   ]
+  },
+  {
+   "titolo": "Lezione 7: le schede per gli alunni",
+   "elenco": [
+    "«Chi consuma di più?»: per le stime sull'IA valgono le fonti qui sopra; un'ora di video in streaming, [Agenzia internazionale dell'energia, 2020](https://www.iea.org/commentaries/the-carbon-footprint-of-streaming-video-fact-checking-the-headlines). Le potenze degli apparecchi sono valori tipici.",
+    "«Il vertice»: il controllo dell'attenzione è tra gli esempi vietati in Europa, [autorità tedesca per l'IA](https://bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html); la Cina, [The China Project, 2019](https://thechinaproject.com/2019/09/06/china-to-curb-facial-recognition-technology-in-schools/); lo Stato di New York, [WSKG, 2023](https://www.wskg.org/news/2023-09-28/new-york-bans-facial-recognition-in-schools-after-report-finds-risks-outweigh-potential-benefits).",
+    "«Notizie dal 2035»: gli scenari del World Economic Forum, riscritti per gli alunni. «Il mestiere a pezzi», «Lettera al sé del 2030» e «Dopo il corso»: scritte per questo corso."
+   ]
+  },
+  {
    "titolo": "Altri corsi usati come ispirazione",
    "elenco": [
     "[IA per gli insegnanti: un libro aperto](https://aiopentext.itd.cnr.it/intelligenzaartificiale), Colin de la Higuera e Jotsna Iyer, edizione italiana del CNR, CC BY 4.0.",
@@ -158,6 +276,11 @@
      "Da dove viene"
     ],
     "righe": [
+     [
+      "Foto: un'isola lontana, vista dentro un cannocchiale",
+      "[Lezione 1, Le lezioni](#docenti-1-lezioni)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [shellac](https://www.flickr.com/photos/pldms/18336759963)"
+     ],
      [
       "Un disegno dell'occhio rosso di HAL 9000, dal film «2001: Odissea nello spazio»",
       "[Lezione 1, Che cosa NON è un'Intelligenza Artificiale](#docenti-1-non-e)",
@@ -209,6 +332,11 @@
       "[Jérémy Barande, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2018_%28cropped%29.jpg)"
      ],
      [
+      "Foto: un libro di ricette aperto, tra aglio e pomodori; decine di biglie di vetro, quasi tutte verdi; una fetta di torta a quattro strati; cellule nervose vere, colorate e viste al microscopio",
+      "[Lezione 1, Glossario essenziale (1/2)](#docenti-1-glossario-1)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Crystal](https://www.flickr.com/photos/crystalflickr/28198835); [sean_hickin](https://www.flickr.com/photos/sean_hickin/2192219936); [Heidi De Vries](https://www.flickr.com/photos/veritatem/7687250106); [NICHD](https://www.flickr.com/photos/nichd/17104545478)"
+     ],
+     [
       "Una mano tiene uno smartphone con il simbolo di un assistente vocale",
       "[Lezione 1, Alcuni campi d'applicazione (1/2)](#docenti-1-campi-1)",
       "Creata con l'IA dall'autore del corso"
@@ -239,9 +367,19 @@
       "[Google, CC BY 4.0](https://github.com/googlecreativelab/quickdraw-dataset)"
      ],
      [
+      "Foto: una fila di vecchi libri di leggi; un'edicola piena di giornali; un mucchio di monete",
+      "[Lezione 1, È già successo](#docenti-1-successo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [umjanedoan](https://www.flickr.com/photos/umjanedoan/497364007); [Ernie](https://www.flickr.com/photos/kouchi/985510187); [Jason Rogers](https://www.flickr.com/photos/restlessglobetrotter/3824486278)"
+     ],
+     [
       "Deep Blue: un computer di IBM come quello che batté Kasparov nel 1997",
       "[Lezione 1, In chiusura](#docenti-1-kasparov)",
       "[James the photographer, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg)"
+     ],
+     [
+      "Foto: un leopardo tra l'erba",
+      "[Lezione 1, Grazie!](#docenti-1-grazie)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Ricky Wright](https://www.flickr.com/photos/opt1mus76/8649779488)"
      ],
      [
       "Una rete neurale: tre pallini di ingresso, tre colonne di pallini nascosti, un pallino di uscita",
@@ -284,6 +422,31 @@
       "Disegnato per il corso"
      ],
      [
+      "Foto: tre valvole di vetro; automobili ferme in una strada coperta di neve; una lavagna piena di formule; una scheda elettronica con molti chip; un muro fatto di migliaia di libri",
+      "[Lezione 2, Una lunga storia: dal 1943 al deep learning](#docenti-2-storia)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [p.Gordon](https://www.flickr.com/photos/pgordon/11125749514); [Gary Bembridge](https://www.flickr.com/photos/tipsfortravellers/3247778957); [Clayton Shonkwiler](https://www.flickr.com/photos/shonk/57302289); [bfishadow](https://www.flickr.com/photos/bfishadow/7944474436); [University of Michigan Library](https://www.flickr.com/photos/mlibrary/7021369527)"
+     ],
+     [
+      "Foto: sei biglie di vetro, una diversa dall'altra; un cane seduto guarda la persona che lo addestra",
+      "[Lezione 2, I tre paradigmi dell'apprendimento automatico](#docenti-2-paradigmi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Kate Ter Haar](https://www.flickr.com/photos/katerha/6977093087); [airwaves1](https://www.flickr.com/photos/airwaves1/3225115181)"
+     ],
+     [
+      "Foto: due pappagalli rossi; un cubo di Rubik con i colori mescolati",
+      "[Lezione 2, Generalizzare, non memorizzare: l'overfitting](#docenti-2-overfitting)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Lauren Mitchell](https://www.flickr.com/photos/laurenprofeta/3167389195/); [Gundars](https://www.flickr.com/photos/27956723@N04/3134099114/)"
+     ],
+     [
+      "Foto: i cursori di un mixer per il suono; centinaia di studenti scrivono a un esame, nel 1961",
+      "[Lezione 2, La soluzione: dividere i dati in tre parti](#docenti-2-tre-parti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Albert_AA](https://www.flickr.com/photos/64673343@N04/15050229614); [Playford Library Service](https://www.flickr.com/photos/playfordlibrary/8399458933)"
+     ],
+     [
+      "Foto: armadi pieni di computer in un data center",
+      "[Lezione 2, Stessi principi, scala diversa](#docenti-2-scala)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Ministerio TIC Colombia](https://www.flickr.com/photos/ministerio_tic/6812435353)"
+     ],
+     [
       "Schema di Teachable Machine: due classi, poi addestramento, poi anteprima",
       "[Lezione 2, Teachable Machine: le classi](#docenti-2-classi)",
       "Disegnato per il corso"
@@ -304,6 +467,21 @@
       "Disegnato per il corso"
      ],
      [
+      "Foto: un lupo nero sulla neve; uno specchio appeso a una parete di legno",
+      "[Lezione 2, È già successo](#docenti-2-successo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [U.S. Fish and Wildlife Service Headquarters](https://www.flickr.com/photos/usfwshq/14741080223); [Paris on Ponce & Le Maison Rouge](https://www.flickr.com/photos/parisonponce/7875651000)"
+     ],
+     [
+      "Foto: una vecchia macchina per scrivere con un foglio bianco",
+      "[Lezione 3, IA generativa e generazione di testo](#docenti-3-copertina)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Nico Kaiser](https://www.flickr.com/photos/nicokaiser/5822739258)"
+     ],
+     [
+      "Foto: cinque mani di legno, ognuna con un gesto diverso",
+      "[Lezione 3, Tre domande per cominciare](#docenti-3-per-cominciare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Nan Palmero](https://www.flickr.com/photos/nanpalmero/14408584364)"
+     ],
+     [
       "Un cavallo marrone che cammina, su sfondo bianco",
       "[Lezione 3, IA tradizionale](#docenti-3-tradizionale)",
       "Pixabay: si può usare anche in pubblico"
@@ -314,9 +492,39 @@
       "Disegnato per il corso"
      ],
      [
+      "Foto: un violino con il suo archetto; decine di urne elettorali di plastica",
+      "[Lezione 3, Come funziona un LLM (3/4): l'addestramento](#docenti-3-addestramento)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [born1945](https://www.flickr.com/photos/12567713@N00/501589455); [Eric James Sarmiento](https://www.flickr.com/photos/ijames/7469918)"
+     ],
+     [
+      "Foto: un calendario con un giorno segnato in rosso; le nuvole viste dall'oblò di un aereo",
+      "[Lezione 3, Come funziona un LLM (4/4): limiti strutturali](#docenti-3-limiti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [myfreeweb](https://www.flickr.com/photos/lol2fast4u/5517759922); [Erik (HASH) Hersman](https://www.flickr.com/photos/whiteafrican/2574508787)"
+     ],
+     [
+      "Foto: un cartello stradale: due bambini su un'altalena in bilico; tessere del domino in fila, una appoggiata all'altra; due pesci rossi in un acquario",
+      "[Lezione 3, Come funziona un LLM (4/4): altri limiti strutturali](#docenti-3-altri-limiti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [rachaelvoorhees](https://www.flickr.com/photos/rachaelvoorhees/589169284); [Joel Bechtolt](https://www.flickr.com/photos/pambiche/5259824659); [sayot](https://www.flickr.com/photos/sayot/15056114709)"
+     ],
+     [
       "Schema di una chat: a sinistra applicazioni e chat passate, in alto il modello, al centro la casella per scrivere",
       "[Lezione 3, ChatGPT: la schermata](#docenti-3-schermata)",
       "Disegnato per il corso"
+     ],
+     [
+      "Foto: un paio di occhiali sopra un foglio; freccette al centro di un bersaglio",
+      "[Lezione 3, PROMPT: cosa sono e a cosa servono](#docenti-3-prompt)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Ryo FUKAsawa](https://www.flickr.com/photos/fukapon/6705798991); [Lindsey Turner](https://www.flickr.com/photos/theogeo/2588151774)"
+     ],
+     [
+      "Foto: i cassetti con le etichette di un vecchio schedario; maschere di carnevale, tutte diverse; una scalinata di pietra nel bosco; un disegno di uccelli e i biscotti fatti con lo stesso stampino",
+      "[Lezione 3, PROMPT: come progettarli (1/2)](#docenti-3-progettare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [David Fulmer](https://www.flickr.com/photos/annarbor/4349882703); [Lee & Chantelle McArthur](https://www.flickr.com/photos/leemcarthur/4016222370); [ftzdomino](https://www.flickr.com/photos/ftzdomino/5073766730); [fdecomite](https://www.flickr.com/photos/fdecomite/12707524314)"
+     ],
+     [
+      "Foto: un metro da muratore; uno scaffale pieno di barattoli di vernice; una matita con la gomma; due koala, uno di fronte all'altro",
+      "[Lezione 3, PROMPT: come progettarli (2/2)](#docenti-3-progettare-seguito)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Michael Pedersen](https://www.flickr.com/photos/46289172@N04/4391030832); [Tim Sheerman-Chase](https://www.flickr.com/photos/tim_uk/7623683646); [isox4](https://www.flickr.com/photos/isox4/4841242881); [goodsophism](https://www.flickr.com/photos/goodsophism/14089443323)"
      ],
      [
       "Uno stile più un oggetto, uguale un'immagine nuova",
@@ -329,9 +537,104 @@
       "Disegnato per il corso"
      ],
      [
+      "Foto: la mano di un bambino in quella di un adulto",
+      "[Lezione 3, Quando NON conviene usare un LLM (2/2)](#docenti-3-non-conviene-seguito)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Jen DeVere Warner](https://www.flickr.com/photos/11777792@N06/1188145207/in/photolist-2NZybc-jpaeEi-6umFkA-8hR6S2-8gDbSe-vMNAPd-9FWETd-dGtjBc-6CyBmn-dksZpB-5LcoKF-4WWWNe-8ZpA3C-7Q92yX-pDZkXa-oe1jxu-9Y1WWV-4snH1h-apirBs-fdwTf5-6GCZDK-dQuJV2-8wZkBd-eHgwbi-brKjW1-8Fna4B-8WeQQt-unknoY-92MpHc-83dpDp-dLJb28-i8PG6A-qMcFj3-dyu2Ds-7MHTTX-nhq91r-7MKZXE-7MKZbq-2FjJdY-bM3hnR-4GhX3A-7scQX4-4dEtL2-5cd6PU-4Lftqu-btsDEs-6YNiR8-7Z3JLU-pBnts2-6CDEgd)"
+     ],
+     [
+      "Foto: una pila di romanzi; il tabellone delle partenze in un aeroporto",
+      "[Lezione 3, È già successo](#docenti-3-successo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [maureenlafleche](https://www.flickr.com/photos/mlafleche2/3321552500); [Rob Pongsajapan](https://www.flickr.com/photos/pong/2412217147)"
+     ],
+     [
+      "Foto: un'aula vuota, con i banchi in fila",
+      "[Lezione 3, L'ha scritto l'alunno o la macchina?](#docenti-3-chi-ha-scritto)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [MIKI Yoshihito](https://www.flickr.com/photos/mujitra/8260317699)"
+     ],
+     [
+      "Foto: lettere dello Scarabeo sul tabellone",
+      "[Lezione 3, Concetti chiave della lezione](#docenti-3-concetti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Derbeth](https://www.flickr.com/photos/derbeth/331161309)"
+     ],
+     [
+      "Foto: vecchie macchine fotografiche su uno scaffale",
+      "[Lezione 3, Grazie!](#docenti-3-grazie)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Can Mustafa Ozdemir](https://www.flickr.com/photos/canozdemir/15435706069)"
+     ],
+     [
+      "Foto: in un museo, una persona fotografa il quadro sul cavalletto",
+      "[Lezione 4, IA generativa multimediale](#docenti-4-copertina)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [kimdokhac](https://www.flickr.com/photos/kimdokhac/5173825999)"
+     ],
+     [
+      "Foto: una macchina fotografica istantanea, con una foto appena uscita",
+      "[Lezione 4, Tre domande per cominciare](#docenti-4-per-cominciare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [mjeshenton](https://www.flickr.com/photos/mjeshenton/8330035236)"
+     ],
+     [
+      "Foto: tre ingranaggi che girano insieme; due valigette aperte, piene di attrezzi",
+      "[Lezione 4, Obiettivi della lezione](#docenti-4-obiettivi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Steve Cavers](https://www.flickr.com/photos/stevecavers/6719310075); [Stephen Shirley](https://www.flickr.com/photos/kormat/185038146)"
+     ],
+     [
       "Quattro disegni di un gatto, dal rumore al disegno finito",
       "[Lezione 4, Come fa l'IA a generare un'immagine?](#docenti-4-diffusione)",
       "Creati dalla piccola rete del corso: si possono usare anche in pubblico"
+     ],
+     [
+      "Foto: punte di matite colorate, viste da vicino; tante forbici colorate; i chip sulla scheda di un computer",
+      "[Lezione 4, Generare immagini: gli strumenti principali](#docenti-4-strumenti-immagini)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Paul Tomlin](https://www.flickr.com/photos/paultomlin/2209499274); [Hans Kylberg](https://www.flickr.com/photos/visulogik/324835597); [Michael Mayer](https://www.flickr.com/photos/michael_mayer/8178141158)"
+     ],
+     [
+      "Foto: i tasti di un vecchio pianoforte",
+      "[Lezione 4, Generare audio: musica e voce](#docenti-4-audio)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [eflon](https://www.flickr.com/photos/eflon/2715396635)"
+     ],
+     [
+      "Foto: vecchie musicassette; un vecchio telefono nero con il disco",
+      "[Lezione 4, Dieci secondi di voce](#docenti-4-voce-clonata)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Official GDC](https://www.flickr.com/photos/officialgdc/5157530248); [Berit Watkin](https://www.flickr.com/photos/ben124/5983560279)"
+     ],
+     [
+      "Foto: un mazzo di matite colorate; il busto di un uomo con la barba, in un museo",
+      "[Lezione 4, Che cosa può fare un docente con questi strumenti (1/2)](#docenti-4-docente)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Roberto Verzo](https://www.flickr.com/photos/verzo/7574770204); [Jim, the Photographer](https://www.flickr.com/photos/jcapaldi/6960550349)"
+     ],
+     [
+      "Foto: la bobina di una pellicola; un uccello disegnato a china e acquerello; tre mani: tre gesti della lingua dei segni americana",
+      "[Lezione 4, Che cosa può fare un docente con questi strumenti (2/2)](#docenti-4-docente-seguito)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Sally Hunter](https://www.flickr.com/photos/gingermaddy/4267356010); [Paul K](https://www.flickr.com/photos/bibliodyssey/8732283754); [daBinsi](https://www.flickr.com/photos/dabinsi/3208427416)"
+     ],
+     [
+      "Foto: gli scaffali di un negozio di fumetti; una vetrina con i manichini tutti uguali",
+      "[Lezione 4, Limiti e cautele dell'IA generativa multimediale](#docenti-4-limiti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [lilibethjanuary](https://www.flickr.com/photos/lilibethjanuary/3021288630); [Kristine Paulus](https://www.flickr.com/photos/kpaulus/7640621944/)"
+     ],
+     [
+      "Foto: una mano firma un libro; una vecchia tavolozza, con un quadro dipinto sopra; una cornice senza foto; un adesivo su un giornale avverte, in inglese: «Attenzione, articolo copiato»",
+      "[Lezione 4, Di chi è un'immagine creata con l'IA?](#docenti-4-di-chi-e)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Monterey Public Library](https://www.flickr.com/photos/montereypubliclibrary/20934783568); [Boston Public Library](https://www.flickr.com/photos/boston_public_library/10312428203); [lkonstanski](https://www.flickr.com/photos/lydialark/5218645421); [Michael Reuter](https://www.flickr.com/photos/michaelreuter/4889724535)"
+     ],
+     [
+      "Quadratini: quanta energia per un'immagine e quanta per un video",
+      "[Lezione 4, Quanto consuma?](#docenti-4-energia)",
+      "Disegnati per il corso"
+     ],
+     [
+      "Foto: i timbri su un passaporto; due banconote da 5 euro; vasetti con l'etichetta",
+      "[Lezione 4, Riconoscere i contenuti AI: C2PA e watermark](#docenti-4-riconoscere)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Darren Foreman](https://www.flickr.com/photos/dsf/12692000325); [Sean MacEntee](https://www.flickr.com/photos/smemon/9217255690); [May Race](https://www.flickr.com/photos/mayrace/3801631147)"
+     ],
+     [
+      "Foto: una mano aperta; l'insegna di un ristorante; un paio di orecchini uguali",
+      "[Lezione 4, Insegnare a guardare: indicatori pratici (1/2)](#docenti-4-guardare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Saroj Regmi](https://www.flickr.com/photos/blahman/287317278); [VasenkaPhotography](https://www.flickr.com/photos/vasenka/15904205950); [Alden Chadwick](https://www.flickr.com/photos/aldenchadwick/14898837373/)"
+     ],
+     [
+      "Foto: due ombre lunghe su un prato; un occhio visto da vicino; luci sfocate sullo sfondo",
+      "[Lezione 4, Insegnare a guardare: indicatori pratici (2/2)](#docenti-4-guardare-seguito)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [BenGrantham](https://www.flickr.com/photos/ijammin/3139226726); [Brian Wright](https://www.flickr.com/photos/baronbrian/6354048); [{ pranav }](https://www.flickr.com/photos/neychurluvr/3611966967)"
      ],
      [
       "Un altoparlante intelligente con uno schermo pieno di scritte",
@@ -339,9 +642,254 @@
       "Creata con l'IA dall'autore del corso"
      ],
      [
-      "Quadratini: quanta energia per un'immagine e quanta per un video",
-      "[Lezione 4, Quanto consuma?](#docenti-4-energia)",
-      "Disegnati per il corso"
+      "Foto: una docente scrive seduta alla cattedra. Dietro, la lavagna è piena di parole greche. Foto d'epoca in bianco e nero",
+      "[Lezione 5, IA per il lavoro del docente](#docenti-5-copertina)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [City of Vancouver Archives](https://www.flickr.com/photos/vancouver-archives/6345489958)"
+     ],
+     [
+      "Foto: una scrivania la sera: una lampada accesa, una tazza, fogli scritti a mano e penne",
+      "[Lezione 5, Tre domande per cominciare](#docenti-5-per-cominciare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Kim Schuster](https://www.flickr.com/photos/timmielee5359/15414821146)"
+     ],
+     [
+      "Foto: un docente, di spalle, disegna alla lavagna; penne, gomma e mine sopra un quaderno a righe; un paio di cuffie bianche con il microfono; un foglio a righe pieno di calcoli scritti a penna; cassette della posta rosse, in fila; una grande sala di lettura vista dall'alto, con i tavoli a raggiera",
+      "[Lezione 5, Dove l'IA può aiutare il docente](#docenti-5-sei-aree)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [ICTP-SAIFR](https://www.flickr.com/photos/93319111@N04/9091331711); [Kanko*](https://www.flickr.com/photos/kankan/102924259); [Timothy Takemoto](https://www.flickr.com/photos/nihonbunka/46329607); [Jayel Aheram](https://www.flickr.com/photos/aheram/5864814103); [Vernon Chan](https://www.flickr.com/photos/vernieman/8212876910); [Paul Downey](https://www.flickr.com/photos/psd/3563352/)"
+     ],
+     [
+      "Foto: una lampadina accesa; il ponte dell'acquedotto romano di Pont du Gard, in Francia; disegno di un vaso sanguigno con i globuli rossi che scorrono; una lente d'ingrandimento sopra un foglio stampato",
+      "[Lezione 5, Preparare una lezione: dal foglio bianco al canovaccio](#docenti-5-canovaccio)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Olga Reznik](https://www.flickr.com/photos/belobaba/6058142799); [MCAD Library](https://www.flickr.com/photos/69184488@N06/11971413666); [Zappys Technology Solutions](https://www.flickr.com/photos/102642344@N02/10185503285); [Siri Hardeland](https://www.flickr.com/photos/sirihardeland/5432836109)"
+     ],
+     [
+      "Disegno della pagina di Gemini Notebook, in tre colonne: a sinistra le fonti, al centro le domande e le risposte con i numeri delle citazioni, a destra i materiali da creare",
+      "[Lezione 5, NotebookLM: lo studio personale del docente](#docenti-5-notebook)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: un microfono da studio; una fila di cartelle colorate piene di fogli; due pile di libri antichi su un tavolo della biblioteca",
+      "[Lezione 5, Tre usi tipici per un docente](#docenti-5-notebook-casi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Matthew Keefe](https://www.flickr.com/photos/mkeefe/2349283746); [University of Michigan Library](https://www.flickr.com/photos/mlibrary/2229783442); [Brian Turner](https://www.flickr.com/photos/60588258@N00/4044983693)"
+     ],
+     [
+      "La scheda facilitata: caratteri grandi, poche parole, tre torte divise in 2, 4 e 8 fette",
+      "[Lezione 5, Esempio: una scheda differenziata in pochi minuti](#docenti-5-tre-versioni)",
+      "Dalla scheda PDF del corso"
+     ],
+     [
+      "La scheda base: sei esercizi con le frazioni da completare e un problema",
+      "[Lezione 5, Esempio: una scheda differenziata in pochi minuti](#docenti-5-tre-versioni)",
+      "Dalla scheda PDF del corso"
+     ],
+     [
+      "La scheda avanzata: dalle frazioni alle percentuali, e una sfida",
+      "[Lezione 5, Esempio: una scheda differenziata in pochi minuti](#docenti-5-tre-versioni)",
+      "Dalla scheda PDF del corso"
+     ],
+     [
+      "Foto: un pallottoliere di legno; una fila di dizionari di francese e inglese; una mano scrive un elenco di cose da fare; un telescopio in una stanza",
+      "[Lezione 5, Inclusione: l'IA come alleato per BES e DSA](#docenti-5-inclusione)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [IvanWalsh.com](https://www.flickr.com/photos/ivanwalsh/4696047060); [Tim Green](https://www.flickr.com/photos/atoach/4954528861); [John Athayde](https://www.flickr.com/photos/boboroshi/389742616/); [David DeHetre](https://www.flickr.com/photos/davedehetre/4773216912)"
+     ],
+     [
+      "Foto: un'aula per la formazione, con i banchi pronti e nessuno dentro; l'aula della Camera dei deputati vista dall'alto",
+      "[Lezione 5, Le regole italiane per usare l'IA a scuola](#docenti-5-regole)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [vijay chennupati](https://www.flickr.com/photos/vijay_chennupati/6805932845/); [Maurizio Lupi](https://www.flickr.com/photos/mauriziolupi/5208949152)"
+     ],
+     [
+      "Foto: un libro aperto con una penna e una matita sopra; un lucchetto chiude uno sportello rosso",
+      "[Lezione 5, Nel 2026: due norme nuove](#docenti-5-regole-nuove)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [UBC Learning Commons](https://www.flickr.com/photos/56866338@N06/5364477116); [allispossible.org.uk](https://www.flickr.com/photos/wheatfields/2497773762)"
+     ],
+     [
+      "Disegno di una pagina di impostazioni con due interruttori spenti: migliora il modello per tutti, cronologia delle chat",
+      "[Lezione 5, Buona pratica: due impostazioni da controllare](#docenti-5-impostazioni)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: una facciata con due finestre: quella di destra è vera, quella di sinistra è dipinta sul muro; una strada con una fila di case tutte uguali; un telefono usato come navigatore, sul cruscotto di un'automobile; una clessidra in bianco e nero",
+      "[Lezione 5, Le quattro trappole più comuni](#docenti-5-trappole)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Stephane Mignon](https://www.flickr.com/photos/topsteph53/9102911700); [Christopher Chappelear](https://www.flickr.com/photos/chaps/88663656); [James Cridland](https://www.flickr.com/photos/jamescridland/6129777415); [Filipe Peregrino](https://www.flickr.com/photos/pinho/200684463)"
+     ],
+     [
+      "Foto: il corridoio di una biblioteca tra due alti scaffali di libri; due mani scrivono su una vecchia macchina da scrivere; i tasti di una calcolatrice, da vicino",
+      "[Lezione 5, È già successo](#docenti-5-successo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Ben Becker](https://www.flickr.com/photos/brokentrinkets/2388343729); [Szabolcs](https://www.flickr.com/photos/xewboy/7656416920); [Horia Varlan](https://www.flickr.com/photos/horiavarlan/4273218725)"
+     ],
+     [
+      "Foto: le mani di una persona anziana sfogliano un quaderno pieno di appunti a penna",
+      "[Lezione 5, «Ha copiato da ChatGPT»: come gestire la questione](#docenti-5-ha-copiato)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Susanna Bolle](https://www.flickr.com/photos/s-timestwo/5897095741)"
+     ],
+     [
+      "Foto: una bussola su un tavolo di legno",
+      "[Lezione 5, Cinque principi per usarla bene](#docenti-5-principi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [bfishadow](https://www.flickr.com/photos/bfishadow/4273212633)"
+     ],
+     [
+      "Foto: montagne rocciose sopra un prato verde, sotto un cielo azzurro",
+      "[Lezione 5, Il prompt della scheda, pezzo per pezzo](#docenti-5-scheda-esempio)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Robert J Heath](https://www.flickr.com/photos/67769979@N06/17845434596)"
+     ],
+     [
+      "Foto: il corridoio luminoso di una scuola, con le scale a destra",
+      "[Lezione 5, Grazie!](#docenti-5-grazie)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Clemens v. Vogelsang](https://www.flickr.com/photos/vauvau/5799066921)"
+     ],
+     [
+      "Foto: una vecchia porta di legno scrostata, chiusa con un lucchetto",
+      "[Lezione 6, Etica, privacy e quadro normativo](#docenti-6-copertina)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Jon Robson](https://www.flickr.com/photos/jdlrobson/6532364663)"
+     ],
+     [
+      "Foto: un salotto in bianco e nero: solo due poltrone, una di fronte all'altra, sono rosse",
+      "[Lezione 6, Tre domande per cominciare](#docenti-6-per-cominciare)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Raffi Asdourian](https://www.flickr.com/photos/zaffi/2043780162)"
+     ],
+     [
+      "Foto: tre dadi trasparenti in fila; un lucchetto su una porta di legno blu; due mani tengono aperta una mappa, con una bussola appoggiata sopra; un vecchio palo con molti cartelli stradali, ognuno in una direzione",
+      "[Lezione 6, Obiettivi della lezione](#docenti-6-obiettivi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Dicemanic](https://www.flickr.com/photos/dicemanic/19743895); [bixentro](https://www.flickr.com/photos/bixentro/346558163); [virtualtitus](https://www.flickr.com/photos/78364610@N04/7038287233); [Ruth Hartnup](https://www.flickr.com/photos/ruthanddave/20364456591)"
+     ],
+     [
+      "Un barattolo di vetro con cento biglie: novanta blu e dieci rosa",
+      "[Lezione 6, Bias algoritmico: cos'è e da dove nasce](#docenti-6-bias)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: un martelletto di legno da giudice; una persona, di spalle, legge fogli e buste sparsi su un tavolo; una telecamera di sorveglianza su un muro; una rievocazione storica: persone vestite da vichinghi, con elmi e lance",
+      "[Lezione 6, Quattro casi che hanno fatto la storia](#docenti-6-quattro-casi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [jkbeitz](https://www.flickr.com/photos/jkbeitz/6980211433); [Tim Pierce](https://www.flickr.com/photos/qwrrty/12129159284); [Ervins Strauhmanis](https://www.flickr.com/photos/ervins_strauhmanis/14550466174); [Rigel](https://www.flickr.com/photos/jrigol/395515781)"
+     ],
+     [
+      "Due gruppi di dieci persone che non hanno fatto niente: in ognuno, tre sono segnalate per errore",
+      "[Lezione 6, Giusto per chi? Due idee di giustizia](#docenti-6-giusto-per-chi)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Due gruppi di dieci persone segnalate: in ognuno, sei hanno poi commesso un reato",
+      "[Lezione 6, Giusto per chi? Due idee di giustizia](#docenti-6-giusto-per-chi)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: una dottoressa in camice accanto a un microscopio, in una foto del 1999; una penna rossa segna le risposte giuste su un foglio di divisioni; le mani di un vasaio modellano un vaso sul tornio",
+      "[Lezione 6, Cosa significa tutto questo per la scuola](#docenti-6-scuola)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Seattle Municipal Archives](https://www.flickr.com/photos/seattlemunicipalarchives/4075303641); [aotaro](https://www.flickr.com/photos/aotaro/20786659744); [Walt Stoneburner](https://www.flickr.com/photos/waltstoneburner/5745387762)"
+     ],
+     [
+      "Foto: vecchie valigie di cuoio, e in mezzo una piccola valigia blu; le bandiere degli Stati davanti al Parlamento europeo; una caraffa di vetro trasparente su fondo nero; un lucchetto a combinazione appoggiato accanto a una tastiera",
+      "[Lezione 6, Privacy e GDPR: i 4 obblighi](#docenti-6-gdpr)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Drew Coffman](https://www.flickr.com/photos/drewcoffman/4603358068); [Gideon Benari](https://www.flickr.com/photos/solvencyiiwire/7172482180); [Eric.Ray](https://www.flickr.com/photos/12707238@N00/17909017672); [rjp](https://www.flickr.com/photos/zimpenfish/5655704124)"
+     ],
+     [
+      "Foto: vecchi banchi di legno in un'aula luminosa, senza nessuno; una piccola webcam vista da vicino",
+      "[Lezione 6, E le scuole? Due multe vere](#docenti-6-casi-scuola)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Tony Austin](https://www.flickr.com/photos/tonyaustin/1251809592); [Ananta Bhadra Lamichhane](https://www.flickr.com/photos/anantablamichhane/1481404346)"
+     ],
+     [
+      "Foto: un vecchio telefono nero con il disco dei numeri; i tasti di un computer, da vicino",
+      "[Lezione 6, Tre casi che possono capitare in classe](#docenti-6-tre-casi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Jim, the Photographer](https://www.flickr.com/photos/jcapaldi/8253363398); [Peter Harrison](https://www.flickr.com/photos/devcentre/23998675)"
+     ],
+     [
+      "Una bilancia: su un piatto il simbolo del diritto d'autore, sull'altro un ingranaggio con la scritta IA",
+      "[Lezione 6, Diritti d'autore: cosa si può usare in classe](#docenti-6-copyright)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: una pagina di un vecchio diario, scritta a mano in corsivo",
+      "[Lezione 6, Attività pratica: un caso etico in piccoli gruppi](#docenti-6-caso)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Sybil Liberty](https://www.flickr.com/photos/psyliby/5590283650)"
+     ],
+     [
+      "Foto: un piccolo cancello di legno in mezzo a un prato",
+      "[Lezione 6, Le regole della scuola in una pagina](#docenti-6-regole-istituto)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Sarah Stewart](https://www.flickr.com/photos/sarahmstewart/6870859614)"
+     ],
+     [
+      "Foto: la bandiera dell'Unione europea nel vento",
+      "[Lezione 6, In sintesi](#docenti-6-sintesi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [R/DV/RS](https://www.flickr.com/photos/redvers/2453082354)"
+     ],
+     [
+      "Foto: un faro bianco in fondo a un lungo molo di pietra",
+      "[Lezione 6, Grazie!](#docenti-6-grazie)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Julius Seizure](https://www.flickr.com/photos/dparikh/114371026)"
+     ],
+     [
+      "Foto: una sfera di vetro tra le nuvole: dentro si vede un paesaggio, con il cielo e gli alberi",
+      "[Lezione 7, IA, società e futuro](#docenti-7-copertina)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Pete G](https://www.flickr.com/photos/pgenterprises/19235318748)"
+     ],
+     [
+      "Foto: una persona con la maschera salda un pezzo di metallo, tra le scintille; due tralicci dell'alta tensione contro il cielo della sera; un vecchio mappamondo visto da vicino: la costa della Cina e l'isola di Taiwan; un'aula vuota, con i banchi in ordine e la lavagna",
+      "[Lezione 7, Cosa esploreremo, con quale prospettiva](#docenti-7-esploreremo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Julian Carvajal](https://www.flickr.com/photos/31381897@N03/3967634792); [Chad Cooper](https://www.flickr.com/photos/chadcooperphotos/8917911631); [gadgetdude](https://www.flickr.com/photos/gadgetdude/1307495587); [Vincent Li](https://www.flickr.com/photos/hunter0405/5608795043)"
+     ],
+     [
+      "Foto: operai su un ponteggio sospeso, davanti alla facciata di un palazzo in costruzione; una persona con la divisa blu da infermiera; una panchina vuota davanti al mare",
+      "[Lezione 7, Lavori meno esposti: che cosa hanno in comune](#docenti-7-meno-esposti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Ron Cogswell](https://www.flickr.com/photos/22711505@N05/8686518779); [Isle of Man Government](https://www.flickr.com/photos/govim/9041497638); [Ken Banks](https://www.flickr.com/photos/kiwanja/6935202024/in/photostream/)"
+     ],
+     [
+      "Foto: la radiografia di una mano",
+      "[Lezione 7, «Smettete di formare radiologi»: come è andata](#docenti-7-radiologi)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Rahim Packir Saibo](https://www.flickr.com/photos/therahim/5587920310)"
+     ],
+     [
+      "Foto: una fila di armadietti rossi in un corridoio; un impianto di riscaldamento, con la caldaia, i tubi e due serbatoi",
+      "[Lezione 7, «Prof, perché devo studiare?»: che cosa rispondete?](#docenti-7-domanda-alunno)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [SickestFame](https://www.flickr.com/photos/75030458@N08/6849508067); [Bryn Pinzgauer](https://www.flickr.com/photos/12394349@N06/3376192167)"
+     ],
+     [
+      "Schema di un data center: entrano elettricità e acqua, escono calore, vapore e, se l'elettricità viene da gas o carbone, anidride carbonica",
+      "[Lezione 7, L'impronta ecologica dell'IA](#docenti-7-impronta)",
+      "Disegnata per il corso"
+     ],
+     [
+      "Foto: grossi tubi colorati di un impianto, con valvole e manometri; l'acqua scende da una piccola diga di pietra; una lunga fila di pannelli solari in un prato",
+      "[Lezione 7, Soluzioni che stanno emergendo](#docenti-7-soluzioni)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [dogolaca](https://www.flickr.com/photos/dongoldberg/5172097489); [Charles D P Miller](https://www.flickr.com/photos/cdpm/3644090004); [dirvish](https://www.flickr.com/photos/dirvish/2557750930)"
+     ],
+     [
+      "Foto: uno smartphone acceso su un tavolo; due palazzi di notte, con alcune finestre accese",
+      "[Lezione 7, Quattro confronti famosi, controllati](#docenti-7-confronti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Calgary Reviews](https://www.flickr.com/photos/calgaryreviews/5584312278); [zobaken](https://www.flickr.com/photos/zobaken/14491288256)"
+     ],
+     [
+      "Foto: un grande ponte di ferro con la bandiera degli Stati Uniti; la bandiera della Repubblica popolare cinese",
+      "[Lezione 7, Geopolitica dell'IA: tre approcci, tre filosofie](#docenti-7-tre-approcci)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Anthony Quintano](https://www.flickr.com/photos/quintanomedia/7510556732); [Philip Jägenstedt](https://www.flickr.com/photos/foolip/2489526032)"
+     ],
+     [
+      "Foto: i tetti rossi e i campanili di Tallinn, in Estonia; la Città Proibita a Pechino, con molti visitatori; vecchi banchi di legno illuminati dal sole",
+      "[Lezione 7, E a scuola? Quattro Paesi, quattro scelte](#docenti-7-scuole-mondo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [Enrico](https://www.flickr.com/photos/onefromrome/1259031995); [Dave Proffer](https://www.flickr.com/photos/deepphoto/3019178959); [Tony Austin](https://www.flickr.com/photos/tonyaustin/1251809592)"
+     ],
+     [
+      "Foto: un grande modello di molecola, con palline colorate contro il cielo",
+      "[Lezione 7, Realistico: quattro cose da conoscere](#docenti-7-in-arrivo)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [zeevveez](https://www.flickr.com/photos/zeevveez/6981912551)"
+     ],
+     [
+      "Foto: il quadrante di un vecchio barometro francese, da «tempesta» a «molto secco»",
+      "[Lezione 7, Quando arriverà? Dipende dalla domanda](#docenti-7-esperti)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Mark Morgan](https://www.flickr.com/photos/markmorgantrinidad/15228911309)"
+     ],
+     [
+      "Foto: due persone studiano una carta geografica, con una bussola appoggiata sopra; un faro bianco davanti al mare; una piazza piena di persone, tra vecchi palazzi; un pavimento di piastrelle colorate: tanti pezzi, un disegno solo; tre gusci d'uovo da cui spuntano piccoli germogli",
+      "[Lezione 7, Il ruolo del docente non si svuota: si rafforza](#docenti-7-docente)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliate: [virtualtitus](https://www.flickr.com/photos/78364610@N04/7038287233); [FotoSleuth](https://www.flickr.com/photos/51811543@N08/15842553442); [Gary Bembridge](https://www.flickr.com/photos/tipsfortravellers/15801096101); [Francois Jordaan](https://www.flickr.com/photos/fjordaan/1921124); [Tess Watson](https://www.flickr.com/photos/tessawatson/397864249)"
+     ],
+     [
+      "Foto: due penne stilografiche nere su un foglio bianco",
+      "[Lezione 7, Lettera al sé del 2030](#docenti-7-lettera)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Charles Barilleaux](https://www.flickr.com/photos/bontempscharly/12134977656)"
+     ],
+     [
+      "Foto: un vecchio cartello stradale con quattro direzioni, in campagna",
+      "[Lezione 7, Cosa portarsi a casa, dall'intero corso](#docenti-7-sette-lezioni)",
+      "Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.it), ritagliata: [Eamon Curry](https://www.flickr.com/photos/eamoncurry/5679593443)"
      ]
     ]
    }

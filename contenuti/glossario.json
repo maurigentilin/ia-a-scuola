@@ -31,6 +31,17 @@
    ]
   },
   {
+   "termine": "AGI",
+   "anche": [
+    "intelligenza artificiale generale",
+    "IA generale",
+    "IA forte"
+   ],
+   "testo": "Un'intelligenza artificiale capace di fare qualunque compito come una persona, o meglio. Oggi non esiste.",
+   "esempio": "La stessa macchina che cucina, consola un amico, ripara un tubo e scrive una legge.",
+   "attenzione": "Non c'è accordo né su quando arriverà né su che cosa voglia dire. Diffidare di chi dà una data sicura."
+  },
+  {
    "termine": "AI Act",
    "anche": [
     "regolamento europeo"
@@ -38,6 +49,15 @@
    "testo": "Il regolamento europeo sull'intelligenza artificiale, (UE) 2024/1689. Divide gli usi in livelli di rischio.",
    "esempio": "A scuola: vietato leggere le emozioni, obblighi severi per chi valuta con un programma.",
    "attenzione": "Si applica a tappe: il rischio alto da dicembre 2027."
+  },
+  {
+   "termine": "Alfabetizzazione all'IA",
+   "anche": [
+    "AI literacy"
+   ],
+   "testo": "Sapere abbastanza dell'intelligenza artificiale per usarla con giudizio: che cosa fa, dove sbaglia, quali regole ci sono.",
+   "esempio": "Un docente che sa perché un chatbot inventa le fonti, e le controlla.",
+   "attenzione": "La chiede l'AI Act, articolo 4, a chi usa l'IA per lavoro. Non dice quante ore servono."
   },
   {
    "termine": "Algoritmo",
@@ -82,6 +102,15 @@
    "attenzione": "Preparare gli esempi richiede molto lavoro umano."
   },
   {
+   "termine": "Base giuridica",
+   "anche": [
+    "basi giuridiche"
+   ],
+   "testo": "Il motivo previsto dalla legge per poter usare i dati di una persona.",
+   "esempio": "La scuola tiene il registro perché è un suo compito: non deve chiedere il consenso.",
+   "attenzione": "Il consenso è solo una delle basi possibili."
+  },
+  {
    "termine": "Batch",
    "anche": [
     "lotto"
@@ -114,10 +143,21 @@
    "attenzione": "Nella lezione 2 «bias» è anche il numero di partenza di un neurone. Stessa parola, due significati."
   },
   {
+   "termine": "Bolla speculativa",
+   "testo": "Quando il prezzo di qualcosa sale solo perché tutti pensano che salirà ancora. Poi, a volte, crolla.",
+   "esempio": "Le aziende di Internet nel 2000: molte fallirono, Internet restò.",
+   "attenzione": "Una bolla non vuol dire che la tecnologia non serve."
+  },
+  {
    "termine": "Chatbot",
    "testo": "Un programma con cui si conversa, scrivendo o parlando.",
    "esempio": "ChatGPT, Claude, Gemini, Copilot. Il primo fu ELIZA, nel 1966.",
    "attenzione": "Risponde come una persona, ma non lo è."
+  },
+  {
+   "termine": "Chip",
+   "testo": "La piastrina che fa i calcoli dentro un computer. Per l'IA ne servono di molto potenti, a migliaia.",
+   "esempio": "Quelli più avanzati escono quasi tutti da fabbriche di Taiwan."
   },
   {
    "termine": "Clonazione della voce",
@@ -131,6 +171,15 @@
    "attenzione": "Senza il consenso della persona è illecito e può essere un reato."
   },
   {
+   "termine": "Cloud",
+   "anche": [
+    "nuvola"
+   ],
+   "testo": "Computer di un'altra azienda, usati attraverso Internet e pagati come un affitto.",
+   "esempio": "I documenti di Google Drive non stanno nel nostro computer, ma nel suo.",
+   "attenzione": "La nuvola è un edificio: ha un indirizzo, un proprietario e una bolletta."
+  },
+  {
    "termine": "Compiacenza",
    "anche": [
     "sycophancy",
@@ -141,6 +190,11 @@
    "attenzione": "Se cambia idea perché insistiamo, non vuol dire che avevamo ragione."
   },
   {
+   "termine": "Comunità di pratica",
+   "testo": "Un gruppo di colleghi che si vede regolarmente per raccontarsi che cosa ha provato, e che cosa non ha funzionato.",
+   "esempio": "Quattro docenti, un'ora al mese, una cartella in comune."
+  },
+  {
    "termine": "Content Credentials",
    "anche": [
     "C2PA"
@@ -148,6 +202,17 @@
    "testo": "L'etichetta digitale di un'immagine: chi l'ha fatta, con quale programma, quando, che cosa è stato cambiato. Segue uno standard che si chiama C2PA.",
    "esempio": "Si legge sul sito contentcredentials.org/verify.",
    "attenzione": "Sta nel file, non nei pixel: uno screenshot o una chat di solito la cancellano."
+  },
+  {
+   "termine": "Data center",
+   "anche": [
+    "data centre",
+    "centro dati",
+    "centri di calcolo"
+   ],
+   "testo": "Un edificio pieno di computer sempre accesi. Lì girano i siti, i video, i chatbot.",
+   "esempio": "In Italia sono 262, quasi metà in Lombardia.",
+   "attenzione": "Usa molta elettricità, e spesso acqua per raffreddarsi."
   },
   {
    "termine": "Data limite",
@@ -168,6 +233,27 @@
    "attenzione": "Se negli esempi manca qualcuno, il programma sbaglierà proprio con lui."
   },
   {
+   "termine": "Dato anonimo",
+   "anche": [
+    "anonimo",
+    "anonimi",
+    "forma anonima",
+    "anonimizzati"
+   ],
+   "testo": "Un'informazione da cui nessuno può più capire di chi si parla.",
+   "esempio": "«Una classe di 22 alunni di 12 anni», senza il nome della scuola.",
+   "attenzione": "Scrivere «Studente A» al posto del nome aiuta, ma non sempre basta: contano anche i fatti raccontati."
+  },
+  {
+   "termine": "Dato personale",
+   "anche": [
+    "dati personali"
+   ],
+   "testo": "Ogni informazione che fa riconoscere una persona: il nome, una foto, la voce, un voto, o più indizi messi insieme.",
+   "esempio": "«L'unico della classe arrivato dall'Ucraina»: il nome non c'è, ma in quella scuola tutti capiscono chi è.",
+   "attenzione": "Una diagnosi è un dato sulla salute: è tra i più protetti."
+  },
+  {
    "termine": "Deep learning",
    "sigla": "DL",
    "anche": [
@@ -182,6 +268,30 @@
    "testo": "Immagine, voce o video artificiale che sembra vero e riguarda persone, luoghi o fatti reali.",
    "esempio": "Il video di un cantante che dice una cosa mai detta.",
    "attenzione": "Diffonderne uno che danneggia una persona è un reato."
+  },
+  {
+   "termine": "Diritto d'autore",
+   "anche": [
+    "diritti d'autore",
+    "copyright"
+   ],
+   "testo": "La legge che protegge chi crea un'opera. Dice chi può copiarla, cambiarla, pubblicarla.",
+   "esempio": "In aula si può leggere una pagina di un romanzo, citando autore e titolo.",
+   "attenzione": "In Italia dura fino a 70 anni dopo la morte dell'autore."
+  },
+  {
+   "termine": "Effetto rimbalzo",
+   "testo": "Una cosa diventa più efficiente, costa meno, e allora la usiamo di più. Alla fine il consumo totale cresce.",
+   "esempio": "Lampadine che consumano poco, lasciate accese tutta la notte."
+  },
+  {
+   "termine": "Equità",
+   "anche": [
+    "giustizia di un algoritmo"
+   ],
+   "testo": "Quando un programma tratta in modo giusto persone e gruppi diversi. Le definizioni di «giusto» sono più di una, e a volte si escludono.",
+   "esempio": "Stessi errori in ogni gruppo, oppure stesso significato del punteggio in ogni gruppo.",
+   "attenzione": "Quale conta di più lo decidono le persone, non il programma."
   },
   {
    "termine": "Etichetta",
@@ -200,6 +310,23 @@
     "classe",
     "classi"
    ]
+  },
+  {
+   "termine": "Fair use",
+   "testo": "Una regola degli Stati Uniti che in certi casi permette di usare un'opera senza chiedere il permesso.",
+   "esempio": "Ci si appellano le aziende dell'IA, quando sono accusate di aver copiato libri e articoli.",
+   "attenzione": "In Italia non esiste: valgono gli articoli 70 e 70-bis della legge sul diritto d'autore."
+  },
+  {
+   "termine": "Falso allarme",
+   "anche": [
+    "falsi allarmi",
+    "falso positivo",
+    "falsi positivi"
+   ],
+   "testo": "Quando un programma segnala qualcosa che non c'è.",
+   "esempio": "Un tema scritto da un alunno, che il rilevatore attribuisce all'IA.",
+   "attenzione": "Se quasi nessuno ha copiato, tra gli accusati gli innocenti possono essere la maggioranza."
   },
   {
    "termine": "Feature",
@@ -259,6 +386,31 @@
    ]
   },
   {
+   "termine": "Garante per la privacy",
+   "anche": [
+    "Garante Privacy",
+    "Garante"
+   ],
+   "testo": "L'autorità italiana che controlla come si usano i dati personali. Può fermare un servizio e dare multe.",
+   "esempio": "Nel 2023 ha fermato ChatGPT in Italia per circa un mese.",
+   "attenzione": "Le sue decisioni si possono contestare: la multa a OpenAI è stata annullata da un tribunale nel 2026."
+  },
+  {
+   "termine": "Garbage in, garbage out",
+   "testo": "«Se entra spazzatura, esce spazzatura»: con esempi sbagliati anche un buon programma dà risposte sbagliate.",
+   "esempio": "Un barattolo con 90 biglie blu e 10 rosa: il neurone riconosce bene solo le blu.",
+   "attenzione": "Vale anche per i prompt."
+  },
+  {
+   "termine": "GDPR",
+   "anche": [
+    "regolamento europeo sulla privacy"
+   ],
+   "testo": "Il regolamento europeo che protegge i dati personali, (UE) 2016/679. Si applica dal 2018.",
+   "esempio": "La scuola chiede solo i dati che le servono e spiega alle famiglie che cosa ne fa.",
+   "attenzione": "Vale anche quando i dati li inserisce un docente in un chatbot."
+  },
+  {
    "termine": "GPU",
    "anche": [
     "scheda grafica",
@@ -273,6 +425,44 @@
    "testo": "Sistemi capaci di produrre contenuti nuovi (testo, immagini, audio, video) a partire da una richiesta.",
    "esempio": "Una poesia, un disegno o una canzone nati da una frase.",
    "attenzione": "«Nuovo» non vuol dire originale: nasce da ciò che il programma ha già visto."
+  },
+  {
+   "termine": "IA sul dispositivo",
+   "anche": [
+    "on-device"
+   ],
+   "testo": "Un modello piccolo che lavora dentro il telefono o il computer, senza mandare i dati su Internet.",
+   "esempio": "La tastiera che suggerisce la parola dopo, anche in modalità aereo.",
+   "attenzione": "I dati restano nel dispositivo. Ma un modello piccolo sa fare meno cose."
+  },
+  {
+   "termine": "Indice Gulpease",
+   "anche": [
+    "Gulpease"
+   ],
+   "testo": "Un numero da 0 a 100 che dice quanto è facile leggere un testo italiano. Conta le lettere, le parole e le frasi.",
+   "esempio": "Sotto 60 il testo è difficile per chi ha la licenza media, sotto 80 per chi ha la licenza elementare.",
+   "attenzione": "Non guarda il significato: una frase corta può essere oscura lo stesso."
+  },
+  {
+   "termine": "Informativa",
+   "anche": [
+    "informative"
+   ],
+   "testo": "Il foglio che spiega quali dati si usano, perché, per quanto tempo e a chi rivolgersi.",
+   "esempio": "Quello che la famiglia riceve prima che la classe usi uno strumento nuovo.",
+   "attenzione": "Informare e chiedere il permesso sono due cose diverse."
+  },
+  {
+   "termine": "Iterare",
+   "anche": [
+    "iterazione",
+    "iterazioni",
+    "iterano"
+   ],
+   "testo": "Migliorare una risposta un passo alla volta, con altre richieste nella stessa conversazione.",
+   "esempio": "«Va bene, ma accorcia le frasi». Poi: «Aggiungi un disegno per ogni esercizio».",
+   "attenzione": "Dopo 3 o 4 tentativi conviene cambiare strada: un prompt nuovo, o carta e penna."
   },
   {
    "termine": "LLM",
@@ -301,6 +491,11 @@
    "attenzione": "Si possono togliere o cambiare. Prima di pubblicare una foto conviene controllarli."
   },
   {
+   "termine": "Minimizzazione",
+   "testo": "Usare solo i dati che servono davvero, e nessuno di più.",
+   "esempio": "Per adattare una scheda basta scrivere «frasi brevi, caratteri grandi». La diagnosi non serve."
+  },
+  {
    "termine": "Modello",
    "anche": [
     "modello addestrato"
@@ -309,6 +504,16 @@
    "esempio": "Il file che si scarica da Teachable Machine alla fine della lezione 2.",
    "attenzione": "Non è un archivio di foto o di testi, anche se a volte ne ricorda dei pezzi.",
    "automatico": false
+  },
+  {
+   "termine": "Modello aperto",
+   "anche": [
+    "modelli aperti",
+    "open source"
+   ],
+   "testo": "Un modello che si può scaricare, usare sui propri computer e modificare.",
+   "esempio": "Molti modelli cinesi e quelli della francese Mistral.",
+   "attenzione": "«Aperto» non vuol dire che si sappia con quali testi è stato addestrato."
   },
   {
    "termine": "Modello che ragiona",
@@ -349,6 +554,15 @@
    "testo": "Un piccolo calcolo: moltiplica ogni numero che riceve per un peso, somma tutto, aggiunge il bias e trasforma il risultato in una risposta.",
    "esempio": "I tre amici della lezione 2: tre opinioni, tre pesi, una decisione.",
    "attenzione": "Il Perceptron del 1958 è il primo che impara. Quello vero, nel cervello, è molto più complicato."
+  },
+  {
+   "termine": "Omogeneizzazione",
+   "anche": [
+    "materiali simili"
+   ],
+   "testo": "Quando tutti usano lo stesso strumento, i testi finiscono per somigliarsi.",
+   "esempio": "Dieci docenti chiedono «una scheda sull'autunno»: arrivano dieci schede quasi uguali.",
+   "attenzione": "Il rimedio è metterci del proprio: un esempio della classe, un luogo vero, una domanda sentita ieri."
   },
   {
    "termine": "Overfitting",
@@ -420,6 +634,17 @@
    "attenzione": "Una richiesta scritta bene non garantisce una risposta vera."
   },
   {
+   "termine": "Pseudonimo",
+   "anche": [
+    "pseudonimi",
+    "pseudonimizzazione",
+    "pseudonimizzati"
+   ],
+   "testo": "Un codice al posto del nome. Chi ha l'elenco sa ancora di chi si parla.",
+   "esempio": "«Alunno A», oppure K7T3.",
+   "attenzione": "Resta un dato personale. Per diventare anonimo, nessuno deve poter risalire alla persona."
+  },
+  {
    "termine": "Rete neurale",
    "sigla": "NN",
    "anche": [
@@ -430,6 +655,28 @@
    "testo": "Modelli matematici composti da neuroni artificiali interconnessi. Sono la base di tutto il deep learning.",
    "esempio": "La rete che riconosce i numeri nella lezione 2.",
    "attenzione": "Del cervello hanno solo il nome e l'idea di partenza."
+  },
+  {
+   "termine": "Rilevatore di testi dell'IA",
+   "anche": [
+    "rilevatore",
+    "rilevatori",
+    "programmi di rilevamento"
+   ],
+   "testo": "Un programma che dice quanto è probabile che un testo l'abbia scritto un'IA.",
+   "esempio": "Quello di OpenAI riconosceva 26 testi su 100 e accusava 9 innocenti su 100. È stato chiuso dopo sei mesi.",
+   "attenzione": "Non è una prova. E il testo di un alunno non si incolla in un servizio esterno."
+  },
+  {
+   "termine": "Risposta basata sui documenti",
+   "anche": [
+    "RAG",
+    "risponde sui documenti",
+    "risponde solo sui documenti"
+   ],
+   "testo": "Il programma prima cerca i passi più utili nei documenti caricati, poi scrive la risposta usando quelli.",
+   "esempio": "Gemini Notebook, che fino a luglio 2026 si chiamava NotebookLM.",
+   "attenzione": "Può scegliere il passo sbagliato. Per questo mette il numero della fonte: si apre e si legge."
   },
   {
    "termine": "RLHF",
@@ -449,10 +696,45 @@
    ]
   },
   {
+   "termine": "Scenario",
+   "anche": [
+    "scenari"
+   ],
+   "testo": "Una storia che comincia con «se»: racconta che cosa potrebbe succedere, a certe condizioni.",
+   "esempio": "Se l'IA corre e nessuno si prepara, crescono le tensioni sociali.",
+   "attenzione": "Non è una previsione: non dice che cosa succederà."
+  },
+  {
+   "termine": "Singolarità tecnologica",
+   "anche": [
+    "singolarità"
+   ],
+   "testo": "L'idea che un giorno le macchine si migliorino da sole, sempre più in fretta, e nessuno possa più prevedere niente.",
+   "attenzione": "È un'ipotesi molto discussa, non un fatto."
+  },
+  {
    "termine": "Sistema di IA",
    "testo": "Per la legge europea, un sistema che riceve dei dati e ne deduce previsioni, contenuti, raccomandazioni o decisioni.",
    "esempio": "Un chatbot. Un programma che riconosce le piante.",
    "attenzione": "Se segue solo regole scritte da persone, per la legge non è IA."
+  },
+  {
+   "termine": "Social scoring",
+   "anche": [
+    "punteggio sociale"
+   ],
+   "testo": "Dare un punteggio alle persone in base a come si comportano, e usarlo per trattarle meglio o peggio in situazioni che non c'entrano.",
+   "esempio": "Chi paga in ritardo una bolletta non può iscrivere i figli a una certa scuola.",
+   "attenzione": "In Europa è vietato dal 2 febbraio 2025: [AI Act, articolo 5](https://ai-act-service-desk.ec.europa.eu/it/ai-act/article-5)."
+  },
+  {
+   "termine": "Soglia",
+   "anche": [
+    "soglie"
+   ],
+   "testo": "Il numero da cui in su un programma dice «sì».",
+   "esempio": "Punteggio da 5 in su: «ad alto rischio».",
+   "attenzione": "Spostarla non toglie gli errori: cambia chi li paga."
   },
   {
    "termine": "Strato",
@@ -465,6 +747,16 @@
    "attenzione": "«Nascosto» vuol dire solo che sta in mezzo, non che è segreto."
   },
   {
+   "termine": "Supervisione umana",
+   "anche": [
+    "controllo umano",
+    "sorveglianza umana"
+   ],
+   "testo": "Una persona che capisce il programma guarda la risposta, e può cambiarla o rifiutarla.",
+   "esempio": "Il programma segnala un tema. Il docente legge le bozze e parla con l'alunno.",
+   "attenzione": "Firmare senza guardare non è supervisione."
+  },
+  {
    "termine": "Tasso di apprendimento",
    "anche": [
     "learning rate"
@@ -472,6 +764,15 @@
    "testo": "Quanto è grande ogni correzione dei pesi.",
    "esempio": "0,001: passi piccoli, ma sicuri.",
    "attenzione": "Se è troppo alto la rete salta da un errore all'altro."
+  },
+  {
+   "termine": "Titolare del trattamento",
+   "anche": [
+    "titolare"
+   ],
+   "testo": "Chi decide perché e come si usano i dati, e ne risponde.",
+   "esempio": "A scuola è l'istituto, con il suo dirigente. Non è il singolo docente, e nemmeno l'azienda del programma.",
+   "attenzione": "Il docente usa i dati seguendo le istruzioni della scuola."
   },
   {
    "termine": "Token",
@@ -490,6 +791,36 @@
    "testo": "Il tipo di rete neurale usato dagli LLM: guarda le parole di una frase tutte insieme, e non una dopo l'altra.",
    "esempio": "È la «T» di GPT.",
    "attenzione": "È nato nel 2017 per tradurre: scrivere testi è venuto dopo."
+  },
+  {
+   "termine": "Valutazione d'impatto",
+   "anche": [
+    "DPIA",
+    "FRIA"
+   ],
+   "testo": "Un esame dei rischi per le persone, fatto prima di usare uno strumento.",
+   "esempio": "Che cosa può andare storto se un programma legge i temi? Chi ci rimette? Come si evita?",
+   "attenzione": "La fa la scuola, con il responsabile della protezione dei dati."
+  },
+  {
+   "termine": "Vibe coding",
+   "testo": "Creare un programma descrivendolo a parole: il codice lo scrive l'IA.",
+   "esempio": "«Fammi un gioco per ripassare le tabelline, con dieci domande.»",
+   "attenzione": "Se nessuno sa leggere il codice, nessuno vede gli errori."
+  },
+  {
+   "termine": "Wattora",
+   "anche": [
+    "wattora (Wh)",
+    "chilowattora",
+    "kilowattora",
+    "terawattora",
+    "gigawattora",
+    "kWh"
+   ],
+   "testo": "La misura dell'energia: la potenza di un apparecchio per le ore in cui resta acceso.",
+   "esempio": "Una lampadina da 10 watt, in un'ora, usa 10 wattora. Una famiglia italiana, in un anno, circa 2.700 chilowattora.",
+   "attenzione": "Mille wattora sono un chilowattora. Un miliardo di chilowattora è un terawattora."
   }
  ]
 }

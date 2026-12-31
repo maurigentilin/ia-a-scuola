@@ -38,15 +38,18 @@
   },
   {
    "numero": 5,
-   "titolo": "IA per il lavoro del docente"
+   "titolo": "IA per il lavoro del docente",
+   "docenti": "docenti/lezione-5.json"
   },
   {
    "numero": 6,
-   "titolo": "Etica, privacy e quadro normativo"
+   "titolo": "Etica, privacy e quadro normativo",
+   "docenti": "docenti/lezione-6.json"
   },
   {
    "numero": 7,
-   "titolo": "IA, società e futuro"
+   "titolo": "IA, società e futuro",
+   "docenti": "docenti/lezione-7.json"
   }
  ],
  "documenti": [

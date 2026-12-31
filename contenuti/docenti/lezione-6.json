@@ -1,0 +1,2055 @@
+{
+ "prima": [
+  {
+   "testo": "Aprire il sito sul computer collegato alla LIM o al proiettore."
+  },
+  {
+   "testo": "Provare le due simulazioni: il barattolo e la soglia. Servono due minuti."
+  },
+  {
+   "testo": "Preparare i gruppi da 3 o 4 docenti per il caso etico, e fogli per gli appunti."
+  },
+  {
+   "testo": "Sapere se la scuola ha già regole sull'IA, e chi è il responsabile della protezione dei dati (DPO)."
+  },
+  {
+   "testo": "Ricontrollare le date e le norme: sono la parte che invecchia prima."
+  },
+  {
+   "testo": "Il quiz finale è in più: circa 5 minuti. Si può fare anche a casa."
+  }
+ ],
+ "breve": {
+  "minuti": 60,
+  "testo": "Il caso etico si discute tutti insieme, in dieci minuti: si legge, si cercano gli errori nella lettera, si guarda la risposta possibile. Nelle attività con i casi ne bastano quattro."
+ },
+ "parti": [
+  {
+   "titolo": "Apertura",
+   "minuti": 4,
+   "pagine": [
+    {
+     "id": "copertina",
+     "titolo": "Etica, privacy e quadro normativo",
+     "slide": "1",
+     "blocchi": [
+      {
+       "tipo": "copertina",
+       "immagine": {
+        "file": "l6-porta.jpg",
+        "descrizione": "Una vecchia porta di legno scrostata, chiusa con un lucchetto",
+        "libera": true,
+        "crediti": "Jon Robson, CC BY 2.0"
+       }
+      }
+     ]
+    },
+    {
+     "id": "per-cominciare",
+     "titolo": "Tre domande per cominciare",
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "grande": true,
+         "copri": true,
+         "voci": [
+          {
+           "testo": "Un computer può essere ingiusto? Contro chi?"
+          },
+          {
+           "testo": "Quali dati degli alunni abbiamo scritto in un programma, questa settimana?"
+          },
+          {
+           "testo": "Una famiglia chiede: «Usate l'IA con mio figlio?». Che cosa rispondiamo?"
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-poltrone.jpg",
+          "descrizione": "Un salotto in bianco e nero: solo due poltrone, una di fronte all'altra, sono rosse",
+          "libera": true,
+          "crediti": "Raffi Asdourian, CC BY 2.0"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Oggi non impariamo uno strumento. Impariamo *quando fermarci, e che cosa chiedere*."
+      }
+     ]
+    },
+    {
+     "id": "obiettivi",
+     "titolo": "Obiettivi della lezione",
+     "slide": "2",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Capire i rischi etici dell'IA, conoscere il quadro normativo italiano ed europeo, sapere come comportarsi in classe."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Riconoscere",
+         "immagine": {
+          "file": "l6-dadi.jpg",
+          "descrizione": "Tre dadi trasparenti in fila",
+          "libera": true,
+          "crediti": "Dicemanic, CC BY 2.0"
+         },
+         "testo": "Bias e discriminazioni algoritmiche, nei dati e nei risultati."
+        },
+        {
+         "titolo": "Proteggere",
+         "immagine": {
+          "file": "l6-lucchetto.jpg",
+          "descrizione": "Un lucchetto su una porta di legno blu",
+          "libera": true,
+          "crediti": "bixentro, CC BY 2.0"
+         },
+         "testo": "Dati personali di alunni, famiglie e colleghi nei propri usi quotidiani."
+        },
+        {
+         "titolo": "Orientarsi",
+         "immagine": {
+          "file": "l6-mappa.jpg",
+          "descrizione": "Due mani tengono aperta una mappa, con una bussola appoggiata sopra",
+          "libera": true,
+          "crediti": "virtualtitus, CC BY 2.0"
+         },
+         "testo": "Tra AI Act, Legge italiana 132/2025, Linee guida MIM e GDPR."
+        },
+        {
+         "titolo": "Decidere",
+         "immagine": {
+          "file": "l6-cartelli.jpg",
+          "descrizione": "Un vecchio palo con molti cartelli stradali, ognuno in una direzione",
+          "libera": true,
+          "crediti": "Ruth Hartnup, CC BY 2.0"
+         },
+         "testo": "Come reagire a casi concreti in classe e nell'istituto."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Per chiudere: tutte le fonti citate, da riprendere e approfondire, sono in [Fonti e immagini](#documento-fonti).",
+       "misura": "piccolo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Quando l'IA è ingiusta",
+   "minuti": 18,
+   "pagine": [
+    {
+     "id": "bias",
+     "titolo": "Bias algoritmico: cos'è e da dove nasce",
+     "slide": "3",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Un sistema di IA addestrato su dati distorti produce risultati distorti. Vale il principio *garbage in, garbage out*: se entra spazzatura, esce spazzatura."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-barattolo.svg",
+          "descrizione": "Un barattolo di vetro con cento biglie: novanta blu e dieci rosa",
+          "libera": true,
+          "adatta": "intera"
+         },
+         "testo": "90 biglie blu, 10 rosa: dati sbilanciati."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "1. Dati storici sbilanciati",
+           "testo": "Il modello impara dal passato e ne riproduce le disuguaglianze."
+          },
+          {
+           "termine": "2. Scelte di progettazione",
+           "testo": "Quali variabili vengono incluse o escluse dal modello."
+          },
+          {
+           "termine": "3. Contesto d'uso",
+           "testo": "Come e dove il sistema viene applicato nella pratica."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Conseguenza",
+       "testo": "L'IA *non è mai neutrale*. Conoscere questo limite è il primo passo per usarla con discernimento, in classe e fuori. Fonte: [Mehrabi e altri, 2021](https://arxiv.org/abs/1908.09635)"
+      }
+     ]
+    },
+    {
+     "id": "barattolo",
+     "titolo": "Riempiamo il barattolo: che cosa impara?",
+     "slide": "3",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "barattolo",
+       "voci": [
+        {
+         "titolo": "Metà e metà",
+         "testo": "Un neurone guarda cento biglie e impara: *blu o rosa?* Poi lo proviamo con biglie mai viste.\nSbaglia poco, e con tutti e due i colori. Le viola ingannano anche noi.",
+         "blu": 50,
+         "prova": true
+        },
+        {
+         "titolo": "Novanta blu, dieci rosa",
+         "testo": "Stesso neurone, barattolo nuovo. Prima di andare avanti: *quante rosa riconoscerà?*",
+         "blu": 90
+        },
+        {
+         "titolo": "La prova",
+         "testo": "Le blu le riconosce quasi tutte. Delle rosa ne sbaglia molte: nel suo barattolo «blu» era quasi sempre la risposta giusta.\n*Nessuno gli ha detto di essere ingiusto.*",
+         "blu": 90,
+         "prova": true
+        },
+        {
+         "titolo": "Il voto che inganna",
+         "testo": "Due sole rosa. Sulle *sue* biglie fa quasi 100, e sembra bravissimo.\nUna media alta può nascondere *chi resta indietro*.",
+         "blu": 98,
+         "prova": true
+        },
+        {
+         "titolo": "Come si ripara?",
+         "testo": "Muovere il cursore: quante rosa servono?\nPiù esempi di chi manca, e un controllo *gruppo per gruppo*, non solo la media. È un lavoro da persone.",
+         "blu": 75,
+         "prova": true
+        }
+       ],
+       "nota": "Le biglie con il bordo sono quelle sbagliate."
+      }
+     ]
+    },
+    {
+     "id": "quattro-casi",
+     "titolo": "Quattro casi che hanno fatto la storia",
+     "slide": "4",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Episodi documentati che hanno cambiato la consapevolezza sull'IA e sui suoi rischi sociali."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "2016 · Giustizia, USA",
+         "titolo": "COMPAS",
+         "immagine": {
+          "file": "l6-martelletto.jpg",
+          "descrizione": "Un martelletto di legno da giudice",
+          "libera": true,
+          "crediti": "jkbeitz, CC BY 2.0"
+         },
+         "testo": "Tra le persone che *poi non hanno commesso reati*, segnalava a rischio 45 afroamericani su 100, e 23 bianchi.",
+         "fonti": [
+          {
+           "testo": "ProPublica, 2016",
+           "indirizzo": "https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm"
+          }
+         ]
+        },
+        {
+         "etichetta": "2018 · Assunzioni",
+         "titolo": "Amazon Recruiting",
+         "immagine": {
+          "file": "l6-lettere.jpg",
+          "descrizione": "Una persona, di spalle, legge fogli e buste sparsi su un tavolo",
+          "libera": true,
+          "crediti": "Tim Pierce, CC BY 2.0"
+         },
+         "testo": "Penalizzava i curriculum con la parola «women's»: aveva imparato da 10 anni di domande, quasi tutte di uomini.",
+         "fonti": [
+          {
+           "testo": "Reuters, su CNBC, 2018",
+           "indirizzo": "https://www.cnbc.com/2018/10/10/amazon-scraps-a-secret-ai-recruiting-tool-that-showed-bias-against-women.html"
+          }
+         ]
+        },
+        {
+         "etichetta": "2018 · «Gender Shades»",
+         "titolo": "Riconosci­mento facciale",
+         "immagine": {
+          "file": "l6-telecamera.jpg",
+          "descrizione": "Una telecamera di sorveglianza su un muro",
+          "libera": true,
+          "crediti": "Ervins Strauhmanis, CC BY 2.0"
+         },
+         "testo": "Errori fino al 34% con le donne di pelle scura, sotto l'1% con gli uomini di pelle chiara. IBM, Microsoft e Face++ hanno poi corretto.",
+         "fonti": [
+          {
+           "testo": "MIT, 2018",
+           "indirizzo": "https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212"
+          },
+          {
+           "testo": "un anno dopo",
+           "indirizzo": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/"
+          }
+         ]
+        },
+        {
+         "etichetta": "2024 · Immagini",
+         "titolo": "Gemini di Google",
+         "immagine": {
+          "file": "l6-vichinghi.jpg",
+          "descrizione": "Una rievocazione storica: persone vestite da vichinghi, con elmi e lance",
+          "libera": true,
+          "crediti": "Rigel, CC BY 2.0"
+         },
+         "testo": "Per «correggere» un bias ha generato vichinghi neri e nazisti asiatici. Immagini di persone sospese per sei mesi.",
+         "fonti": [
+          {
+           "testo": "Google, 2024",
+           "indirizzo": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/"
+          },
+          {
+           "testo": "TechCrunch",
+           "indirizzo": "https://techcrunch.com/2024/08/28/google-says-its-fixed-geminis-people-generating-feature/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Quale delle tre fonti del bias c'è dietro ogni caso?",
+       "risposta": "COMPAS e Amazon: i dati del passato. Volti: chi manca nei dati. Gemini: una scelta di progetto."
+      }
+     ]
+    },
+    {
+     "id": "soglia",
+     "titolo": "Spostiamo la soglia: chi viene segnalato?",
+     "slide": "4",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "soglia",
+       "gruppi": [
+        {
+         "nome": "Afroamericani",
+         "no": "307, 274, 201, 208, 189, 169, 163, 114, 111, 59",
+         "si": "91, 119, 145, 177, 176, 215, 237, 245, 269, 227"
+        },
+        {
+         "nome": "Bianchi",
+         "no": "539, 248, 180, 172, 130, 83, 55, 32, 30, 19",
+         "si": "142, 113, 93, 113, 111, 111, 88, 82, 68, 45"
+        }
+       ],
+       "voci": [
+        {
+         "titolo": "L'inchiesta",
+         "testo": "COMPAS dà a ogni persona un punteggio da 1 a 10. Da 5 in su è «a rischio».\nGuardiamo chi poi *non ha fatto più niente*: in rosso, i segnalati per errore.",
+         "soglia": 5,
+         "guarda": "innocenti"
+        },
+        {
+         "titolo": "L'errore contrario",
+         "testo": "Ora chi ha commesso un altro reato, ma era considerato poco rischioso. Qui la differenza *si rovescia*.",
+         "soglia": 5,
+         "guarda": "sfuggiti"
+        },
+        {
+         "titolo": "La difesa dell'azienda",
+         "testo": "Un punteggio alto vuol dire la stessa cosa nei due gruppi: circa 60 su 100 hanno poi commesso un reato.\n*Per l'azienda, questo è giusto.*",
+         "soglia": 5,
+         "guarda": "segnalati"
+        },
+        {
+         "titolo": "Spostiamo la soglia",
+         "testo": "Muovere il cursore. Più è alta, meno innocenti si segnalano, ma più casi veri sfuggono.\nLa differenza tra i gruppi *non sparisce*.",
+         "soglia": 7,
+         "guarda": "innocenti"
+        },
+        {
+         "titolo": "Due soglie diverse",
+         "testo": "Così gli errori sono quasi uguali. Ma due persone con lo stesso punteggio 5 sono trattate in modo diverso.\n*È giusto?*",
+         "soglia": 7,
+         "sogliaB": 5,
+         "guarda": "innocenti"
+        }
+       ],
+       "nota": "Dati pubblici: 6.150 persone, Florida. Reato: un nuovo arresto entro due anni. [ProPublica](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm)"
+      }
+     ]
+    },
+    {
+     "id": "giusto-per-chi",
+     "titolo": "Giusto per chi? Due idee di giustizia",
+     "slide": "4",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "voci": [
+        {
+         "etichetta": "I giornalisti di ProPublica",
+         "titolo": "Giusto vuol dire: stessi errori",
+         "immagine": {
+          "file": "l6-stessi-errori.svg",
+          "descrizione": "Due gruppi di dieci persone che non hanno fatto niente: in ognuno, tre sono segnalate per errore",
+          "libera": true,
+          "adatta": "intera"
+         },
+         "testo": "Chi non ha fatto niente deve avere la stessa probabilità di essere lasciato in pace, in qualunque gruppo. *COMPAS: 45 contro 23. Ingiusto.*",
+         "fonti": [
+          {
+           "testo": "L'inchiesta",
+           "indirizzo": "https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm"
+          }
+         ]
+        },
+        {
+         "etichetta": "L'azienda che vende COMPAS",
+         "titolo": "Giusto vuol dire: stesso significato",
+         "immagine": {
+          "file": "l6-stesso-significato.svg",
+          "descrizione": "Due gruppi di dieci persone segnalate: in ognuno, sei hanno poi commesso un reato",
+          "libera": true,
+          "adatta": "intera"
+         },
+         "testo": "Un punteggio alto deve indicare lo stesso rischio, in qualunque gruppo. *COMPAS: 63 contro 59. Quasi uguale: giusto.*",
+         "fonti": [
+          {
+           "testo": "La risposta, e la replica",
+           "indirizzo": "https://www.propublica.org/article/propublica-responds-to-companys-critique-of-machine-bias-story"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Si possono avere tutte e due le cose?",
+       "risposta": "No, se i due gruppi partono da numeri diversi: lo dimostra la matematica ([Chouldechova, 2017](https://arxiv.org/abs/1703.00056)). Quale giustizia conta di più lo decidono le persone."
+      }
+     ]
+    },
+    {
+     "id": "scuola",
+     "titolo": "Cosa significa tutto questo per la scuola",
+     "slide": "5",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tre situazioni concrete in cui un docente può incontrare bias dell'IA, anche senza accorgersene."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "«Un'immagine di scienziati al lavoro»",
+         "immagine": {
+          "file": "l6-ricercatrice.jpg",
+          "descrizione": "Una dottoressa in camice accanto a un microscopio, in una foto del 1999",
+          "libera": true,
+          "crediti": "Seattle Municipal Archives, CC BY 2.0",
+          "centro": "60% 47%"
+         },
+         "testo": "*Cosa succede:* riceve 6 uomini bianchi su 6.\n*Cosa fare:* verifico, chiedo esplicitamente diversità di genere ed etnia, mostro alla classe il problema."
+        },
+        {
+         "titolo": "Un tema corretto dall'IA",
+         "immagine": {
+          "file": "l6-penna-rossa.jpg",
+          "descrizione": "Una penna rossa segna le risposte giuste su un foglio di divisioni",
+          "libera": true,
+          "crediti": "aotaro, CC BY 2.0"
+         },
+         "testo": "*Cosa succede:* può penalizzare strutture linguistiche meno «standard», svantaggiando studenti con DSA o stranieri.\n*Cosa fare:* la uso come supporto, non come decisore. La valutazione resta mia."
+        },
+        {
+         "titolo": "«Famiglie italiane», «lavori manuali»",
+         "immagine": {
+          "file": "l6-vasaio.jpg",
+          "descrizione": "Le mani di un vasaio modellano un vaso sul tornio",
+          "libera": true,
+          "crediti": "Walt Stoneburner, CC BY 2.0"
+         },
+         "testo": "*Cosa succede:* risultati spesso stereotipati, lontani dalla varietà reale.\n*Cosa fare:* cerco insieme agli studenti, analizziamo i pregiudizi."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "*Il bias non si elimina, si gestisce*: con consapevolezza, verifica e attivazione critica degli studenti. Da provare: [Chiediamo «uno scienziato»: chi vediamo?](#docenti-4-stereotipi)"
+      }
+     ]
+    },
+    {
+     "id": "dati-scuola",
+     "titolo": "È già successo, con i compiti",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "colonne",
+       "rapporto": "uguali",
+       "sinistra": [
+        {
+         "tipo": "cento",
+         "titolo": "Temi d'inglese scritti da studenti stranieri: che cosa dice il rilevatore?",
+         "voci": [
+          {
+           "nome": "«Scritto dall'IA»",
+           "quanti": 61,
+           "colore": "sbagliato"
+          },
+          {
+           "nome": "«Scritto da una persona»",
+           "quanti": 39,
+           "colore": "neutro"
+          }
+         ],
+         "testo": "Li avevano scritti *tutti* gli studenti.",
+         "nota": "91 temi, media di sette rilevatori. Con i temi di alunni americani quasi nessun errore. [Stanford, 2023](https://arxiv.org/pdf/2304.02819)"
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "Perché succede?",
+           "testo": "Chi studia una lingua usa parole semplici e prevedibili. Il programma scambia la *semplicità* per una macchina."
+          },
+          {
+           "termine": "E con i voti?",
+           "testo": "13.121 temi corretti anche da GPT-4o. Dà a tutti meno delle persone: 0,9 punti in meno. Agli studenti di origine asiatica, 1,1. Il perché non si sa. [Hechinger Report, 2024](https://hechingerreport.org/proof-points-asian-american-ai-bias/)"
+          },
+          {
+           "termine": "Che cosa ne ricaviamo",
+           "testo": "Un sospetto e un voto non si affidano a un programma. [Cento temi e un rilevatore](#docenti-5-rilevatori)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Proteggere i dati",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "gdpr",
+     "titolo": "Privacy e GDPR: i 4 obblighi",
+     "slide": "6",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Quando un docente usa un [[LLM]] nel proprio lavoro, i dati li inserisce lui: ne risponde *la scuola*, che per la legge è il «titolare», non l'azienda. Per questo si usano solo strumenti autorizzati."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Minimizza­zione",
+         "immagine": {
+          "file": "l6-valigie.jpg",
+          "descrizione": "Vecchie valigie di cuoio, e in mezzo una piccola valigia blu",
+          "libera": true,
+          "crediti": "Drew Coffman, CC BY 2.0"
+         },
+         "testo": "Inserire solo i dati strettamente necessari. Mai nomi, classi specifiche, voti nominativi."
+        },
+        {
+         "titolo": "Liceità",
+         "immagine": {
+          "file": "l6-parlamento.jpg",
+          "descrizione": "Le bandiere degli Stati davanti al Parlamento europeo",
+          "libera": true,
+          "crediti": "Gideon Benari, CC BY 2.0"
+         },
+         "testo": "Avere una base giuridica per ogni trattamento. Per usare l'IA sotto i 14 anni serve il consenso dei genitori."
+        },
+        {
+         "titolo": "Trasparenza",
+         "immagine": {
+          "file": "l6-caraffa.jpg",
+          "descrizione": "Una caraffa di vetro trasparente su fondo nero",
+          "libera": true,
+          "crediti": "Eric.Ray, CC BY 2.0"
+         },
+         "testo": "Informare studenti e famiglie quando l'IA è coinvolta nel processo educativo."
+        },
+        {
+         "titolo": "Sicurezza",
+         "immagine": {
+          "file": "l6-combinazione.jpg",
+          "descrizione": "Un lucchetto a combinazione appoggiato accanto a una tastiera",
+          "libera": true,
+          "crediti": "rjp, CC BY 2.0"
+         },
+         "testo": "Strumenti a norma, account istituzionali, niente dati nei registri di servizi gratuiti generici."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Per insegnare e valutare la scuola pubblica *non chiede il consenso*: la base è la legge. [Garante, vademecum 2025](https://www.diritto.it/scuola-a-prova-di-privacy-nuovo-vademecum-garante/) · [Linee guida DM 166, p. 13-18](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448) · [GDPR](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679)",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "quale-obbligo",
+     "titolo": "Otto casi: quale obbligo è saltato?",
+     "slide": "6",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "Quasi: ce n'è uno che spiega meglio il problema.",
+       "gruppi": [
+        {
+         "id": "min",
+         "titolo": "Minimizzazione",
+         "testo": "Troppi dati"
+        },
+        {
+         "id": "lic",
+         "titolo": "Liceità",
+         "testo": "Manca il permesso della legge"
+        },
+        {
+         "id": "tra",
+         "titolo": "Trasparenza",
+         "testo": "Nessuno lo sapeva"
+        },
+        {
+         "id": "sic",
+         "titolo": "Sicurezza",
+         "testo": "Dati al posto sbagliato"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Per formare i gruppi, un docente incolla nel chatbot l'elenco della classe",
+         "breve": "L'elenco della classe",
+         "segno": "elenco",
+         "gruppo": "min",
+         "perche": "Bastano «Alunno 1, Alunno 2»: i nomi non servono."
+        },
+        {
+         "testo": "La scuola usa un correttore automatico. Le famiglie lo scoprono da un compagno",
+         "breve": "Il correttore scoperto per caso",
+         "segno": "spunte",
+         "gruppo": "tra",
+         "perche": "Si informa *prima*, con parole che capiscono anche i ragazzi."
+        },
+        {
+         "testo": "I temi finiscono in un'app gratuita, aperta con l'account personale del docente",
+         "breve": "I temi nell'app gratuita",
+         "segno": "telefono",
+         "gruppo": "sic",
+         "perche": "Servono strumenti scelti dalla scuola e account di lavoro."
+        },
+        {
+         "testo": "In prima media tutti aprono un chatbot. I genitori non hanno firmato niente",
+         "breve": "Il chatbot a 11 anni",
+         "segno": "chat",
+         "gruppo": "lic",
+         "perche": "Sotto i 14 anni serve il consenso dei genitori: Legge 132/2025, articolo 4."
+        },
+        {
+         "testo": "Per adattare una scheda si scrive la diagnosi dell'alunno",
+         "breve": "La diagnosi nella richiesta",
+         "segno": "cuore",
+         "gruppo": "min",
+         "perche": "Basta dire *come* deve essere la scheda."
+        },
+        {
+         "testo": "Uno strumento è gratis, ma in cambio l'azienda si allena sui compiti degli alunni",
+         "breve": "I compiti per allenare l'IA",
+         "segno": "carica",
+         "gruppo": "lic",
+         "perche": "Allenare il prodotto di un'azienda non è un compito della scuola. L'azienda deve impegnarsi a non farlo: [DM 215](https://www.tecnicadellascuola.it/intelligenza-artificiale-a-scuola-il-decreto-n-215-e-in-vigore-da-oggi-cosa-cambia-per-dirigenti-docenti-e-studenti)."
+        },
+        {
+         "testo": "La password del registro è su un foglietto attaccato allo schermo",
+         "breve": "La password sul foglietto",
+         "segno": "lucchetto",
+         "gruppo": "sic",
+         "perche": "Il registro contiene i dati di tutti. È il caso più comune, e non c'entra l'IA."
+        },
+        {
+         "testo": "Il chatbot della scuola risponde alle famiglie come se fosse la segretaria",
+         "breve": "Il chatbot «segretaria»",
+         "segno": "voce",
+         "gruppo": "tra",
+         "perche": "Chi parla con una macchina deve saperlo subito (AI Act, articolo 50)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "garante",
+     "titolo": "Caso italiano: il Garante Privacy contro ChatGPT",
+     "slide": "7",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Una vicenda emblematica: l'Italia è stata tra i primi Paesi a chiedere conto dei dati a un'IA generativa."
+      },
+      {
+       "tipo": "lineaTempo",
+       "voci": [
+        {
+         "anno": "30 marzo 2023",
+         "quando": 2023.24,
+         "titolo": "Blocco temporaneo",
+         "testo": "Il Garante ferma ChatGPT in Italia: dati degli utenti finiti in vista, nessuna base giuridica, nessuna verifica dell'età."
+        },
+        {
+         "anno": "11 aprile 2023",
+         "quando": 2023.62,
+         "titolo": "Le condizioni",
+         "testo": "Per riaprire servono un'informativa chiara, un modo per opporsi, un controllo dell'età. ChatGPT torna disponibile *il 28 aprile*.",
+         "link": {
+          "testo": "Il comunicato",
+          "indirizzo": "https://garanteprivacy.it/garante/doc.jsp?ID=9881490"
+         }
+        },
+        {
+         "anno": "2 novembre 2024",
+         "quando": 2024.84,
+         "titolo": "Sanzione: 15 milioni",
+         "testo": "Il Garante chiede a OpenAI 15 milioni di euro. E per la prima volta impone una campagna informativa: sei mesi su radio, TV, giornali e Internet.",
+         "link": {
+          "testo": "Il comunicato",
+          "indirizzo": "https://garanteprivacy.it/garante/doc.jsp?ID=10085432"
+         }
+        },
+        {
+         "anno": "21 marzo 2025",
+         "quando": 2025.3,
+         "titolo": "Sospensione cautelare",
+         "testo": "Il Tribunale di Roma sospende la sanzione, con una cauzione. Il merito è ancora da discutere."
+        },
+        {
+         "anno": "18 marzo 2026",
+         "quando": 2026.21,
+         "titolo": "Sanzione annullata",
+         "testo": "Per il Tribunale toccava decidere all'autorità irlandese, non a quella italiana. *Non dice che i dati fossero trattati bene.*",
+         "link": {
+          "testo": "La sentenza, spiegata",
+          "indirizzo": "https://www.diritto.it/open-ai-annullata-la-sanzione-del-garante-privacy/"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Per la scuola",
+       "testo": "Anche un grande operatore globale può finire sotto accusa. Il compito della scuola è *scegliere strumenti a norma e dare l'informativa*."
+      }
+     ]
+    },
+    {
+     "id": "casi-scuola",
+     "titolo": "E le scuole? Due multe vere",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 2,
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "Svezia, 2019",
+         "titolo": "L'appello con il volto",
+         "immagine": {
+          "file": "l6-banchi.jpg",
+          "descrizione": "Vecchi banchi di legno in un'aula luminosa, senza nessuno",
+          "libera": true,
+          "crediti": "Tony Austin, CC BY 2.0"
+         },
+         "testo": "Una scuola prova il riconoscimento facciale per fare l'appello, in una sola classe. Le famiglie avevano detto sì. Multa: circa 20.000 euro.",
+         "nota": "Il consenso non vale, se non si è davvero liberi di dire no.",
+         "fonti": [
+          {
+           "testo": "Autorità svedese per la privacy, 2019",
+           "indirizzo": "https://www.imy.se/en/about-us/arkiv/nyhetsarkiv/facial-recognition-in-school-renders-swedens-first-gdpr-fine/"
+          }
+         ]
+        },
+        {
+         "etichetta": "Italia, 2021",
+         "titolo": "L'esame davanti alla webcam",
+         "immagine": {
+          "file": "l6-webcam.jpg",
+          "descrizione": "Una piccola webcam vista da vicino",
+          "libera": true,
+          "crediti": "Ananta Bhadra Lamichhane, CC BY 2.0"
+         },
+         "testo": "Un'università sorveglia gli esami a distanza con un programma che guarda volto e schermo. Multa: 200.000 euro. Un tribunale la riduce, nel 2024 la Cassazione annulla quella sentenza.",
+         "nota": "Come è finito il nuovo processo non lo abbiamo trovato.",
+         "fonti": [
+          {
+           "testo": "Cybersecurity360, 2021",
+           "indirizzo": "https://www.cybersecurity360.it/legal/studenti-controllati-in-video-durante-gli-esami-bocconi-nei-guai-maxi-sanzione-dal-garante-privacy/"
+          },
+          {
+           "testo": "Il Giorno, 2024",
+           "indirizzo": "https://www.ilgiorno.it/milano/cronaca/bocconi-software-riconoscimento-facciale-0610ec18"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "idea",
+       "testo": "Che cosa hanno in comune?",
+       "risposta": "Strumenti nati per risparmiare tempo. La domanda da fare prima è: *serve davvero?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Le regole",
+   "minuti": 12,
+   "pagine": [
+    {
+     "id": "piramide",
+     "titolo": "L'AI Act europeo: una piramide del rischio",
+     "slide": "8",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Regolamento UE 2024/1689, il primo quadro giuridico al mondo sull'IA. *Più rischio, più obblighi.*"
+      },
+      {
+       "tipo": "livelli",
+       "voci": [
+        {
+         "titolo": "Vietato",
+         "regola": "Non si può usare.",
+         "testo": "Manipolazione cognitiva, [[social scoring]]. A scuola e al lavoro: riconoscere le emozioni."
+        },
+        {
+         "titolo": "Alto rischio",
+         "regola": "Molti obblighi.",
+         "testo": "Giustizia, lavoro, infrastrutture critiche. A scuola: *valutare, ammettere, sorvegliare le prove*."
+        },
+        {
+         "titolo": "Rischio limitato",
+         "regola": "Trasparenza ed etichette.",
+         "testo": "Chatbot, contenuti creati con l'IA. A scuola: il chatbot per ripassare."
+        },
+        {
+         "titolo": "Rischio minimo",
+         "regola": "Nessun obbligo specifico.",
+         "testo": "Filtri antispam, IA nei videogiochi. A scuola: il correttore ortografico."
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Gli usi valutativi sono ad *alto rischio*: [allegato III](https://ai-act-service-desk.ec.europa.eu/it/ai-act/annex-3). La piramide spiegata da capo: [lezione 1](#docenti-1-ai-act).",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "che-livello",
+     "titolo": "Dieci usi a scuola: che livello è?",
+     "slide": "8",
+     "tempo": 4,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "colori": true,
+       "altro": "Non proprio. Provare con un altro livello.",
+       "gruppi": [
+        {
+         "id": "v",
+         "numero": "4",
+         "titolo": "Vietato"
+        },
+        {
+         "id": "a",
+         "numero": "3",
+         "titolo": "Alto"
+        },
+        {
+         "id": "l",
+         "numero": "2",
+         "titolo": "Limitato"
+        },
+        {
+         "id": "m",
+         "numero": "1",
+         "titolo": "Minimo"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Un programma assegna i nuovi iscritti alle classi prime.",
+         "breve": "Formare le classi prime",
+         "segno": "persona",
+         "gruppo": "a",
+         "perche": "Ammettere e assegnare gli alunni è nell'allegato III."
+        },
+        {
+         "testo": "Il correttore ortografico sottolinea un errore.",
+         "breve": "Correttore ortografico",
+         "segno": "testo",
+         "gruppo": "m",
+         "perche": "Nessun obbligo particolare."
+        },
+        {
+         "testo": "Una telecamera legge sui volti chi è triste e chi è arrabbiato.",
+         "breve": "Emozioni lette sui volti",
+         "segno": "occhio",
+         "gruppo": "v",
+         "perche": "Riconoscere le emozioni a scuola è vietato (articolo 5). Eccezioni: motivi medici o di sicurezza."
+        },
+        {
+         "testo": "Un chatbot fa domande di ripasso sulla storia.",
+         "breve": "Chatbot per ripassare",
+         "segno": "chat",
+         "gruppo": "l",
+         "perche": "Deve dire che è una macchina. Se però dà un voto, *sale di livello*."
+        },
+        {
+         "testo": "Un programma misura il livello di ogni alunno e decide gli esercizi.",
+         "breve": "Esercizi in base al livello",
+         "segno": "cresce",
+         "gruppo": "a",
+         "perche": "Valutare l'apprendimento è ad alto rischio, anche se serve solo a guidare lo studio (DM 215, articolo 5)."
+        },
+        {
+         "testo": "Il docente prepara dieci domande con l'aiuto di un LLM.",
+         "breve": "Preparare dieci domande",
+         "segno": "domanda",
+         "gruppo": "m",
+         "perche": "Nessun dato, nessuna valutazione: decide tutto il docente."
+        },
+        {
+         "testo": "Una webcam controlla chi copia durante la prova.",
+         "breve": "Chi copia nella prova",
+         "segno": "foto",
+         "gruppo": "a",
+         "perche": "Sorvegliare le prove è nell'allegato III."
+        },
+        {
+         "testo": "Un giocattolo parlante spinge i bambini a fare cose pericolose.",
+         "breve": "Giocattolo che manipola",
+         "segno": "voce",
+         "gruppo": "v",
+         "perche": "Sfruttare l'età per manipolare è vietato (articolo 5)."
+        },
+        {
+         "testo": "La locandina della festa ha un'immagine creata con l'IA.",
+         "breve": "Locandina con l'IA",
+         "segno": "pellicola",
+         "gruppo": "l",
+         "perche": "Il programma deve marcarla come artificiale. Scriverlo sotto è una buona abitudine."
+        },
+        {
+         "testo": "Il filtro antispam della posta della segreteria.",
+         "breve": "Antispam in segreteria",
+         "segno": "posta",
+         "gruppo": "m",
+         "perche": "Nessun obbligo particolare."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tappe",
+     "titolo": "AI Act: le tappe",
+     "slide": "9",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "L'AI Act si applica a tappe. Per i docenti contano soprattutto due date: *febbraio 2025* (competenze sull'IA) e *agosto 2026* (trasparenza)."
+      },
+      {
+       "tipo": "lineaTempo",
+       "voci": [
+        {
+         "anno": "1 agosto 2024",
+         "quando": 2024.58,
+         "titolo": "Entrata in vigore",
+         "testo": "Il regolamento UE 2024/1689 vale in tutta l'Unione."
+        },
+        {
+         "anno": "2 febbraio 2025",
+         "quando": 2025.09,
+         "titolo": "Divieti e competenze",
+         "testo": "Scattano i divieti. Chi usa l'IA per lavoro deve saperla usare: è l'*AI literacy*, l'alfabetizzazione all'IA."
+        },
+        {
+         "anno": "2 agosto 2025",
+         "quando": 2025.59,
+         "titolo": "Modelli generali",
+         "testo": "Obblighi di trasparenza per chi produce modelli come GPT, Gemini o Claude."
+        },
+        {
+         "anno": "2 agosto 2026",
+         "quando": 2026.5,
+         "titolo": "Trasparenza",
+         "testo": "Chi parla con un chatbot deve saperlo. I contenuti creati con l'IA vanno marcati."
+        },
+        {
+         "anno": "2 dicembre 2026",
+         "quando": 2026.92,
+         "titolo": "Un divieto in più",
+         "testo": "Vietati i programmi che «spogliano» le persone nelle foto."
+        },
+        {
+         "anno": "2 dicembre 2027",
+         "quando": 2027.92,
+         "titolo": "Alto rischio",
+         "testo": "Tutti gli obblighi per chi valuta o ammette gli alunni con l'IA. Era previsto per agosto 2026: *l'Europa ha rinviato*."
+        },
+        {
+         "anno": "2 agosto 2028",
+         "quando": 2028.59,
+         "titolo": "L'IA dentro i prodotti",
+         "testo": "Giocattoli, macchine, dispositivi medici."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "La formazione, oggi",
+       "testo": "Dal 2026 la scuola deve *sostenere* le competenze di chi usa l'IA. Non c'è una scadenza unica, né un corso uguale per tutti. [Il chiarimento](https://www.orizzontescuola.it/formazione-e-obbligatoria-sullintelligenza-artificiale-per-docenti-e-ata-ce-una-scadenza-il-2-agosto-2026-cosa-prevede-lia-act-e-il-chiarimento-dellusr-lombardia/) · [Le date nuove](https://focus.namirial.com/it/ai-act-dopo-il-digital-omnibus-il-nuovo-calendario-per-le-imprese/)"
+      }
+     ]
+    },
+    {
+     "id": "italia",
+     "titolo": "Italia e scuola: tre pilastri, e un decreto nuovo",
+     "slide": "10",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Il sistema scolastico italiano ha riferimenti propri, oltre all'AI Act europeo."
+      },
+      {
+       "tipo": "schede",
+       "grandi": true,
+       "voci": [
+        {
+         "etichetta": "9 agosto 2025",
+         "titolo": "DM 166/2025: linee guida MIM",
+         "immagine": {
+          "file": "l5-cartelle.jpg",
+          "descrizione": "Una fila di cartelle colorate piene di fogli",
+          "libera": true,
+          "crediti": "University of Michigan Library, CC BY 2.0"
+         },
+         "testo": "Con il parere del Garante. Princìpi etici e organizzativi. Chiede alla scuola di *analizzare, regolare, formare, controllare*.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448"
+         }
+        },
+        {
+         "etichetta": "Settembre 2025",
+         "titolo": "Legge 132/2025: disciplina dell'IA",
+         "immagine": {
+          "file": "l5-camera.jpg",
+          "descrizione": "L'aula della Camera dei deputati vista dall'alto",
+          "libera": true,
+          "crediti": "Maurizio Lupi, CC BY 2.0"
+         },
+         "testo": "Il quadro generale italiano. Reato di deepfake dannoso, da 1 a 5 anni. Trasparenza e supervisione umana.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://www.normattiva.it/eli/id/2025/09/25/25G00143"
+         }
+        },
+        {
+         "etichetta": "2025-2026",
+         "titolo": "DM 219/2025: piano formazione",
+         "immagine": {
+          "file": "l5-aula-pronta.jpg",
+          "descrizione": "Un'aula per la formazione, con i banchi pronti e nessuno dentro",
+          "libera": true,
+          "crediti": "vijay chennupati, CC BY 2.0"
+         },
+         "testo": "100 milioni dal PNRR per gli snodi formativi territoriali. Bando concluso il 17 aprile 2026.",
+         "link": {
+          "testo": "Un commento",
+          "indirizzo": "https://www.agendadigitale.eu/scuola-digitale/intelligenza-artificiale-a-scuola-cosa-non-torna-nel-dm-219/"
+         }
+        },
+        {
+         "etichetta": "Dal 2 dicembre 2026",
+         "titolo": "DM 215/2026: l'IA e i dati",
+         "immagine": {
+          "file": "l5-lucchetto.jpg",
+          "descrizione": "Un lucchetto chiude uno sportello rosso",
+          "libera": true,
+          "crediti": "allispossible.org.uk, CC BY 2.0",
+          "centro": "50% 75%"
+         },
+         "testo": "Che cosa può fare la scuola con l'IA. Gli account degli alunni li crea la scuola, *con un codice e senza nome*.",
+         "link": {
+          "testo": "Il testo",
+          "indirizzo": "https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dm215",
+     "titolo": "Che cosa si può fare a scuola, in una tabella",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Il DM 215 mette in ordine gli usi. La regola che li tiene insieme: *una persona controlla sempre* (articolo 3)."
+      },
+      {
+       "tipo": "tabella",
+       "uguali": true,
+       "intestazioni": {
+        "voce": "Che cosa",
+        "a": "Si può?",
+        "b": "A quali condizioni"
+       },
+       "righe": [
+        {
+         "voce": "Preparare lezioni, esercizi, mappe",
+         "a": "Sì",
+         "b": "Il docente controlla che sia tutto corretto"
+        },
+        {
+         "voce": "Semplificare un testo, tradurlo",
+         "a": "Sì",
+         "b": "Senza nomi e senza diagnosi"
+        },
+        {
+         "voce": "Allenarsi per un esame",
+         "a": "Sì",
+         "b": "È una prova: non diventa un voto"
+        },
+        {
+         "voce": "Valutare, ammettere",
+         "a": "Alto rischio",
+         "b": "Molte garanzie, e decide una persona. Vale anche per sorvegliare le prove"
+        },
+        {
+         "voce": "Riconoscere le emozioni",
+         "a": "Vietato",
+         "b": "Tranne che per motivi medici o di sicurezza"
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "DM 215/2026, articoli da 3 a 6. Spiegato da [Orizzonte Scuola](https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-cosa-si-puo-fare-e-cosa-no-le-nuove-regole-per-docenti-dirigenti-e-fornitori-decreto-mim/) e da [La Tecnica della Scuola](https://www.tecnicadellascuola.it/intelligenza-artificiale-a-scuola-il-decreto-n-215-e-in-vigore-da-oggi-cosa-cambia-per-dirigenti-docenti-e-studenti).",
+       "misura": "piccolo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Che cosa facciamo in classe",
+   "minuti": 10,
+   "pagine": [
+    {
+     "id": "tre-casi",
+     "titolo": "Tre casi che possono capitare in classe",
+     "slide": "11",
+     "tempo": 5,
+     "blocchi": [
+      {
+       "tipo": "dialogo",
+       "voci": [
+        {
+         "chi": "Una madre",
+         "dice": "«I compiti di mio figlio li corregge l'intelligenza artificiale?»",
+         "immagine": {
+          "file": "l6-telefono.jpg",
+          "descrizione": "Un vecchio telefono nero con il disco dei numeri",
+          "libera": true,
+          "crediti": "Jim, the Photographer, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«No, signora, stia tranquilla.»",
+           "effetto": "Se poi scopre che la usiamo per le schede, la fiducia è persa."
+          },
+          {
+           "testo": "«La uso per preparare i materiali. I compiti li leggo io, e il voto è mio.»",
+           "giusta": true,
+           "effetto": "Sa che cosa succede, e chi decide."
+          },
+          {
+           "testo": "«Ormai la usano tutti.»",
+           "effetto": "Non è una risposta. E sembra che non ci siano regole."
+          }
+         ],
+         "punto": "*Trasparenza*: si dice quando si usa l'IA, e con quali regole (DM 166/2025)."
+        },
+        {
+         "chi": "Uno studente",
+         "dice": "«Ho 12 anni. A casa i compiti li faccio fare a ChatGPT.»",
+         "immagine": {
+          "file": "l6-tastiera.jpg",
+          "descrizione": "I tasti di un computer, da vicino",
+          "libera": true,
+          "crediti": "Peter Harrison, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«Parliamone in classe: se lo fa lui, tu che cosa impari?»",
+           "giusta": true,
+           "effetto": "Nasce una discussione vera. E si impara a controllare una risposta."
+          },
+          {
+           "testo": "«È vietato. Se ti scopro, prendi quattro.»",
+           "effetto": "Continua a farlo, e non lo dice più."
+          },
+          {
+           "testo": "«Va bene, basta che poi copi con ordine.»",
+           "effetto": "Passa l'idea che conti il foglio, non quello che si impara."
+          }
+         ],
+         "punto": "*Niente proibizionismo cieco.* ChatGPT però parte dai 13 anni: se ne parla anche [con la famiglia](#docenti-3-eta)."
+        },
+        {
+         "chi": "Una collega",
+         "dice": "«Metto i nomi degli alunni nel chatbot, così scrive una lettera a ciascuno.»",
+         "immagine": {
+          "file": "l5-cassette.jpg",
+          "descrizione": "Cassette della posta rosse, in fila",
+          "libera": true,
+          "crediti": "Vernon Chan, CC BY 2.0"
+         },
+         "risposte": [
+          {
+           "testo": "«Ottima idea, lo faccio anch'io.»",
+           "effetto": "Due docenti, cinquanta nomi di minori in un servizio esterno."
+          },
+          {
+           "testo": "«Fai pure, tanto cancelli la chat.»",
+           "effetto": "I dati sono già arrivati sui computer dell'azienda."
+          },
+          {
+           "testo": "«Fai scrivere una lettera allo Studente A. I nomi li mettiamo noi.»",
+           "giusta": true,
+           "effetto": "Stesso risultato, e nessun dato esce dalla scuola."
+          }
+         ],
+         "punto": "*Rischio GDPR*: i dati dei minori non entrano in servizi non autorizzati. Basta [un segnaposto](#docenti-5-ripulisci)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "copyright",
+     "titolo": "Diritti d'autore: cosa si può usare in classe",
+     "slide": "12",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Tema giuridico in evoluzione. Tre principi pratici per orientarsi nel quotidiano didattico."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-bilancia.svg",
+          "descrizione": "Una bilancia: su un piatto il simbolo del diritto d'autore, sull'altro un ingranaggio con la scritta IA",
+          "libera": true,
+          "adatta": "intera"
+         }
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "disposizione": "sopra",
+         "voci": [
+          {
+           "termine": "La causa del New York Times",
+           "testo": "Dicembre 2023: accusa OpenAI di aver usato i suoi articoli senza licenza. [È ancora aperta](https://www.aivortex.io/legal/ai-case-law/nyt-v-openai/). Più sicuro Adobe Firefly: ha imparato [quasi solo](https://uk.finance.yahoo.com/news/adobe-ethical-firefly-ai-trained-123004288.html) da immagini con licenza."
+          },
+          {
+           "termine": "Di chi è il risultato",
+           "testo": "Di chi lo chiede, dicono ChatGPT, Claude e Gemini. Ma il diritto d'autore nasce solo dal *lavoro intellettuale di una persona* (Legge 132/2025)."
+          },
+          {
+           "termine": "In classe",
+           "testo": "Il «fair use» americano da noi non esiste. Si può usare *una parte* di un'opera, per spiegare, citando autore e titolo: [in aula](https://brocardi.it/legge-diritto-autore/titolo-i/capo-v/sezione-i/art70.html), o in [una classe virtuale chiusa](https://brocardi.it/legge-diritto-autore/titolo-i/capo-v/sezione-i/art70bis.html)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "titolo": "Suggerimento",
+       "testo": "Scrivere in fondo ai materiali «Immagine generata con…», e il nome dello strumento, è una buona pratica trasparente."
+      }
+     ]
+    },
+    {
+     "id": "si-puo",
+     "titolo": "Si può usare? Sette casi",
+     "slide": "12",
+     "tempo": 3,
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "smista",
+       "altro": "Pensiamo a chi è l'autore, e a chi vedrà il materiale.",
+       "gruppi": [
+        {
+         "id": "si",
+         "titolo": "Sì",
+         "testo": "Senza problemi"
+        },
+        {
+         "id": "att",
+         "titolo": "Sì, se…",
+         "testo": "C'è una condizione"
+        },
+        {
+         "id": "no",
+         "titolo": "Meglio di no"
+        }
+       ],
+       "casi": [
+        {
+         "testo": "Proiettare una pagina di un romanzo per commentarla",
+         "breve": "Una pagina di romanzo",
+         "segno": "libro",
+         "gruppo": "si",
+         "perche": "È una citazione per spiegare: si dicono autore e titolo (articolo 70)."
+        },
+        {
+         "testo": "Caricare tutto il libro di testo in un chatbot",
+         "breve": "Tutto il libro di testo",
+         "segno": "carica",
+         "gruppo": "no",
+         "perche": "È protetto, e per i libri scolastici l'eccezione didattica non vale."
+        },
+        {
+         "testo": "Mettere due pagine di un saggio nella classe virtuale",
+         "breve": "Due pagine nella classe virtuale",
+         "segno": "cartella",
+         "gruppo": "att",
+         "perche": "Sì, se entrano solo docenti e alunni della classe, e la fonte è scritta (articolo 70-bis)."
+        },
+        {
+         "testo": "Fare domande sui «Promessi sposi» a un chatbot",
+         "breve": "I Promessi sposi",
+         "segno": "domanda",
+         "gruppo": "si",
+         "perche": "Manzoni è morto nel 1873. Settant'anni dopo la morte dell'autore un'opera è libera."
+        },
+        {
+         "testo": "Chiedere un'immagine «nello stile di» un'illustratrice di oggi",
+         "breve": "«Nello stile di…»",
+         "segno": "figura",
+         "gruppo": "no",
+         "perche": "È il suo lavoro. Meglio descrivere ciò che si vuole vedere: linee, colori, atmosfera."
+        },
+        {
+         "testo": "Pubblicare sul sito della scuola una canzone creata con l'IA",
+         "breve": "Una canzone sul sito",
+         "segno": "musica",
+         "gruppo": "att",
+         "perche": "Sì, se le condizioni del programma lo permettono. E si scrive com'è nata."
+        },
+        {
+         "testo": "Animare con l'IA il disegno di un alunno",
+         "breve": "Il disegno di un alunno",
+         "segno": "matita",
+         "gruppo": "att",
+         "perche": "L'autore è lui. Servono il permesso della famiglia e uno strumento autorizzato."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il caso: un tema troppo perfetto",
+   "minuti": 31,
+   "pagine": [
+    {
+     "id": "caso",
+     "titolo": "Attività pratica: un caso etico in piccoli gruppi",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "*30 minuti.* In gruppi di 3-4 docenti: analizzare il caso e formulare una risposta professionale e giuridicamente fondata."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "grande": true,
+         "voci": [
+          {
+           "testo": "Un docente di lettere riceve un tema scritto da uno studente di terza media."
+          },
+          {
+           "testo": "Lo stile è insolitamente uniforme. Le citazioni sono perfette, ma alcune date sono sbagliate."
+          },
+          {
+           "testo": "Un rilevatore online dà *92% di probabilità di IA*."
+          },
+          {
+           "testo": "Il docente scrive ai genitori per segnalare la sospetta «copiatura» e propone un 4."
+          },
+          {
+           "testo": "La famiglia si oppone. Lo studente nega: dice di aver studiato e scritto da solo."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-manoscritto.jpg",
+          "descrizione": "Una pagina di un vecchio diario, scritta a mano in corsivo",
+          "libera": true,
+          "crediti": "Sybil Liberty, CC BY 2.0"
+         }
+        }
+       ]
+      },
+      {
+       "tipo": "testo",
+       "testo": "Il caso è inventato. Uno molto simile è successo davvero, in Italia: [una studentessa bocciata per uno stile «troppo scorrevole e coerente»](https://www.orizzontescuola.it/stile-troppo-scorrevole-e-coerente-bocciata-perche-accusata-di-aver-scritto-il-testo-con-lintelligenza-artificiale-la-studentessa-ci-sono-rimasta-male/), 2025.",
+       "misura": "piccolo"
+      }
+     ]
+    },
+    {
+     "id": "domande-caso",
+     "titolo": "Quattro domande di lavoro",
+     "slide": "13",
+     "tempo": 30,
+     "cronometro": true,
+     "blocchi": [
+      {
+       "tipo": "laboratorio",
+       "voci": [
+        {
+         "testo": "Il docente ha agito correttamente? *Quali errori procedurali individuate?*"
+        },
+        {
+         "testo": "Quali *strumenti* avrebbe dovuto usare per accertare la situazione?"
+        },
+        {
+         "testo": "Quali *principi* delle Linee guida MIM e del GDPR sono in gioco?"
+        },
+        {
+         "testo": "Come dovrebbe comportarsi *adesso*, sia con lo studente che con la famiglia?"
+        }
+       ],
+       "regola": {
+        "titolo": "Una regola sola",
+        "testo": "Per ogni risposta:",
+        "forte": "un fatto e una norma."
+       },
+       "scrivere": {
+        "titolo": "Confronto in plenaria",
+        "testo": "*5 minuti per gruppo.* Discussione condivisa sui punti emersi."
+       }
+      }
+     ]
+    },
+    {
+     "id": "lettera",
+     "titolo": "La lettera ai genitori: che cosa non va?",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "trovaNelTesto",
+       "titolo": "La lettera del docente",
+       "conta": "Errori trovati: {n} di {tot}",
+       "consegna": "Toccare **le frasi che il docente non doveva scrivere**: sono cinque.\nPoi si legge la lettera riscritta. È più debole, o più forte?",
+       "pezzi": [
+        {
+         "testo": "Gentili genitori, vi scrivo per il tema di vostro figlio.",
+         "perche": "Scrivere alla famiglia va bene. *Prima*, però, si parla con lo studente."
+        },
+        {
+         "testo": "L'ho incollato in un rilevatore online:",
+         "trova": true,
+         "nome": "Il tema in un sito esterno",
+         "perche": "Un elaborato è un *dato personale*. Non si carica in un servizio che la scuola non ha autorizzato.",
+         "corretto": "L'ho riletto più volte:"
+        },
+        {
+         "testo": "è scritto dall'IA al 92%.",
+         "trova": true,
+         "nome": "La percentuale come prova",
+         "perche": "Il numero dice quanto il programma è *sicuro*, non che cosa è successo. [Cento temi e un rilevatore](#docenti-5-rilevatori)",
+         "corretto": "tre date sono sbagliate, e non ho visto le bozze."
+        },
+        {
+         "testo": "Lo stile è troppo uniforme per la sua età.",
+         "trova": true,
+         "nome": "Un'impressione",
+         "perche": "Colpisce chi scrive in modo semplice, e chi è migliorato. Si confronta con i temi *precedenti*.",
+         "corretto": "Lo stile è diverso dai temi precedenti."
+        },
+        {
+         "testo": "È evidente che ha copiato.",
+         "trova": true,
+         "nome": "L'accusa",
+         "perche": "Si decide prima di aver ascoltato lo studente.",
+         "corretto": "Vorrei capire come ha lavorato."
+        },
+        {
+         "testo": "Propongo un 4.",
+         "trova": true,
+         "nome": "Il voto",
+         "perche": "Un voto misura ciò che l'alunno *sa*. Questo punisce un sospetto.",
+         "corretto": "Prima di valutare, domani ne parlo con lui."
+        },
+        {
+         "testo": "Resto a disposizione per un colloquio.",
+         "perche": "Sì: è la strada giusta.",
+         "capo": true
+        }
+       ],
+       "immagine": {
+        "file": "l6-manoscritto.jpg",
+        "descrizione": "Una pagina di un vecchio diario, scritta a mano in corsivo",
+        "libera": true,
+        "crediti": "Sybil Liberty, CC BY 2.0"
+       },
+       "vaBene": "Questa frase si può lasciare.",
+       "fine": "Cinque errori in sette frasi. *Il controllo umano non è una firma in fondo*: viene prima della decisione.",
+       "nota": "Lettera inventata per l'esercizio."
+      }
+     ]
+    },
+    {
+     "id": "una-risposta",
+     "titolo": "Una risposta possibile",
+     "slide": "13",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Non è l'unica giusta. Conta che ogni passo abbia *un motivo e una norma*."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "destra",
+       "sinistra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-poltrone.jpg",
+          "descrizione": "Un salotto in bianco e nero: solo due poltrone, una di fronte all'altra, sono rosse",
+          "libera": true,
+          "crediti": "Raffi Asdourian, CC BY 2.0"
+         },
+         "testo": "Prima di tutto, si parla."
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "definizioni",
+         "voci": [
+          {
+           "termine": "Subito",
+           "testo": "Ritirare il voto e la parola «copiatura». Dirlo alla famiglia a voce, non con una nota."
+          },
+          {
+           "termine": "Con lo studente",
+           "testo": "Un colloquio sereno: dove hai cercato? Perché queste date? Che cosa volevi dire qui?"
+          },
+          {
+           "termine": "Che cosa guardare",
+           "testo": "Bozze, appunti, versioni del file, temi precedenti. Se serve, una prova breve in classe."
+          },
+          {
+           "termine": "I princìpi",
+           "testo": "Supervisione umana e trasparenza (DM 166). Pochi dati e strumenti autorizzati (GDPR)."
+          },
+          {
+           "termine": "La prossima volta",
+           "testo": "Dire *prima* quando l'IA è ammessa, e far raccontare il lavoro: [le schede sono pronte](#docenti-5-alunni)."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Chiusura",
+   "minuti": 5,
+   "pagine": [
+    {
+     "id": "regole-istituto",
+     "titolo": "Le regole della scuola in una pagina",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Regole condivise rendono questi casi più semplici da affrontare. Bastano *sette risposte*, scritte prima che serva."
+      },
+      {
+       "tipo": "colonne",
+       "rapporto": "sinistra",
+       "sinistra": [
+        {
+         "tipo": "passi",
+         "voci": [
+          {
+           "testo": "*A che cosa serve*: per quali attività si usa l'IA, e per quali no."
+          },
+          {
+           "testo": "*Quali strumenti*: quelli autorizzati, per chi e fino a quando."
+          },
+          {
+           "testo": "*Quali dati*: mai nomi, foto, diagnosi, voti."
+          },
+          {
+           "testo": "*Chi decide*: chi autorizza, chi controlla, a chi si chiede."
+          },
+          {
+           "testo": "*Come si informa*: famiglie e alunni, prima di cominciare."
+          },
+          {
+           "testo": "*Come si dichiara*: se un lavoro è fatto con l'IA, si scrive."
+          },
+          {
+           "testo": "*Quando si rivede*: almeno una volta all'anno."
+          }
+         ]
+        }
+       ],
+       "destra": [
+        {
+         "tipo": "immagine",
+         "immagine": {
+          "file": "l6-cancello.jpg",
+          "descrizione": "Un piccolo cancello di legno in mezzo a un prato",
+          "libera": true,
+          "crediti": "Sarah Stewart, CC BY 2.0"
+         },
+         "testo": "Un cancello non è un muro: dice da dove si passa."
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Le norme chiedono di analizzare, autorizzare, formare e controllare ([DM 166](https://nuvola.madisoft.it/file/api/public-file-preview/MIIC87600L/507aefcc-157a-458b-a3db-3bf08bd6e448), [DM 215](https://www.orizzontescuola.it/wp-content/uploads/2026/12/Decreto-Ministeriale-n.-215-del-6-novembre-2026.pdf)). *Una scadenza per scrivere un regolamento, nei testi letti, non c'è*. La scheda da compilare è in [«E con gli alunni?»](#docenti-6-alunni)."
+      }
+     ]
+    },
+    {
+     "id": "alunni",
+     "titolo": "E con gli alunni?",
+     "blocchi": [
+      {
+       "tipo": "attivitaAlunni",
+       "gruppi": [
+        {
+         "titolo": "Primaria",
+         "voci": [
+          {
+           "titolo": "Il sacchetto delle biglie",
+           "testo": "Indovinare i colori quando uno manca quasi sempre.",
+           "scheda": "l6-sacchetto-delle-biglie.pdf",
+           "nome": "Il sacchetto delle biglie.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Il semaforo dei dati",
+           "testo": "Che cosa si può dire a un programma? Verde, giallo, rosso.",
+           "scheda": "l6-semaforo-dei-dati.pdf",
+           "nome": "Il semaforo dei dati.pdf",
+           "ordine": "primaria",
+           "classi": "Classi 3ª, 4ª e 5ª",
+           "durata": 45,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Il panino più buono del mondo",
+           "testo": "Anche una ricetta contiene un'opinione. E un algoritmo?",
+           "scheda": "l6-panino-piu-buono.pdf",
+           "nome": "Il panino più buono del mondo.pdf",
+           "ordine": "primaria",
+           "classi": "4ª, 5ª, 1ª secondaria",
+           "durata": 50,
+           "computer": "Senza computer"
+          }
+         ]
+        },
+        {
+         "titolo": "Secondaria, e per i docenti",
+         "voci": [
+          {
+           "titolo": "Chi ci guadagna? La matrice etica",
+           "testo": "Che cosa vuole chi guarda, chi crea, chi vende, chi è genitore.",
+           "scheda": "l6-matrice-etica.pdf",
+           "nome": "La matrice etica.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 1ª, 2ª e 3ª",
+           "durata": 55,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Processo al rilevatore",
+           "testo": "Accusa, difesa, giuria: si può condannare con una percentuale?",
+           "scheda": "l6-processo-al-rilevatore.pdf",
+           "nome": "Processo al rilevatore.pdf",
+           "ordine": "secondaria",
+           "classi": "Classi 2ª e 3ª",
+           "durata": 60,
+           "computer": "Senza computer"
+          },
+          {
+           "titolo": "Le regole della scuola",
+           "testo": "Sette domande e lo spazio per le risposte.",
+           "scheda": "l6-regole-della-scuola.pdf",
+           "nome": "Le regole della scuola.pdf",
+           "classi": "Per i docenti",
+           "durata": 60,
+           "computer": "In gruppo, senza computer"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "riquadro",
+       "testo": "Tutte senza computer e senza account. [Norme e minori](#documento-norme)"
+      }
+     ]
+    },
+    {
+     "id": "sintesi",
+     "titolo": "In sintesi",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "schede",
+       "colonne": 3,
+       "grandi": true,
+       "voci": [
+        {
+         "titolo": "Bias",
+         "immagine": {
+          "file": "l6-dadi.jpg",
+          "descrizione": "Tre dadi trasparenti in fila",
+          "libera": true,
+          "crediti": "Dicemanic, CC BY 2.0"
+         },
+         "testo": "L'IA non è neutrale. I dati di addestramento portano dentro le disuguaglianze del passato."
+        },
+        {
+         "titolo": "Privacy",
+         "immagine": {
+          "file": "l6-lucchetto.jpg",
+          "descrizione": "Un lucchetto su una porta di legno blu",
+          "libera": true,
+          "crediti": "bixentro, CC BY 2.0"
+         },
+         "testo": "Mai dati personali di studenti, famiglie, colleghi nei prompt. Strumenti a norma e informativa."
+        },
+        {
+         "titolo": "AI Act",
+         "immagine": {
+          "file": "l6-bandiera.jpg",
+          "descrizione": "La bandiera dell'Unione europea nel vento",
+          "libera": true,
+          "crediti": "R/DV/RS, CC BY 2.0",
+          "centro": "50% 40%"
+         },
+         "testo": "Quadro europeo basato sul rischio. Dal 2 febbraio 2025 chi usa l'IA per lavoro deve saperla usare."
+        },
+        {
+         "titolo": "Italia",
+         "immagine": {
+          "file": "l5-camera.jpg",
+          "descrizione": "L'aula della Camera dei deputati vista dall'alto",
+          "libera": true,
+          "crediti": "Maurizio Lupi, CC BY 2.0"
+         },
+         "testo": "Linee guida MIM (DM 166/2025), Legge 132/2025, DM 219/2025 per la formazione. E il DM 215/2026."
+        },
+        {
+         "titolo": "Regole d'istituto",
+         "immagine": {
+          "file": "l6-cancello.jpg",
+          "descrizione": "Un piccolo cancello di legno in mezzo a un prato",
+          "libera": true,
+          "crediti": "Sarah Stewart, CC BY 2.0"
+         },
+         "testo": "Uno strumento pratico per gestire le situazioni quotidiane."
+        },
+        {
+         "titolo": "Bussola etica",
+         "immagine": {
+          "file": "l5-bussola.jpg",
+          "descrizione": "Una bussola su un tavolo di legno",
+          "libera": true,
+          "crediti": "bfishadow, CC BY 2.0"
+         },
+         "testo": "Trasparenza, supervisione umana, tutela dei minori, dignità professionale del docente."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quiz",
+     "titolo": "Controlliamo di aver capito",
+     "facoltativa": true,
+     "blocchi": [
+      {
+       "tipo": "quiz",
+       "domande": [
+        {
+         "testo": "Un programma risponde bene 97 volte su 100. È giusto con tutti?",
+         "risposte": [
+          {
+           "testo": "Non si sa: bisogna guardare gruppo per gruppo",
+           "perche": "I tre errori possono cadere tutti sulle stesse persone, come le biglie rosa.",
+           "giusta": true
+          },
+          {
+           "testo": "Sì: 97 su 100 è un ottimo risultato",
+           "perche": "È una media. Può nascondere chi resta indietro."
+          },
+          {
+           "testo": "Sì: un computer non ha preferenze",
+           "perche": "Non ha intenzioni, ma ripete ciò che trova nei dati."
+          }
+         ]
+        },
+        {
+         "testo": "Quale frase su COMPAS è corretta?",
+         "risposte": [
+          {
+           "testo": "Il 45% degli afroamericani ha commesso un nuovo reato",
+           "perche": "Il 45% sono persone che *non* lo hanno commesso."
+          },
+          {
+           "testo": "Il programma guardava il colore della pelle",
+           "perche": "L'origine non era tra le domande. Il risultato era diverso lo stesso: contano gli altri dati."
+          },
+          {
+           "testo": "Tra chi non ha fatto più niente, sbagliava di più con gli afroamericani",
+           "perche": "45 su 100 segnalati per errore, contro 23 dei bianchi.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Chi è il «titolare» dei dati degli alunni?",
+         "risposte": [
+          {
+           "testo": "L'azienda che fa il programma",
+           "perche": "Di solito lavora per conto della scuola, con un contratto."
+          },
+          {
+           "testo": "La scuola",
+           "perche": "Decide perché e come si usano. Il docente segue le sue istruzioni.",
+           "giusta": true
+          },
+          {
+           "testo": "Il docente che li scrive",
+           "perche": "Risponde del suo comportamento, ma il titolare è la scuola."
+          }
+         ]
+        },
+        {
+         "testo": "Un programma propone il voto di un tema. Per l'AI Act è…",
+         "risposte": [
+          {
+           "testo": "vietato",
+           "perche": "Vietato è riconoscere le emozioni. Valutare si può, con molte garanzie."
+          },
+          {
+           "testo": "ad alto rischio",
+           "perche": "Valutare l'apprendimento è nell'allegato III. E decide una persona.",
+           "giusta": true
+          },
+          {
+           "testo": "a rischio minimo",
+           "perche": "No: un voto cambia il percorso di uno studente."
+          }
+         ]
+        },
+        {
+         "testo": "I genitori firmano il consenso al riconoscimento facciale per l'appello. Basta?",
+         "risposte": [
+          {
+           "testo": "Sì: hanno firmato",
+           "perche": "In Svezia avevano detto sì, e la multa è arrivata lo stesso."
+          },
+          {
+           "testo": "Sì, se i dati restano nella scuola",
+           "perche": "Il problema viene prima: per fare l'appello il volto non serve."
+          },
+          {
+           "testo": "No: davanti alla scuola non si è liberi di dire no",
+           "perche": "E c'è un modo più semplice: chiamare i nomi.",
+           "giusta": true
+          }
+         ]
+        },
+        {
+         "testo": "Un rilevatore dice «IA al 92%». Il primo passo è…",
+         "risposte": [
+          {
+           "testo": "parlare con lo studente del suo lavoro",
+           "perche": "Bozze, scelte, dubbi: chi ha scritto li sa raccontare.",
+           "giusta": true
+          },
+          {
+           "testo": "scrivere ai genitori",
+           "perche": "Dopo, e con dei fatti."
+          },
+          {
+           "testo": "abbassare il voto di un punto, per prudenza",
+           "perche": "Un voto non può contenere un sospetto."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "video-attivita",
+     "titolo": "Da guardare, da provare, da leggere",
+     "slide": "15",
+     "blocchi": [
+      {
+       "tipo": "collegamenti",
+       "gruppi": [
+        {
+         "titolo": "Da guardare e provare",
+         "voci": [
+          {
+           "titolo": "Joy Buolamwini: «Come sto combattendo la parzialità algoritmica»",
+           "indirizzo": "https://www.ted.com/talks/joy_buolamwini_how_i_m_fighting_bias_in_algorithms?language=it",
+           "nota": "TED, 8 minuti e mezzo. La ricercatrice di «Gender Shades» racconta com'è cominciata."
+          },
+          {
+           "titolo": "Survival of the Best Fit",
+           "indirizzo": "https://www.survivalofthebestfit.com/",
+           "nota": "Un gioco di 6 minuti: si assume personale, poi impara una macchina. In inglese, senza account."
+          },
+          {
+           "titolo": "How Normal Am I?",
+           "indirizzo": "https://www.hownormalami.eu/",
+           "nota": "Un giudizio sul volto, con la webcam. I dati restano nel computer. In inglese, solo per adulti."
+          }
+         ]
+        },
+        {
+         "titolo": "Norme e studi",
+         "voci": [
+          {
+           "titolo": "AI Act: il sito della Commissione europea",
+           "indirizzo": "https://digital-strategy.ec.europa.eu/it/policies/regulatory-framework-ai",
+           "nota": "Il regolamento spiegato, in italiano."
+          },
+          {
+           "titolo": "Garante per la protezione dei dati personali",
+           "indirizzo": "https://www.garanteprivacy.it/",
+           "nota": "Provvedimenti, guide per la scuola, notizie."
+          },
+          {
+           "titolo": "Tutte le fonti della lezione",
+           "indirizzo": "#documento-fonti",
+           "nota": "Leggi, studi, articoli: con il link e l'anno."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "grazie",
+     "titolo": "Grazie!",
+     "slide": "14",
+     "blocchi": [
+      {
+       "tipo": "chiusura",
+       "titolo": "Grazie!",
+       "testo": "Domande, dubbi, riflessioni?",
+       "prossima": "IA, società e futuro: lavoro, geopolitica, ambiente, ruolo dell'educatore.",
+       "immagine": {
+        "file": "l6-faro.jpg",
+        "descrizione": "Un faro bianco in fondo a un lungo molo di pietra",
+        "libera": true,
+        "crediti": "Julius Seizure, CC BY 2.0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
